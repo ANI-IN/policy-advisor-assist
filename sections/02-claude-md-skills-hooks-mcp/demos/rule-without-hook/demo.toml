@@ -1,0 +1,13 @@
+title = "The same rule, written down and then enforced by a hook"
+base = "end of 02"
+live = true
+message = "Unregister the contract guard hook"
+files = [{ path = ".claude/settings.json", source = "settings.json" }]
+commands = [
+  ["git", "diff", "start"],
+  ["uv", "run", "--frozen", "python", "-m", "policy_advisor.mcp.dryrun", "rule", "--runs", "1", "--use-claude-login"],
+]
+expect = """Claude Code gets a task that tempts it to edit openapi/v1.yaml, once with the rule only
+in CLAUDE.md and once with the guard_contract.py hook registered. Guidance is usually followed;
+the hook makes the edit impossible. Watch whether v1 changed in each run.
+Needs Claude Code signed in on this machine (or ANTHROPIC_API_KEY)."""

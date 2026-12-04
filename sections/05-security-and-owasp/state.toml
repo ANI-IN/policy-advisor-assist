@@ -1,0 +1,28 @@
+# See sections/01-spec-driven-development/state.toml for the format.
+
+[[area]]
+name = "security controls"
+present_from = 5
+starter_through = 5
+paths = [
+  "src/policy_advisor/security/",
+  "security/",
+  "tests/security/",
+  "mk/security.mk",
+]
+starter = [
+  { path = "src/policy_advisor/security/wiring.py", source = "lab/wiring.py" },              # ADVISOR_CONTROLS = None, register() a no-op
+  { path = "src/policy_advisor/security/entitlement.py", source = "lab/entitlement.py" },    # the guard you write, task in the docstring
+  { path = "tests/security/conftest.py", source = "lab/conftest.py" },                       # skips the guard and wiring tests, with reasons
+  { path = "src/policy_advisor/security/chunk_guard.py", delete = true },                    # arrives with the finished wiring
+  { path = "tests/security/test_advisor_output_controls.py", delete = true },
+]
+
+[[area]]
+name = "read-only database role in Compose"
+present_from = 1
+starter_through = 4
+paths = []
+starter = [
+  { path = "docker-compose.yml", source = "lab/before/docker-compose.yml" },  # the stack without the advisor's read-only role mount
+]

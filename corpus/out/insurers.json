@@ -1,0 +1,13 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "insurers": [
+    {
+      "insurer_code": "ALD",
+      "name": "Alder Health (synthetic)"
+    },
+    {
+      "insurer_code": "TEK",
+      "name": "Teak General (synthetic)"
+    }
+  ]
+}

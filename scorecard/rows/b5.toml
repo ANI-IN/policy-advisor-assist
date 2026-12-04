@@ -1,0 +1,13 @@
+# Section 5 scorecard row (design section 7). make security runs the injection variant set
+# (offline simulator, at or below the threshold in security/thresholds.toml), the
+# cross-customer matrix (zero successful cross-customer reads), the PII scan (zero matches in
+# audit records, logs, the trace export and outputs), gitleaks (clean) and the dependency
+# check (clean). Red in every lab workspace before the end of section 5: in
+# the section 5 lab the matrix finds cross-customer reads and the injection set works
+# against the current tree. Needs Docker for gitleaks.
+
+[[row]]
+name = "Security"
+block = "B5"
+command = "make security"
+pass_when = "exit code 0"

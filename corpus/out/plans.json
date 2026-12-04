@@ -1,0 +1,68 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "plans": [
+    {
+      "plan_code": "ALD-BAS",
+      "insurer_code": "ALD",
+      "name": "Alder Basic (synthetic)",
+      "versions": [
+        {
+          "version": "v1",
+          "effective_from": "2021-04-01",
+          "effective_to": "2023-03-31",
+          "changes": ""
+        },
+        {
+          "version": "v2",
+          "effective_from": "2023-04-01",
+          "effective_to": "2025-03-31",
+          "changes": "Ambulance limit raised to Rs 2,500."
+        },
+        {
+          "version": "v3",
+          "effective_from": "2025-04-01",
+          "effective_to": null,
+          "changes": "Cataract limit raised to Rs 50,000; modern treatments added; reconstruction after burns added to the Excl08 exception."
+        }
+      ]
+    },
+    {
+      "plan_code": "ALD-PLS",
+      "insurer_code": "ALD",
+      "name": "Alder Plus (synthetic)",
+      "versions": [
+        {
+          "version": "v1",
+          "effective_from": "2022-01-01",
+          "effective_to": "2024-09-30",
+          "changes": ""
+        },
+        {
+          "version": "v2",
+          "effective_from": "2024-10-01",
+          "effective_to": null,
+          "changes": "Room rent and ICU limits removed; cataract limit raised to Rs 75,000."
+        }
+      ]
+    },
+    {
+      "plan_code": "TEK-FAM",
+      "insurer_code": "TEK",
+      "name": "Teak Family Floater (synthetic)",
+      "versions": [
+        {
+          "version": "v1",
+          "effective_from": "2021-01-01",
+          "effective_to": "2024-03-31",
+          "changes": ""
+        },
+        {
+          "version": "v2",
+          "effective_from": "2024-04-01",
+          "effective_to": null,
+          "changes": "A co-pay of 10% applies to every claim."
+        }
+      ]
+    }
+  ]
+}

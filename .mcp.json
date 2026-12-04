@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "policy-advisor": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--frozen", "python", "-m", "policy_advisor.mcp_server"],
+      "env": {
+        "PA_API_BASE_URL": "${PA_API_BASE_URL:-http://localhost:8000}",
+        "PA_MCP_CALLER_ID": "advisor-01"
+      }
+    }
+  }
+}

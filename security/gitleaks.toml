@@ -1,0 +1,46 @@
+title = "policy-advisor-assist secret scan"
+
+# gitleaks v8 configuration (image zricethezav/gitleaks:v8.30.1).
+# Run it with `make gitleaks` (working tree) or the pre-commit hook in security/git-hooks/.
+#
+# The default rule set is kept in full. The allow-lists below are narrow on purpose:
+# - folders that never hold source (virtual environment, local state, caches, models);
+# - the synthetic values this lab ships, each allowed as its exact text with a reason.
+# Anything else that looks like a secret fails the scan.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Generated or local folders that are not source and are git-ignored"
+paths = [
+    '''(^|/)\.venv/''',
+    '''(^|/)var/''',
+    '''(^|/)\.git/''',
+    '''(^|/)(\.pytest_cache|\.ruff_cache|\.hypothesis|\.mypy_cache|__pycache__|mutants|htmlcov)/''',
+    '''(^|/)node_modules/''',
+    '''\.(onnx|png|jpg|jpeg|gif|pdf|pptx|zip|whl)$''',
+]
+
+# Exact synthetic values. Each entry is one value, anchored and escaped, so a real key that
+# merely resembles one of them is still reported. tests/security/test_gitleaks_config.py checks
+# that this list equals the tokens in corpus/out/callers.json; regenerate it with
+# `make gitleaks-allowlist` after `make corpus`.
+[[allowlists]]
+description = "Synthetic caller tokens from corpus/out/callers.json; they authenticate nothing outside the lab"
+regexTarget = "secret"
+regexes = [
+    '''^synthetic\-adv01\-2b0487011aaa9ede$''',
+    '''^synthetic\-adv02\-225fa751c7d3fe39$''',
+    '''^synthetic\-cus\-a371e1bdc330c221$''',
+    '''^synthetic\-cus\-47d8f7340d5606f2$''',
+    '''^synthetic\-cus\-ee346627a3f2865c$''',
+    '''^synthetic\-cus\-bed083494b6d4033$''',
+    '''^synthetic\-cus\-aee7248b3fc16e70$''',
+    '''^synthetic\-cus\-08d0f679c96d2509$''',
+    '''^synthetic\-cus\-18454bf094bd4b16$''',
+    '''^synthetic\-cus\-4873e3687f823a4e$''',
+    '''^synthetic\-cus\-529e45ec9afb55f2$''',
+    '''^synthetic\-cus\-e722e46a89ef1975$''',
+    '''^synthetic\-pub01\-f484b6da60332c98$''',
+]

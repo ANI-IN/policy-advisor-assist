@@ -1,0 +1,11 @@
+title = "Redaction after the model leaks personal data into the trace"
+base = "finished"
+message = "Redact the advisor's answer after the model instead of before it"
+files = [{ path = "src/policy_advisor/security/controls.py", source = "controls.py" }]
+commands = [
+  ["git", "diff", "--stat", "start"],
+  ["uv", "run", "--frozen", "python", "-m", "policy_advisor.security.pii_scan"],
+]
+expect = """The PII scan fails on the trace export: the answer the advisor sees is clean, but the
+claim notes reached the model, and the trace, unredacted. Redaction has to run before the
+model call."""

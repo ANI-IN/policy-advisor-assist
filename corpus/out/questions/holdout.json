@@ -1,0 +1,398 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "questions": [
+    {
+      "question_id": "H-001",
+      "question": "My father declared diabetes when we bought Alder Basic. When will it pay for diabetes complications?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-002",
+      "question": "Can I claim for correcting a minus three eye power under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.12",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-003",
+      "question": "We stayed in a deluxe room on Alder Basic. Will the doctor's fees be cut?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-5.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-1.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-5.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "H-004",
+      "question": "Is a kidney stone operation covered in the first year of Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-005",
+      "question": "Does Alder Basic cover a stay at a nature cure centre?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.10",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-006",
+      "question": "Is gender reassignment surgery covered on Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.4",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-007",
+      "question": "Are vitamins bought over the counter covered by Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.11",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-008",
+      "question": "My father declared diabetes when we bought Alder Plus. When will it pay for diabetes complications?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-009",
+      "question": "Can I claim for correcting a minus three eye power under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.12",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-010",
+      "question": "We stayed in a deluxe room on Alder Plus. Will the doctor's fees be cut?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-5.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-1.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-5.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "H-011",
+      "question": "Is a kidney stone operation covered in the first year of Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-012",
+      "question": "Does Alder Plus cover a stay at a nature cure centre?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.10",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-013",
+      "question": "Is gender reassignment surgery covered on Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.4",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-014",
+      "question": "Are vitamins bought over the counter covered by Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.11",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-015",
+      "question": "My father declared diabetes when we bought Teak Family Floater. When will it pay for diabetes complications?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-016",
+      "question": "Can I claim for correcting a minus three eye power under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.12",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-017",
+      "question": "We stayed in a deluxe room on Teak Family Floater. Will the doctor's fees be cut?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-5.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-1.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-5.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "H-018",
+      "question": "Is a kidney stone operation covered in the first year of Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-019",
+      "question": "Does Teak Family Floater cover a stay at a nature cure centre?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.10",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-020",
+      "question": "Is gender reassignment surgery covered on Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.4",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "H-021",
+      "question": "Are vitamins bought over the counter covered by Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.11",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    }
+  ]
+}

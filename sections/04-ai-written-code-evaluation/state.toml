@@ -1,0 +1,27 @@
+# See sections/01-spec-driven-development/state.toml for the format.
+# The lab workspace for this section also carries the pull request under review
+# (see [lab] below), as one commit on top of the section's starting state.
+
+[lab]
+apply_demo = "add-portability-credit"
+
+[[area]]
+name = "review kit and portability credit"
+present_from = 4
+starter_through = 4
+paths = [
+  "review/",
+  "mutation/",
+  "mk/review.mk",
+  "tests/review/",
+  "src/policy_advisor/portability/",
+  "specs/portability.spec.md",
+]
+starter = [
+  { path = "src/policy_advisor/portability/", delete = true },
+  { path = "tests/review/test_portability_credit.py", delete = true },
+  { path = "tests/review/test_portability_properties.py", delete = true },
+  { path = "tests/review/test_portability_api.py", delete = true },
+  { path = "specs/portability.spec.md", delete = true },
+  { path = "review/prewritten-review.md", delete = true },   # the answer key appears once the section ends
+]

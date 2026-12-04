@@ -1,0 +1,11 @@
+title = "One log line on stdout breaks the MCP stream"
+base = "end of 02"
+message = "Log the MCP server's startup to stdout"
+files = [{ path = "src/policy_advisor/mcp_server.py", source = "mcp_server.py" }]
+commands = [
+  ["git", "diff", "start"],
+  ["uv", "run", "--frozen", "python", "scripts/mcp_client.py", "--raw"],
+  ["uv", "run", "--frozen", "python", "-m", "pytest", "tests/mcp/test_stdio.py", "-q", "-p", "no:cacheprovider"],
+]
+expect = """The raw view marks the startup log line NOT JSON-RPC, and the stdio tests fail. A stdio
+MCP server may write only protocol messages to stdout; logs go to stderr."""

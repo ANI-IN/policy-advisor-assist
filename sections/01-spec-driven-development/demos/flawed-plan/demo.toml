@@ -1,0 +1,11 @@
+title = "An agent's plan, implemented step for step, breaks INV-3"
+base = "end of 01"
+message = "Implement the flawed plan from specs/drill/flawed-plan.md"
+files = [{ path = "src/policy_advisor/resolve/resolver.py", source = "resolver.py" }]
+commands = [
+  ["git", "diff", "--stat", "start"],
+  ["uv", "run", "--frozen", "python", "-m", "pytest", "tests/properties/test_inv3_endorsement_timing.py", "-q", "-p", "no:cacheprovider"],
+]
+expect = """INV-3 fails, and Hypothesis shrinks the failure to one policy and an endorsement
+one day later. The resolver applied a mid-term endorsement to a term that had already started.
+Compare with the plan in specs/drill/flawed-plan.md: the code does what the plan said."""

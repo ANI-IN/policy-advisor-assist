@@ -1,0 +1,22 @@
+# Section 2 scorecard rows (design section 7). Both are red at the end of section 1 and turn
+# green in Section 2. A row whose tests are skipped is red: skipped means not built yet. In the
+# section 2 lab workspace the tests for search_clauses, the wording resource, .mcp.json and the
+# registered contract hook skip until you build them.
+# Tests run through "python -m pytest" so the row works where the pytest launcher is blocked.
+
+[[row]]
+name = "Hooks"
+block = "B2"
+# Includes the self-test: the command registered in .claude/settings.json gets a sample Edit
+# of openapi/v1.yaml on stdin and must exit 2.
+command = "uv run --frozen python -m pytest tests/mcp/test_hooks.py -q -rs -p no:cacheprovider"
+pass_when = "exit code 0 and no test skipped"
+
+[[row]]
+name = "MCP"
+block = "B2"
+# Contract tests in memory; the Python client lists and calls every tool over stdio; every
+# tool that takes a date documents which date.
+command = "uv run --frozen python -m pytest tests/mcp/test_server_contract.py tests/mcp/test_stdio.py -q -rs -p no:cacheprovider"
+pass_when = "exit code 0 and no test skipped"
+timeout = 600

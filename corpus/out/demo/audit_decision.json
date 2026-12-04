@@ -1,0 +1,40 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "decision_id": "7f7f66ef-73a1-5bd5-8b29-38b1cdf1d370",
+  "recorded_at": "2026-09-01T10:30:00+00:00",
+  "caller_id": "advisor-02",
+  "claim": {
+    "policy_id": "P-2207",
+    "admission_date": "2026-08-20",
+    "days": 4,
+    "condition_category": "infection_fever",
+    "accident": false,
+    "room_category": "single_private",
+    "room_tariff_per_day": 6500,
+    "icu_days": 0,
+    "billing_practice": "room_category",
+    "non_disclosure_alleged": false,
+    "line_items": [
+      {
+        "kind": "room",
+        "description": "Room charges, 4 days",
+        "amount": 26000
+      },
+      {
+        "kind": "associated_medical_expense",
+        "description": "Consultant fees",
+        "amount": 18000
+      },
+      {
+        "kind": "pharmacy_consumables",
+        "description": "Medicines",
+        "amount": 9500
+      },
+      {
+        "kind": "diagnostics",
+        "description": "Blood tests and imaging",
+        "amount": 7200
+      }
+    ]
+  }
+}

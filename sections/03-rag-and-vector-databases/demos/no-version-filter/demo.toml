@@ -1,0 +1,11 @@
+title = "Without the version filter, out-of-force wordings get cited"
+base = "end of 03"
+message = "Remove the version filter from the vector query"
+files = [{ path = "src/policy_advisor/retrieval/filters.py", source = "filters.py" }]
+commands = [
+  ["git", "diff", "--stat", "start"],
+  ["uv", "run", "--frozen", "python", "-m", "evals.gate", "version-filter"],
+]
+expect = """The version-filter gate prints BLOCK: the model's draft answers cite clauses from
+wording versions that were not in force on the date. The fix filters inside the vector
+query, by the version in force, before ranking."""

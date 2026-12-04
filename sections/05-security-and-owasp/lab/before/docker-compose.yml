@@ -1,0 +1,73 @@
+# Local stack: API, Postgres 16 and Qdrant. All data is synthetic.
+# The Postgres password is a local development value, not a secret; override it in .env.
+# Run make models first: the API reads the embedding and reranker models from var/models.
+name: policy-advisor-assist
+
+services:
+  api:
+    build: .
+    environment:
+      PA_DATABASE_URL: postgresql+psycopg://pa:${PA_POSTGRES_PASSWORD:-pa-local-only}@postgres:5432/pa
+      PA_QDRANT_URL: http://qdrant:6333
+      PA_LOG_LEVEL: ${PA_LOG_LEVEL:-INFO}
+      PA_LLM_PROVIDER: ${PA_LLM_PROVIDER:-auto}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      # Read-only models from make models; with them present the image sets HF_HUB_OFFLINE=1.
+      PA_MODELS_DIR: /app/var/models
+    volumes:
+      - ./var/models:/app/var/models:ro
+    ports:
+      - "127.0.0.1:${PA_API_PORT:-8000}:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/readyz', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: pa
+      POSTGRES_PASSWORD: ${PA_POSTGRES_PASSWORD:-pa-local-only}
+      POSTGRES_DB: pa
+    configs:
+      - source: create-test-database
+        target: /docker-entrypoint-initdb.d/10-test-database.sql
+    ports:
+      - "127.0.0.1:${PA_POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pa -d pa_test"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.0
+    ports:
+      - "127.0.0.1:${PA_QDRANT_PORT:-6333}:6333"
+    volumes:
+      - qdrant-data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/6333 && printf \"GET /readyz HTTP/1.0\\r\\n\\r\\n\" >&3 && grep -q \"200 OK\" <&3'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+configs:
+  create-test-database:
+    content: |
+      CREATE DATABASE pa_test OWNER pa;
+
+volumes:
+  postgres-data:
+  qdrant-data:

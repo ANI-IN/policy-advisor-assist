@@ -1,0 +1,21 @@
+# Release gate thresholds for Section 3 (design section 7, scorecard rows Retrieval, Version
+# filter and Faithfulness).
+#
+# The retrieval values are the build baseline measured by `python -m evals.run` on the
+# committed corpus and caches (final pipeline, gold set: recall at 5 = 0.9583, MRR = 0.9093),
+# rounded down. They are replaced by the dry-run baseline before the session (section 3,
+# "Thresholds"). Precision at k is reported, not gated.
+#
+# The faithfulness threshold is set at the dry-run, from the model judge's baseline; until then
+# the Faithfulness row reports the measured score and needs a key to run.
+
+[retrieval]
+"recall@5" = { review_below = 0.95, block_below = 0.90 }
+mrr = { review_below = 0.90, block_below = 0.85 }
+
+[version_filter]
+# Citations from wordings not in force on the version test set: zero, always.
+invalid_citations = { block_above = 0 }
+
+[faithfulness]
+# Set at the dry-run. With no threshold the row runs the judge and reports the score.

@@ -1,0 +1,10 @@
+title = "A store that updates wordings in place breaks the audit replay"
+base = "end of 01"
+message = "Update stored clauses in place on re-ingestion"
+files = [{ path = "src/policy_advisor/store/repository.py", source = "repository.py" }]
+commands = [
+  ["git", "diff", "--stat", "start"],
+  ["uv", "run", "--frozen", "python", "-m", "pytest", "tests/acceptance/test_audit.py", "tests/properties/test_inv3_endorsement_timing.py", "-q", "-p", "no:cacheprovider"],
+]
+expect = """The audit tests and INV-3 fail: once a stored clause can change, replaying an old
+decision no longer gives the same answer. This is why wordings are append-only (ADR 0001)."""

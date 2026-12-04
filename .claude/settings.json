@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(make test)",
+      "Bash(make test-fast)",
+      "Bash(make lint)",
+      "Bash(make typecheck)",
+      "Bash(make contract)",
+      "Bash(make contract-diff)",
+      "Bash(make spec)",
+      "Bash(make mcp-test)",
+      "Bash(make scorecard)",
+      "Bash(uv run --frozen pytest:*)",
+      "Bash(uv run --frozen ruff check:*)",
+      "Bash(uv run --frozen pyright:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "mcp__policy-advisor__get_clauses_in_force",
+      "mcp__policy-advisor__search_clauses",
+      "mcp__policy-advisor__evaluate_coverage"
+    ],
+    "ask": [
+      "Bash(git commit:*)",
+      "Bash(git switch:*)",
+      "Bash(git checkout:*)",
+      "Bash(git reset:*)",
+      "Bash(docker:*)",
+      "Bash(make corpus)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(./.env)",
+      "Edit(./.env.*)",
+      "Write(./.env)",
+      "Write(./.env.*)",
+      "Edit(./uv.lock)",
+      "Write(./uv.lock)",
+      "Edit(./corpus/out/**)",
+      "Write(./corpus/out/**)",
+      "Bash(git push:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(uv add:*)",
+      "Bash(uv remove:*)",
+      "Bash(uv pip install:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(rm -rf:*)",
+      "WebFetch"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|MultiEdit|Write|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/run.sh\" guard_contract.py",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "Read|Grep|Glob|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/run.sh\" block_secret_reads.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|MultiEdit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/run.sh\" post_edit_check.py",
+            "timeout": 300
+          }
+        ]
+      }
+    ]
+  }
+}

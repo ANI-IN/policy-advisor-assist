@@ -1,0 +1,18 @@
+title = "The pull request under review: green checks, wrong rule"
+base = "start of 04"
+message = "Add portability credit to the rules engine"
+body_file = "review/pr-add-portability-credit.md"
+files = [
+  { path = "src/policy_advisor/portability/__init__.py", source = "__init__.py" },
+  { path = "src/policy_advisor/portability/credit.py", source = "credit.py" },
+  { path = "src/policy_advisor/portability/api.py", source = "api.py" },
+  { path = "tests/review/test_portability.py", source = "test_portability.py" },
+]
+commands = [
+  ["git", "show", "--stat", "HEAD"],
+  ["uv", "run", "--frozen", "python", "-m", "pytest", "tests/review/test_portability.py", "-q", "-p", "no:cacheprovider"],
+  ["uv", "run", "--frozen", "python", "mutation/runner.py", "run", "--scope", "changed", "--base", "start", "--where", "auto", "--jobs", "0"],
+]
+expect = """The pull request's own tests pass. The mutation run on the changed module then shows
+mutants that survive: changes to the credit rule that no test notices. mutmut needs Linux
+(the lab VM or WSL) or Docker."""

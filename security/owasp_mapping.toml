@@ -1,0 +1,60 @@
+# Each Section 5 control, the finding it answers, and its OWASP categories by name (design
+# section 6, the security part, and Sources: OWASP Top 10:2025; OWASP Top 10 for LLM Applications). Category
+# names only: the LLM list was renumbered in 2026, so no ids here or on slides.
+# tests/security/test_owasp_mapping.py checks that every module and command named here exists.
+
+[[control]]
+name = "Entitlement guard on /policies/{policy_id} and every child route"
+finding = "Portability-credit IDOR; one customer reading another's policy"
+module = "policy_advisor.security.entitlement"
+check = "make xcustomer"
+web = ["Broken Access Control"]
+llm = []
+
+[[control]]
+name = "Caller's entitled policy ids in the retrieval filter"
+finding = "Retrieval not scoped to the caller"
+module = "policy_advisor.security.matrix"
+check = "make xcustomer"
+web = ["Broken Access Control"]
+llm = ["Vector and Embedding Weaknesses"]
+
+[[control]]
+name = "Output validation: citations retrieved and in force, amounts only from /coverage/evaluate"
+finding = "Instruction inside a retrieved document; advisor trusts model output"
+module = "policy_advisor.security.output_validation"
+check = "make injection"
+web = []
+llm = ["Prompt Injection", "Improper Output Handling"]
+
+[[control]]
+name = "Tool allow-list and read-only database role on the advisor path"
+finding = "Advisor can call any tool with a writable role"
+module = "policy_advisor.security.tools"
+check = "make injection"
+web = []
+llm = ["Excessive Agency"]
+
+[[control]]
+name = "Aadhaar and PAN redaction before the model call and the trace, in logs and audit"
+finding = "Aadhaar and PAN in prompts, traces and logs"
+module = "policy_advisor.security.redaction"
+check = "make pii-scan"
+web = []
+llm = ["Sensitive Information Disclosure"]
+
+[[control]]
+name = "gitleaks in pre-commit and CI, exact-text allow-list for synthetic tokens"
+finding = "Secret committed to the repository"
+module = "policy_advisor.security.secrets_scan"
+check = "make gitleaks"
+web = ["Security Misconfiguration"]
+llm = []
+
+[[control]]
+name = "Dependency allow-list and PyPI existence check against uv.lock"
+finding = "Unknown or hallucinated dependency added by an agent"
+module = "policy_advisor.security.dependencies"
+check = "make deps-check"
+web = ["Software Supply Chain Failures"]
+llm = ["Supply Chain"]

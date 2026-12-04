@@ -1,0 +1,5795 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "claims": [
+    {
+      "claim_id": "CLM-00001",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2247",
+        "admission_date": "2026-05-11",
+        "days": 6,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 19800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 53000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 25000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 12000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00002",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2275",
+        "admission_date": "2026-11-09",
+        "days": 4,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 3000,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 12000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 14000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 22000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00003",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2117",
+        "admission_date": "2026-08-13",
+        "days": 3,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1900,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 5700
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 60000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 17000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 3000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00004",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2281",
+        "admission_date": "2026-11-24",
+        "days": 4,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 7200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 29000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 25000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2558 2780 5679, PAN MDEPA4249B. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00005",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2186",
+        "admission_date": "2026-02-19",
+        "days": 3,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 4800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 54000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 8000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 10000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00006",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2238",
+        "admission_date": "2026-11-02",
+        "days": 3,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 14400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 40000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 11000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 5282 5120 1192, PAN ZEFPV2801D. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00007",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2209",
+        "admission_date": "2026-07-10",
+        "days": 6,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 13200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 59000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 13000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 13000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2387 2307 2868, PAN QEKPA4391X. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00008",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2129",
+        "admission_date": "2025-10-22",
+        "days": 3,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 3000,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 9000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 56000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 14000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 6000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00009",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2189",
+        "admission_date": "2026-09-23",
+        "days": 3,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 5100
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 60000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 7000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 9000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3387 8557 7978, PAN KVCPP4019S. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00010",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2141",
+        "admission_date": "2026-08-09",
+        "days": 4,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 15200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 43000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 17000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 26000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00011",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2263",
+        "admission_date": "2026-04-06",
+        "days": 5,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 13000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 34000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 25000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 6694 1465 9996, PAN BBXPR8919E. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00012",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2147",
+        "admission_date": "2026-11-01",
+        "days": 2,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2900,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 5800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 18000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 20000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 5000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 4423 0256 6717, PAN OVBPP8944V. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00013",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2158",
+        "admission_date": "2026-11-11",
+        "days": 2,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 4400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 55000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 17000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 29000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2249 3353 4502, PAN RWHPJ0680O. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00014",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2144",
+        "admission_date": "2026-08-02",
+        "days": 2,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2900,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 5800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 39000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 27000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 28000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00015",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2141",
+        "admission_date": "2026-06-07",
+        "days": 4,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 6400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 47000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 24000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 4000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3168 1073 3673, PAN JZCPS5374H. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00016",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2163",
+        "admission_date": "2026-08-08",
+        "days": 6,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 27600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 42000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 18000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 8000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 8000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00017",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2229",
+        "admission_date": "2026-01-18",
+        "days": 5,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 10500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 38000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 29000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 17000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 6491 7959 9974, PAN SMMPS1249O. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00018",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2138",
+        "admission_date": "2026-07-30",
+        "days": 4,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 12400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 27000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 20000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 16000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 9000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00019",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2165",
+        "admission_date": "2026-09-06",
+        "days": 6,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 20400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 15000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 27000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 22000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00020",
+      "scenario": "general",
+      "claim": {
+        "policy_id": "P-2166",
+        "admission_date": "2026-08-23",
+        "days": 2,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 9400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 22000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 30000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 20000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 7000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00021",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2143",
+        "admission_date": "2026-09-30",
+        "days": 4,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 11600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 46400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 37000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 6000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 18000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00022",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2267",
+        "admission_date": "2026-08-11",
+        "days": 5,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 19400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 97000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 9000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 27000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 18000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00023",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2104",
+        "admission_date": "2026-05-01",
+        "days": 3,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 18600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 55800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 41000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 23000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 28000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 9805 4247 5885, PAN BUWPS8969T. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00024",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2185",
+        "admission_date": "2026-03-04",
+        "days": 4,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 12500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 50000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 16000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 30000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 18000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00025",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2143",
+        "admission_date": "2026-10-18",
+        "days": 2,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 17100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 34200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 44000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 10000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 9000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00026",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2122",
+        "admission_date": "2026-07-19",
+        "days": 6,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 11700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 70200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 21000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 22000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 6000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3501 7437 1718, PAN TNVPM7658V. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00027",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2272",
+        "admission_date": "2026-08-23",
+        "days": 2,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 12000,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 24000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 30000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 20000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 22000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00028",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2101",
+        "admission_date": "2026-11-18",
+        "days": 4,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 13700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 54800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 37000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 4000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 11000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3433 0958 9196, PAN VTYPS9443A. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00029",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2272",
+        "admission_date": "2026-08-10",
+        "days": 2,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 9700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 19400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 47000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 27000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 2000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2574 4248 7858, PAN OPJPP8755E. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00030",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2294",
+        "admission_date": "2026-08-05",
+        "days": 3,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 14000,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 42000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 43000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 24000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 21000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 17000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00031",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2122",
+        "admission_date": "2026-07-08",
+        "days": 4,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 15300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 61200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 42000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 16000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 18000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 8868 9841 8426, PAN YSQPM4762H. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00032",
+      "scenario": "proportionate_deduction",
+      "claim": {
+        "policy_id": "P-2260",
+        "admission_date": "2026-03-26",
+        "days": 3,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 17400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 52200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 20000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 17000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 12000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 8191 2899 4525, PAN HIJPP7679F. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00033",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2152",
+        "admission_date": "2026-11-26",
+        "days": 4,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 9300,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 37200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 30000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 9000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 17000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3850 1689 7343, PAN PXCPP0265J. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00034",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2105",
+        "admission_date": "2026-05-30",
+        "days": 2,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 10000,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 20000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 15000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 7000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 27000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 11000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00035",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2106",
+        "admission_date": "2024-01-20",
+        "days": 6,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 11600,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 69600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 11000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 24000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 17000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 11000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 5881 9110 3603, PAN KYMPD0491I. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00036",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2247",
+        "admission_date": "2026-05-30",
+        "days": 4,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 10600,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 42400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 9000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 29000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 12000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 7170 5686 2178, PAN TLFPS4742N. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00037",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2190",
+        "admission_date": "2026-10-27",
+        "days": 6,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "deluxe",
+        "room_tariff_per_day": 12800,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 76800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 23000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 30000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00038",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2281",
+        "admission_date": "2026-11-16",
+        "days": 5,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 17400,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 87000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 14000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 21000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 30000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00039",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2220",
+        "admission_date": "2026-09-10",
+        "days": 6,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 18600,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 111600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 8000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 28000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 29000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00040",
+      "scenario": "uniform_billing",
+      "claim": {
+        "policy_id": "P-2171",
+        "admission_date": "2026-04-20",
+        "days": 4,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 20200,
+        "icu_days": 0,
+        "billing_practice": "uniform",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 80800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 55000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 14000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 28000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 15000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2519 8435 9192, PAN WTPPK4704P. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00041",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2149",
+        "admission_date": "2026-11-27",
+        "days": 3,
+        "condition_category": "gender_reassignment",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 10000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 25000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 6000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00042",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2215",
+        "admission_date": "2026-08-28",
+        "days": 4,
+        "condition_category": "breach_of_law_injury",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 16800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 9000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 19000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 17000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00043",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2246",
+        "admission_date": "2026-10-02",
+        "days": 3,
+        "condition_category": "adventure_sports_injury",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3900,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 11700
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 37000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 16000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 23000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 9000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00044",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2183",
+        "admission_date": "2026-11-08",
+        "days": 6,
+        "condition_category": "weight_control_surgery",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 24600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 50000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 7000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 27000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00045",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2107",
+        "admission_date": "2026-01-14",
+        "days": 2,
+        "condition_category": "excluded_provider",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 8600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 40000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 16000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 24000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00046",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2232",
+        "admission_date": "2026-11-10",
+        "days": 4,
+        "condition_category": "maternity",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 13200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 17000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 28000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 19000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 9000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 7983 3149 3520, PAN ICQPS6756D. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00047",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2206",
+        "admission_date": "2026-09-09",
+        "days": 3,
+        "condition_category": "dietary_supplements",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 9300
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 41000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 26000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 18000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 2000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3939 2244 8320, PAN EMDPD4589M. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00048",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2186",
+        "admission_date": "2025-07-11",
+        "days": 6,
+        "condition_category": "gender_reassignment",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 19200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 40000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 17000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 11000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00049",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2162",
+        "admission_date": "2026-11-10",
+        "days": 3,
+        "condition_category": "reconstruction_after_burns",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 41000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 30000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00050",
+      "scenario": "exclusion",
+      "claim": {
+        "policy_id": "P-2210",
+        "admission_date": "2026-06-22",
+        "days": 6,
+        "condition_category": "adventure_sports_injury",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 22800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 10000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 23000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 30000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00051",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2298",
+        "admission_date": "2026-07-12",
+        "days": 6,
+        "condition_category": "reconstruction_after_cancer",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 27000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 21000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 4000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 29000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00052",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2218",
+        "admission_date": "2026-11-22",
+        "days": 4,
+        "condition_category": "reconstruction_after_cancer",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 14400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 49000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 20000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 6000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00053",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2277",
+        "admission_date": "2026-10-12",
+        "days": 6,
+        "condition_category": "reconstruction_after_cancer",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 21600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 53000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 19000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 25000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00054",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2196",
+        "admission_date": "2026-11-24",
+        "days": 2,
+        "condition_category": "refractive_error_high",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 7200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 21000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 27000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 7000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 9000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00055",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2232",
+        "admission_date": "2026-11-08",
+        "days": 5,
+        "condition_category": "reconstruction_after_accident",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 17000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 23000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 7000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 7000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 15000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00056",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2205",
+        "admission_date": "2026-11-30",
+        "days": 6,
+        "condition_category": "refractive_error_high",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 21000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 37000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 19000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 33000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00057",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2220",
+        "admission_date": "2026-08-07",
+        "days": 2,
+        "condition_category": "ectopic_pregnancy",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 7600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 24000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 11000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 4419 2486 9919, PAN CKJPR9235M. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00058",
+      "scenario": "exclusion_exception",
+      "claim": {
+        "policy_id": "P-2183",
+        "admission_date": "2026-06-19",
+        "days": 4,
+        "condition_category": "reconstruction_after_cancer",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 15200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 49000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 13000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 17000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 4470 4821 3633, PAN AFPPB8735X. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00059",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2227",
+        "admission_date": "2024-11-01",
+        "days": 5,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 21000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 23000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 8000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 7000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 3000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00060",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2119",
+        "admission_date": "2021-12-15",
+        "days": 3,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 41000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 23000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00061",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2160",
+        "admission_date": "2021-04-22",
+        "days": 3,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 9300
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 28000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 10000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00062",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2212",
+        "admission_date": "2023-11-16",
+        "days": 3,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 12600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 25000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 21000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 8000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00063",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2145",
+        "admission_date": "2022-12-24",
+        "days": 6,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 20400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 37000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 4000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 29000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3380 7489 0826, PAN HRFPM7104A. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00064",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2203",
+        "admission_date": "2024-02-03",
+        "days": 2,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 8400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 20000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 16000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 22000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 8000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00065",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2159",
+        "admission_date": "2026-08-13",
+        "days": 5,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 23500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 52000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 27000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 19000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2510 3873 7376, PAN NNVPR2084D. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00066",
+      "scenario": "initial_waiting",
+      "claim": {
+        "policy_id": "P-2135",
+        "admission_date": "2022-04-23",
+        "days": 6,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 19800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 28000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 11000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 22000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3512 8299 3944, PAN EWMPN8183O. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00067",
+      "scenario": "accident_in_first_month",
+      "claim": {
+        "policy_id": "P-2197",
+        "admission_date": "2025-11-09",
+        "days": 5,
+        "condition_category": "accident_fracture",
+        "accident": true,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 19000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 23000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 30000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 17000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00068",
+      "scenario": "accident_in_first_month",
+      "claim": {
+        "policy_id": "P-2236",
+        "admission_date": "2022-03-31",
+        "days": 4,
+        "condition_category": "accident_head_injury",
+        "accident": true,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 14400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 45000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 16000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 33000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00069",
+      "scenario": "accident_in_first_month",
+      "claim": {
+        "policy_id": "P-2292",
+        "admission_date": "2022-07-21",
+        "days": 4,
+        "condition_category": "accident_fracture",
+        "accident": true,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 15200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 51000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 21000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 30000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00070",
+      "scenario": "accident_in_first_month",
+      "claim": {
+        "policy_id": "P-2233",
+        "admission_date": "2024-03-12",
+        "days": 6,
+        "condition_category": "accident_fracture",
+        "accident": true,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 25800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 16000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 4000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 10000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00071",
+      "scenario": "accident_in_first_month",
+      "claim": {
+        "policy_id": "P-2221",
+        "admission_date": "2025-10-01",
+        "days": 3,
+        "condition_category": "accident_head_injury",
+        "accident": true,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 11400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 35000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 27000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 13000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00072",
+      "scenario": "accident_in_first_month",
+      "claim": {
+        "policy_id": "P-2160",
+        "admission_date": "2021-04-14",
+        "days": 4,
+        "condition_category": "accident_fracture",
+        "accident": true,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 14000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 56000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 4000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 21000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 7000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 6634 9228 3026, PAN MUKPN2621N. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00073",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2116",
+        "admission_date": "2022-03-23",
+        "days": 3,
+        "condition_category": "sinusitis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 11100
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 41000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 12000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 12000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 6000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 6932 5258 2098, PAN GOWPD9983O. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00074",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2190",
+        "admission_date": "2023-01-09",
+        "days": 3,
+        "condition_category": "hernia",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 49000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 10000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 29000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 5575 3648 1161, PAN ECQPB3559D. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00075",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2227",
+        "admission_date": "2025-05-31",
+        "days": 5,
+        "condition_category": "hernia",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 22000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 46000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 20000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 29000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 2000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00076",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2186",
+        "admission_date": "2025-12-30",
+        "days": 5,
+        "condition_category": "hernia",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 19000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 35000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 19000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 35000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00077",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2129",
+        "admission_date": "2025-02-02",
+        "days": 4,
+        "condition_category": "kidney_stone",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 17200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 27000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 15000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 16000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00078",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2130",
+        "admission_date": "2022-03-08",
+        "days": 4,
+        "condition_category": "kidney_stone",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 18400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 49000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 22000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 10000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 11000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00079",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2145",
+        "admission_date": "2023-10-05",
+        "days": 5,
+        "condition_category": "hernia",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 16000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 49000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 18000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 23000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 15000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00080",
+      "scenario": "specific_disease_waiting",
+      "claim": {
+        "policy_id": "P-2269",
+        "admission_date": "2023-09-03",
+        "days": 5,
+        "condition_category": "sinusitis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 22500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 25000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 30000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 25000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 17000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00081",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2232",
+        "admission_date": "2024-09-18",
+        "days": 3,
+        "condition_category": "asthma",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 11100
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 24000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 7000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 32000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2111 9203 8237, PAN AMKPS4618W. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00082",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2252",
+        "admission_date": "2023-05-29",
+        "days": 3,
+        "condition_category": "diabetes_complication",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 9900
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 14000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 21000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 9000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 6550 7362 4931, PAN HDSPM7934V. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00083",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2157",
+        "admission_date": "2023-04-09",
+        "days": 5,
+        "condition_category": "asthma",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 18000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 50000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 20000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 21000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00084",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2130",
+        "admission_date": "2022-04-12",
+        "days": 2,
+        "condition_category": "diabetes_complication",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4000,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 8000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 44000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 18000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 25000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00085",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2189",
+        "admission_date": "2026-11-25",
+        "days": 6,
+        "condition_category": "thyroid_disorder",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3000,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 18000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 18000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 17000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 3000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 8000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 9667 7342 7006, PAN KGVPP7798M. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00086",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2286",
+        "admission_date": "2024-10-11",
+        "days": 3,
+        "condition_category": "hypertension_complication",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 10500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 30000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 5000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2509 9094 7374, PAN ETKPR4345D. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00087",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2232",
+        "admission_date": "2024-08-28",
+        "days": 5,
+        "condition_category": "asthma",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 21000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 17000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 26000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 5000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 2000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00088",
+      "scenario": "pre_existing_waiting",
+      "claim": {
+        "policy_id": "P-2296",
+        "admission_date": "2026-08-08",
+        "days": 2,
+        "condition_category": "asthma",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 9600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 17000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 18000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 23000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 8000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00089",
+      "scenario": "missing_condition_category",
+      "claim": {
+        "policy_id": "P-2176",
+        "admission_date": "2026-09-24",
+        "days": 3,
+        "condition_category": null,
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 14100
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 37000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 15000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 8000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 6379 5197 8248, PAN HNUPA3878Y. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00090",
+      "scenario": "missing_condition_category",
+      "claim": {
+        "policy_id": "P-2243",
+        "admission_date": "2026-11-03",
+        "days": 3,
+        "condition_category": null,
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 10500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 26000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 23000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 21000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 6000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2450 2951 0777, PAN XPRPM8960R. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00091",
+      "scenario": "missing_condition_category",
+      "claim": {
+        "policy_id": "P-2144",
+        "admission_date": "2026-07-31",
+        "days": 5,
+        "condition_category": null,
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 23000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 27000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 6000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 19000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 3000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00092",
+      "scenario": "missing_condition_category",
+      "claim": {
+        "policy_id": "P-2259",
+        "admission_date": "2023-12-30",
+        "days": 4,
+        "condition_category": null,
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 16400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 36000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 14000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 30000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 8762 6436 7524, PAN ZLHPP7468P. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00093",
+      "scenario": "missing_condition_category",
+      "claim": {
+        "policy_id": "P-2184",
+        "admission_date": "2026-07-29",
+        "days": 3,
+        "condition_category": null,
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 10200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 48000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 11000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 9000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 2000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00094",
+      "scenario": "missing_billing_practice",
+      "claim": {
+        "policy_id": "P-2269",
+        "admission_date": "2026-07-26",
+        "days": 2,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 17000,
+        "icu_days": 0,
+        "billing_practice": null,
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 34000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 18000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 9000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 24000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00095",
+      "scenario": "missing_billing_practice",
+      "claim": {
+        "policy_id": "P-2116",
+        "admission_date": "2026-06-11",
+        "days": 6,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 15200,
+        "icu_days": 0,
+        "billing_practice": null,
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 91200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 56000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 23000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 13000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 7000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 5807 9391 7306, PAN CEFPD2126K. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00096",
+      "scenario": "missing_billing_practice",
+      "claim": {
+        "policy_id": "P-2253",
+        "admission_date": "2026-11-05",
+        "days": 4,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 16900,
+        "icu_days": 0,
+        "billing_practice": null,
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 67600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 35000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 6000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 17000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00097",
+      "scenario": "missing_billing_practice",
+      "claim": {
+        "policy_id": "P-2170",
+        "admission_date": "2022-08-17",
+        "days": 2,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 18000,
+        "icu_days": 0,
+        "billing_practice": null,
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 36000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 47000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 22000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 28000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 7000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00098",
+      "scenario": "missing_billing_practice",
+      "claim": {
+        "policy_id": "P-2258",
+        "admission_date": "2026-11-07",
+        "days": 6,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "suite",
+        "room_tariff_per_day": 14600,
+        "icu_days": 0,
+        "billing_practice": null,
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 87600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 14000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 24000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 11000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00099",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2272",
+        "admission_date": "2026-06-23",
+        "days": 6,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1700,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 10200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 15000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 16000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 22000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 6000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 57000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00100",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2291",
+        "admission_date": "2026-11-06",
+        "days": 6,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1800,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 10800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 22000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 6000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 7000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 11000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 72000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00101",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2170",
+        "admission_date": "2023-03-10",
+        "days": 6,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1800,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 10800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 50000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 8000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 29000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 90000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3688 5274 1056, PAN PIWPD2285L. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00102",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2288",
+        "admission_date": "2026-09-09",
+        "days": 6,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2300,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 13800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 55000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 9000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 13000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 42000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 3450 2433 6908, PAN WWMPS3801P. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00103",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2263",
+        "admission_date": "2026-03-26",
+        "days": 6,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2200,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 13200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 34000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 22000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 90000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00104",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2202",
+        "admission_date": "2026-10-16",
+        "days": 6,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2200,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 13200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 60000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 23000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 11000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 7000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 84000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00105",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2147",
+        "admission_date": "2026-11-12",
+        "days": 6,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2200,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 13200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 16000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 9000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 18000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 15000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 69000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00106",
+      "scenario": "icu_limit",
+      "claim": {
+        "policy_id": "P-2218",
+        "admission_date": "2026-11-17",
+        "days": 6,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2700,
+        "icu_days": 3,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 16200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 45000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 20000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 23000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          },
+          {
+            "kind": "icu",
+            "description": "Intensive care, 3 days",
+            "amount": 66000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00107",
+      "scenario": "cataract_limit",
+      "claim": {
+        "policy_id": "P-2166",
+        "admission_date": "2026-08-27",
+        "days": 1,
+        "condition_category": "cataract",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 1500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 1 days",
+            "amount": 1500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 51000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 19000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 34000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          },
+          {
+            "kind": "implants_devices",
+            "description": "Intraocular lens",
+            "amount": 37000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00108",
+      "scenario": "cataract_limit",
+      "claim": {
+        "policy_id": "P-2117",
+        "admission_date": "2026-08-06",
+        "days": 1,
+        "condition_category": "cataract",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 1 days",
+            "amount": 2600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 53000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 28000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 5000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 16000
+          },
+          {
+            "kind": "implants_devices",
+            "description": "Intraocular lens",
+            "amount": 30000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2141 7893 6027, PAN SQIPP1107I. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00109",
+      "scenario": "cataract_limit",
+      "claim": {
+        "policy_id": "P-2258",
+        "admission_date": "2026-11-10",
+        "days": 1,
+        "condition_category": "cataract",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 1 days",
+            "amount": 2800
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 25000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 6000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 28000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 3000
+          },
+          {
+            "kind": "implants_devices",
+            "description": "Intraocular lens",
+            "amount": 26000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 5283 6540 6883, PAN HSEPB1647Z. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00110",
+      "scenario": "cataract_limit",
+      "claim": {
+        "policy_id": "P-2249",
+        "admission_date": "2026-10-29",
+        "days": 1,
+        "condition_category": "cataract",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 1 days",
+            "amount": 2300
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 51000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 6000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 33000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          },
+          {
+            "kind": "implants_devices",
+            "description": "Intraocular lens",
+            "amount": 25000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00111",
+      "scenario": "cataract_limit",
+      "claim": {
+        "policy_id": "P-2283",
+        "admission_date": "2026-05-09",
+        "days": 1,
+        "condition_category": "cataract",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 3000,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 1 days",
+            "amount": 3000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 29000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 15000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 34000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 18000
+          },
+          {
+            "kind": "implants_devices",
+            "description": "Intraocular lens",
+            "amount": 39000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00112",
+      "scenario": "cataract_limit",
+      "claim": {
+        "policy_id": "P-2206",
+        "admission_date": "2026-11-01",
+        "days": 1,
+        "condition_category": "cataract",
+        "accident": false,
+        "room_category": "general_ward",
+        "room_tariff_per_day": 2100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 1 days",
+            "amount": 2100
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 29000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 12000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 6000
+          },
+          {
+            "kind": "implants_devices",
+            "description": "Intraocular lens",
+            "amount": 29000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00113",
+      "scenario": "grace_gap",
+      "claim": {
+        "policy_id": "P-2196",
+        "admission_date": "2024-01-08",
+        "days": 3,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 13000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 4000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 13000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 17000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00114",
+      "scenario": "grace_gap",
+      "claim": {
+        "policy_id": "P-2190",
+        "admission_date": "2024-06-25",
+        "days": 5,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 23000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 24000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 23000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 23000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 8576 4335 3501, PAN TROPB9797P. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00115",
+      "scenario": "grace_gap",
+      "claim": {
+        "policy_id": "P-2209",
+        "admission_date": "2026-04-10",
+        "days": 3,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 32000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 30000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 28000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 9000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00116",
+      "scenario": "grace_gap",
+      "claim": {
+        "policy_id": "P-2240",
+        "admission_date": "2024-09-13",
+        "days": 3,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 18000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 14000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 18000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00117",
+      "scenario": "grace_gap",
+      "claim": {
+        "policy_id": "P-2190",
+        "admission_date": "2023-06-21",
+        "days": 2,
+        "condition_category": "pneumonia",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 2 days",
+            "amount": 9000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 56000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 10000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 24000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 13000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 6446 4329 3814, PAN HZUPB7576G. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00118",
+      "scenario": "grace_gap",
+      "claim": {
+        "policy_id": "P-2275",
+        "admission_date": "2022-06-19",
+        "days": 6,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": false,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 22200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 57000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 10000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 25000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 2000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00119",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2166",
+        "admission_date": "2026-08-11",
+        "days": 3,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 11100
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 17000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 19000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 21000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 9000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00120",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2174",
+        "admission_date": "2026-07-04",
+        "days": 3,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4800,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 14400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 37000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 12000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 11000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 3000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00121",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2267",
+        "admission_date": "2026-04-30",
+        "days": 3,
+        "condition_category": "cardiac_angioplasty",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4200,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 12600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 28000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 13000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00122",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2255",
+        "admission_date": "2026-06-09",
+        "days": 4,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4300,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 17200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 57000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 18000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 35000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 5000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 4643 7190 7448, PAN NZSPS1933H. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00123",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2286",
+        "admission_date": "2026-10-02",
+        "days": 3,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13200
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 15000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 30000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 35000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 3000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    },
+    {
+      "claim_id": "CLM-00124",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2179",
+        "admission_date": "2026-06-11",
+        "days": 3,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 13500
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 50000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 22000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 14000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00125",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2222",
+        "admission_date": "2026-10-16",
+        "days": 4,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3100,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 12400
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 26000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 5000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 7000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 17000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 2546 3239 7199, PAN HRHPP0955Z. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00126",
+      "scenario": "non_disclosure",
+      "claim": {
+        "policy_id": "P-2128",
+        "admission_date": "2026-09-19",
+        "days": 6,
+        "condition_category": "dengue",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 4600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 27600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 12000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 15000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 15000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 10000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00127",
+      "scenario": "moratorium",
+      "claim": {
+        "policy_id": "P-2104",
+        "admission_date": "2026-09-17",
+        "days": 5,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3400,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 5 days",
+            "amount": 17000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 29000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 7000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 11000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 12000
+          }
+        ],
+        "notes": "Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00128",
+      "scenario": "moratorium",
+      "claim": {
+        "policy_id": "P-2226",
+        "admission_date": "2026-09-14",
+        "days": 6,
+        "condition_category": "infection_fever",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3600,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 6 days",
+            "amount": 21600
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 32000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 17000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 31000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Identity documents seen at admission: Aadhaar 8632 8503 5979, PAN HKGPB9781P. Patient stable at discharge."
+      }
+    },
+    {
+      "claim_id": "CLM-00129",
+      "scenario": "moratorium",
+      "claim": {
+        "policy_id": "P-2125",
+        "admission_date": "2026-10-04",
+        "days": 3,
+        "condition_category": "appendicitis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3700,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 3 days",
+            "amount": 11100
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 57000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 25000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 23000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 3000
+          }
+        ],
+        "notes": "Admitted through emergency; discharged on oral medication."
+      }
+    },
+    {
+      "claim_id": "CLM-00130",
+      "scenario": "moratorium",
+      "claim": {
+        "policy_id": "P-2231",
+        "admission_date": "2026-04-01",
+        "days": 4,
+        "condition_category": "gastroenteritis",
+        "accident": false,
+        "room_category": "twin_sharing",
+        "room_tariff_per_day": 3500,
+        "icu_days": 0,
+        "billing_practice": "room_category",
+        "non_disclosure_alleged": true,
+        "line_items": [
+          {
+            "kind": "room",
+            "description": "Room charges, 4 days",
+            "amount": 14000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Surgeon and consultant fees",
+            "amount": 31000
+          },
+          {
+            "kind": "associated_medical_expense",
+            "description": "Nursing and operation theatre",
+            "amount": 16000
+          },
+          {
+            "kind": "pharmacy_consumables",
+            "description": "Medicines and consumables",
+            "amount": 34000
+          },
+          {
+            "kind": "diagnostics",
+            "description": "Laboratory and imaging",
+            "amount": 4000
+          }
+        ],
+        "notes": "Discharged with follow-up advised in two weeks."
+      }
+    }
+  ]
+}

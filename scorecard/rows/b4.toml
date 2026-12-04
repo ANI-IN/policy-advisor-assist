@@ -1,0 +1,13 @@
+# Section 4 scorecard row (design section 7). Red before the end of section 4: there is no
+# mk/review.mk before section 4 and no tested portability credit module until its end.
+# make mutate-check runs mutmut on src/policy_advisor/portability/credit.py with tests/review
+# and exits 1 when the score is under the threshold in mutation/mutmut.cfg ([scope] threshold).
+# mutmut needs Linux: on Windows the runner starts the python:3.12-slim container, so Docker
+# must be running there.
+
+[[row]]
+name = "Mutation score"
+block = "B4"
+command = "make mutate-check"
+pass_when = "exit code 0"
+timeout = 1800

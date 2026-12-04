@@ -1,0 +1,22 @@
+# See sections/01-spec-driven-development/state.toml for the format.
+
+[[area]]
+name = "team-ready repository and MCP server"
+present_from = 2
+starter_through = 2
+paths = [
+  "CLAUDE.md",
+  ".claude/",
+  ".mcp.json",
+  "src/policy_advisor/mcp_server.py",
+  "src/policy_advisor/mcp/",
+  "scripts/mcp_client.py",
+  "openapi/v2.yaml",
+  "tests/mcp/",
+  "mk/mcp.mk",
+]
+starter = [
+  { path = "src/policy_advisor/mcp_server.py", source = "lab/mcp_server.py" },  # two tools; search_clauses and the wording resource are yours to add; one planted fault
+  { path = "tests/mcp/conftest.py", source = "lab/conftest.py" },              # tests for your pieces skip with a reason until they exist
+  { path = ".mcp.json", delete = true },                                       # you register the server
+]

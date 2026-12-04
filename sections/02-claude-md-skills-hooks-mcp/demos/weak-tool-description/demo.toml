@@ -1,0 +1,18 @@
+title = "Tool description A/B: does the agent pass the admission date"
+base = "end of 02"
+live = true
+message = "Shorten the get_clauses_in_force description"
+files = [{ path = "src/policy_advisor/mcp_server.py", source = "mcp_server.py" }]
+commands = [
+  ["git", "diff", "start"],
+  ["uv", "run", "--frozen", "python", "-m", "pytest", "tests/mcp/test_server_contract.py", "-q", "-p", "no:cacheprovider"],
+  ["git", "checkout", "start", "--", "src/policy_advisor/mcp_server.py"],
+  ["uv", "run", "--frozen", "python", "-m", "policy_advisor.mcp.dryrun", "ab", "--runs", "1", "--use-claude-login"],
+  ["git", "checkout", "HEAD", "--", "src/policy_advisor/mcp_server.py"],
+]
+expect = """The contract test that every date parameter says which date fails on the weak description.
+Then Claude Code answers the same question about an admission on 10 March 2026 twice: once with
+the weak description ("Gets the clauses for a policy.") and once with the precise one. The A/B
+builds the weak variant itself, so the precise file is restored for the run and the weak one put
+back after it. Watch whether each run calls get_clauses_in_force with as_of set to the admission
+date. Needs Claude Code signed in on this machine (or ANTHROPIC_API_KEY)."""

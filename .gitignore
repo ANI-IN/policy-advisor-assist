@@ -1,0 +1,26 @@
+# Local state
+var/
+workspaces/
+.env
+.venv/
+
+# Models and caches
+models/
+*.onnx
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.coverage
+coverage.xml
+htmlcov/
+mutants/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

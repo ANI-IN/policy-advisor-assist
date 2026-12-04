@@ -1,0 +1,1055 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "customers": [
+    {
+      "customer_id": "C-0001",
+      "name": "Rohan Bhat",
+      "email": "rohan.bhat.0001@example.invalid",
+      "mobile": "+91 58510 33472",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0002",
+      "name": "Kiran Menon",
+      "email": "kiran.menon.0002@example.invalid",
+      "mobile": "+91 57225 25834",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0003",
+      "name": "Farhan Singh",
+      "email": "farhan.singh.0003@example.invalid",
+      "mobile": "+91 53783 93814",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0004",
+      "name": "Vidya Rao",
+      "email": "vidya.rao.0004@example.invalid",
+      "mobile": "+91 52920 58967",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0005",
+      "name": "Manav Gill",
+      "email": "manav.gill.0005@example.invalid",
+      "mobile": "+91 55269 83705",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0006",
+      "name": "Manav Verma",
+      "email": "manav.verma.0006@example.invalid",
+      "mobile": "+91 54488 79519",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0007",
+      "name": "Aarav Shah",
+      "email": "aarav.shah.0007@example.invalid",
+      "mobile": "+91 58362 22242",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0008",
+      "name": "Deepa Verma",
+      "email": "deepa.verma.0008@example.invalid",
+      "mobile": "+91 57550 69885",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0009",
+      "name": "Omkar Kulkarni",
+      "email": "omkar.kulkarni.0009@example.invalid",
+      "mobile": "+91 50353 20634",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0010",
+      "name": "Neha Bhat",
+      "email": "neha.bhat.0010@example.invalid",
+      "mobile": "+91 56246 90682",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0011",
+      "name": "Uday Chopra",
+      "email": "uday.chopra.0011@example.invalid",
+      "mobile": "+91 50264 63128",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0012",
+      "name": "Gauri Sethi",
+      "email": "gauri.sethi.0012@example.invalid",
+      "mobile": "+91 51157 05734",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0013",
+      "name": "Devika Das",
+      "email": "devika.das.0013@example.invalid",
+      "mobile": "+91 58502 99490",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0014",
+      "name": "Aditi Desai",
+      "email": "aditi.desai.0014@example.invalid",
+      "mobile": "+91 56680 45439",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0015",
+      "name": "Omkar Shah",
+      "email": "omkar.shah.0015@example.invalid",
+      "mobile": "+91 59719 21317",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0016",
+      "name": "Farhan Pandey",
+      "email": "farhan.pandey.0016@example.invalid",
+      "mobile": "+91 59514 35579",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0017",
+      "name": "Varun Bhat",
+      "email": "varun.bhat.0017@example.invalid",
+      "mobile": "+91 56895 09073",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0018",
+      "name": "Akash Chopra",
+      "email": "akash.chopra.0018@example.invalid",
+      "mobile": "+91 59616 72685",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0019",
+      "name": "Arjun Shah",
+      "email": "arjun.shah.0019@example.invalid",
+      "mobile": "+91 55998 49155",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0020",
+      "name": "Pallavi Iyer",
+      "email": "pallavi.iyer.0020@example.invalid",
+      "mobile": "+91 51397 87705",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0021",
+      "name": "Vidya Bhat",
+      "email": "vidya.bhat.0021@example.invalid",
+      "mobile": "+91 57090 99202",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0022",
+      "name": "Varun Menon",
+      "email": "varun.menon.0022@example.invalid",
+      "mobile": "+91 53934 73485",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0023",
+      "name": "Uday Patil",
+      "email": "uday.patil.0023@example.invalid",
+      "mobile": "+91 58952 54778",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0024",
+      "name": "Deepa Nair",
+      "email": "deepa.nair.0024@example.invalid",
+      "mobile": "+91 58755 90434",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0025",
+      "name": "Suresh Pillai",
+      "email": "suresh.pillai.0025@example.invalid",
+      "mobile": "+91 50220 54819",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0026",
+      "name": "Arjun Joshi",
+      "email": "arjun.joshi.0026@example.invalid",
+      "mobile": "+91 55729 79929",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0027",
+      "name": "Aarav Agarwal",
+      "email": "aarav.agarwal.0027@example.invalid",
+      "mobile": "+91 54354 67994",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0028",
+      "name": "Pallavi Nair",
+      "email": "pallavi.nair.0028@example.invalid",
+      "mobile": "+91 51497 50360",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0029",
+      "name": "Meera Kapoor",
+      "email": "meera.kapoor.0029@example.invalid",
+      "mobile": "+91 51990 55135",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0030",
+      "name": "Manav Reddy",
+      "email": "manav.reddy.0030@example.invalid",
+      "mobile": "+91 51309 36564",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0031",
+      "name": "Omkar Patil",
+      "email": "omkar.patil.0031@example.invalid",
+      "mobile": "+91 59949 46569",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0032",
+      "name": "Kiran Agarwal",
+      "email": "kiran.agarwal.0032@example.invalid",
+      "mobile": "+91 57870 59134",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0033",
+      "name": "Vidya Saxena",
+      "email": "vidya.saxena.0033@example.invalid",
+      "mobile": "+91 58303 02880",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0034",
+      "name": "Harsh Reddy",
+      "email": "harsh.reddy.0034@example.invalid",
+      "mobile": "+91 52429 36424",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0035",
+      "name": "Devika Kapoor",
+      "email": "devika.kapoor.0035@example.invalid",
+      "mobile": "+91 51315 33207",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0036",
+      "name": "Rohan Nair",
+      "email": "rohan.nair.0036@example.invalid",
+      "mobile": "+91 51875 06796",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0037",
+      "name": "Harsh Shah",
+      "email": "harsh.shah.0037@example.invalid",
+      "mobile": "+91 59327 77808",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0038",
+      "name": "Varun Pandey",
+      "email": "varun.pandey.0038@example.invalid",
+      "mobile": "+91 51024 63310",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0039",
+      "name": "Neha Gill",
+      "email": "neha.gill.0039@example.invalid",
+      "mobile": "+91 55151 68262",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0040",
+      "name": "Farhan Sharma",
+      "email": "farhan.sharma.0040@example.invalid",
+      "mobile": "+91 50178 97572",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0041",
+      "name": "Shreya Kapoor",
+      "email": "shreya.kapoor.0041@example.invalid",
+      "mobile": "+91 59848 74542",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0042",
+      "name": "Tanvi Patil",
+      "email": "tanvi.patil.0042@example.invalid",
+      "mobile": "+91 55862 13579",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0043",
+      "name": "Kiran Bhat",
+      "email": "kiran.bhat.0043@example.invalid",
+      "mobile": "+91 53330 19842",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0044",
+      "name": "Vidya Joshi",
+      "email": "vidya.joshi.0044@example.invalid",
+      "mobile": "+91 56087 15135",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0045",
+      "name": "Lakshmi Joshi",
+      "email": "lakshmi.joshi.0045@example.invalid",
+      "mobile": "+91 59139 00563",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0046",
+      "name": "Pranav Pillai",
+      "email": "pranav.pillai.0046@example.invalid",
+      "mobile": "+91 57093 80171",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0047",
+      "name": "Suresh Agarwal",
+      "email": "suresh.agarwal.0047@example.invalid",
+      "mobile": "+91 52888 38459",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0048",
+      "name": "Meera Shah",
+      "email": "meera.shah.0048@example.invalid",
+      "mobile": "+91 51109 64579",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0049",
+      "name": "Suresh Singh",
+      "email": "suresh.singh.0049@example.invalid",
+      "mobile": "+91 52042 85420",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0050",
+      "name": "Isha Singh",
+      "email": "isha.singh.0050@example.invalid",
+      "mobile": "+91 58274 05727",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0051",
+      "name": "Meera Pillai",
+      "email": "meera.pillai.0051@example.invalid",
+      "mobile": "+91 54933 15742",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0052",
+      "name": "Kiran Rao",
+      "email": "kiran.rao.0052@example.invalid",
+      "mobile": "+91 54594 03895",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0053",
+      "name": "Sanjay Pillai",
+      "email": "sanjay.pillai.0053@example.invalid",
+      "mobile": "+91 53056 00591",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0054",
+      "name": "Devika Mishra",
+      "email": "devika.mishra.0054@example.invalid",
+      "mobile": "+91 56947 55313",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0055",
+      "name": "Isha Iyer",
+      "email": "isha.iyer.0055@example.invalid",
+      "mobile": "+91 54102 04036",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0056",
+      "name": "Farhan Shah",
+      "email": "farhan.shah.0056@example.invalid",
+      "mobile": "+91 58246 37294",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0057",
+      "name": "Arjun Pillai",
+      "email": "arjun.pillai.0057@example.invalid",
+      "mobile": "+91 55278 30862",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0058",
+      "name": "Pranav Agarwal",
+      "email": "pranav.agarwal.0058@example.invalid",
+      "mobile": "+91 51108 33610",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0059",
+      "name": "Varun Pillai",
+      "email": "varun.pillai.0059@example.invalid",
+      "mobile": "+91 50355 58846",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0060",
+      "name": "Manav Iyer",
+      "email": "manav.iyer.0060@example.invalid",
+      "mobile": "+91 50288 65757",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0061",
+      "name": "Varun Das",
+      "email": "varun.das.0061@example.invalid",
+      "mobile": "+91 52229 67178",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0062",
+      "name": "Sakshi Bhat",
+      "email": "sakshi.bhat.0062@example.invalid",
+      "mobile": "+91 54505 36045",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0063",
+      "name": "Gauri Nair",
+      "email": "gauri.nair.0063@example.invalid",
+      "mobile": "+91 51142 03175",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0064",
+      "name": "Omkar Pillai",
+      "email": "omkar.pillai.0064@example.invalid",
+      "mobile": "+91 51323 54971",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0065",
+      "name": "Uday Nair",
+      "email": "uday.nair.0065@example.invalid",
+      "mobile": "+91 59331 38394",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0066",
+      "name": "Sanjay Das",
+      "email": "sanjay.das.0066@example.invalid",
+      "mobile": "+91 56506 16431",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0067",
+      "name": "Ananya Saxena",
+      "email": "ananya.saxena.0067@example.invalid",
+      "mobile": "+91 55596 60696",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0068",
+      "name": "Ananya Shah",
+      "email": "ananya.shah.0068@example.invalid",
+      "mobile": "+91 54457 96073",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0069",
+      "name": "Farhan Menon",
+      "email": "farhan.menon.0069@example.invalid",
+      "mobile": "+91 50885 59890",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0070",
+      "name": "Bhavna Agarwal",
+      "email": "bhavna.agarwal.0070@example.invalid",
+      "mobile": "+91 56894 32937",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0071",
+      "name": "Sakshi Rao",
+      "email": "sakshi.rao.0071@example.invalid",
+      "mobile": "+91 58829 60620",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0072",
+      "name": "Harsh Patil",
+      "email": "harsh.patil.0072@example.invalid",
+      "mobile": "+91 52893 10441",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0073",
+      "name": "Kiran Agarwal",
+      "email": "kiran.agarwal.0073@example.invalid",
+      "mobile": "+91 51901 26393",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0074",
+      "name": "Meera Das",
+      "email": "meera.das.0074@example.invalid",
+      "mobile": "+91 53080 23443",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0075",
+      "name": "Bhavna Pandey",
+      "email": "bhavna.pandey.0075@example.invalid",
+      "mobile": "+91 52180 84783",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0076",
+      "name": "Suresh Pillai",
+      "email": "suresh.pillai.0076@example.invalid",
+      "mobile": "+91 52198 44247",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0077",
+      "name": "Farhan Joshi",
+      "email": "farhan.joshi.0077@example.invalid",
+      "mobile": "+91 52575 10153",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0078",
+      "name": "Uday Desai",
+      "email": "uday.desai.0078@example.invalid",
+      "mobile": "+91 55529 40249",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0079",
+      "name": "Pallavi Agarwal",
+      "email": "pallavi.agarwal.0079@example.invalid",
+      "mobile": "+91 57961 48244",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0080",
+      "name": "Aarav Chopra",
+      "email": "aarav.chopra.0080@example.invalid",
+      "mobile": "+91 52441 62736",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0081",
+      "name": "Vidya Saxena",
+      "email": "vidya.saxena.0081@example.invalid",
+      "mobile": "+91 50691 84496",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0082",
+      "name": "Sanjay Agarwal",
+      "email": "sanjay.agarwal.0082@example.invalid",
+      "mobile": "+91 59353 17891",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0083",
+      "name": "Manav Shah",
+      "email": "manav.shah.0083@example.invalid",
+      "mobile": "+91 53447 99395",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0084",
+      "name": "Tanvi Verma",
+      "email": "tanvi.verma.0084@example.invalid",
+      "mobile": "+91 52333 07385",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0085",
+      "name": "Pallavi Sharma",
+      "email": "pallavi.sharma.0085@example.invalid",
+      "mobile": "+91 54398 22222",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0086",
+      "name": "Harsh Desai",
+      "email": "harsh.desai.0086@example.invalid",
+      "mobile": "+91 57056 03639",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0087",
+      "name": "Chetan Desai",
+      "email": "chetan.desai.0087@example.invalid",
+      "mobile": "+91 53161 23557",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0088",
+      "name": "Shreya Rao",
+      "email": "shreya.rao.0088@example.invalid",
+      "mobile": "+91 58110 98686",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0089",
+      "name": "Sakshi Bhat",
+      "email": "sakshi.bhat.0089@example.invalid",
+      "mobile": "+91 56349 35465",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0090",
+      "name": "Sanjay Pillai",
+      "email": "sanjay.pillai.0090@example.invalid",
+      "mobile": "+91 59323 47592",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0091",
+      "name": "Jatin Gill",
+      "email": "jatin.gill.0091@example.invalid",
+      "mobile": "+91 51357 83849",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0092",
+      "name": "Neha Bhat",
+      "email": "neha.bhat.0092@example.invalid",
+      "mobile": "+91 51030 67268",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0093",
+      "name": "Akash Patil",
+      "email": "akash.patil.0093@example.invalid",
+      "mobile": "+91 56410 72071",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0094",
+      "name": "Rohan Patil",
+      "email": "rohan.patil.0094@example.invalid",
+      "mobile": "+91 53483 51444",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0095",
+      "name": "Kavya Bhat",
+      "email": "kavya.bhat.0095@example.invalid",
+      "mobile": "+91 56817 54599",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0096",
+      "name": "Omkar Joshi",
+      "email": "omkar.joshi.0096@example.invalid",
+      "mobile": "+91 56066 08849",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0097",
+      "name": "Pranav Reddy",
+      "email": "pranav.reddy.0097@example.invalid",
+      "mobile": "+91 54203 29225",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0098",
+      "name": "Omkar Rao",
+      "email": "omkar.rao.0098@example.invalid",
+      "mobile": "+91 59945 82881",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0099",
+      "name": "Aditi Bhat",
+      "email": "aditi.bhat.0099@example.invalid",
+      "mobile": "+91 52200 07993",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0100",
+      "name": "Pallavi Gill",
+      "email": "pallavi.gill.0100@example.invalid",
+      "mobile": "+91 52385 56642",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0101",
+      "name": "Tanvi Reddy",
+      "email": "tanvi.reddy.0101@example.invalid",
+      "mobile": "+91 54156 79934",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0102",
+      "name": "Kiran Patil",
+      "email": "kiran.patil.0102@example.invalid",
+      "mobile": "+91 55215 65194",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0103",
+      "name": "Jatin Rao",
+      "email": "jatin.rao.0103@example.invalid",
+      "mobile": "+91 59433 66710",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0104",
+      "name": "Varun Desai",
+      "email": "varun.desai.0104@example.invalid",
+      "mobile": "+91 53486 56404",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0105",
+      "name": "Ritu Gill",
+      "email": "ritu.gill.0105@example.invalid",
+      "mobile": "+91 52951 70667",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0106",
+      "name": "Harsh Saxena",
+      "email": "harsh.saxena.0106@example.invalid",
+      "mobile": "+91 59560 91722",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0107",
+      "name": "Uday Sharma",
+      "email": "uday.sharma.0107@example.invalid",
+      "mobile": "+91 53574 31544",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0108",
+      "name": "Kiran Mishra",
+      "email": "kiran.mishra.0108@example.invalid",
+      "mobile": "+91 56790 32493",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0109",
+      "name": "Meera Iyer",
+      "email": "meera.iyer.0109@example.invalid",
+      "mobile": "+91 53535 29812",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0110",
+      "name": "Akash Reddy",
+      "email": "akash.reddy.0110@example.invalid",
+      "mobile": "+91 52795 20173",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0111",
+      "name": "Rohan Shah",
+      "email": "rohan.shah.0111@example.invalid",
+      "mobile": "+91 50833 99068",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0112",
+      "name": "Naveen Desai",
+      "email": "naveen.desai.0112@example.invalid",
+      "mobile": "+91 58668 50541",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0113",
+      "name": "Isha Patil",
+      "email": "isha.patil.0113@example.invalid",
+      "mobile": "+91 53731 60688",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0114",
+      "name": "Kavya Agarwal",
+      "email": "kavya.agarwal.0114@example.invalid",
+      "mobile": "+91 54750 58270",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0115",
+      "name": "Meera Pillai",
+      "email": "meera.pillai.0115@example.invalid",
+      "mobile": "+91 53047 99998",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0116",
+      "name": "Pallavi Joshi",
+      "email": "pallavi.joshi.0116@example.invalid",
+      "mobile": "+91 50175 10153",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0117",
+      "name": "Devika Sharma",
+      "email": "devika.sharma.0117@example.invalid",
+      "mobile": "+91 52025 04155",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0118",
+      "name": "Omkar Verma",
+      "email": "omkar.verma.0118@example.invalid",
+      "mobile": "+91 53428 10110",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0119",
+      "name": "Omkar Desai",
+      "email": "omkar.desai.0119@example.invalid",
+      "mobile": "+91 50547 19243",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0120",
+      "name": "Yash Kapoor",
+      "email": "yash.kapoor.0120@example.invalid",
+      "mobile": "+91 51119 36499",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0121",
+      "name": "Ritu Bhat",
+      "email": "ritu.bhat.0121@example.invalid",
+      "mobile": "+91 51960 54141",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0122",
+      "name": "Vidya Pillai",
+      "email": "vidya.pillai.0122@example.invalid",
+      "mobile": "+91 52453 83505",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0123",
+      "name": "Kiran Bhat",
+      "email": "kiran.bhat.0123@example.invalid",
+      "mobile": "+91 57665 42526",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0124",
+      "name": "Suresh Menon",
+      "email": "suresh.menon.0124@example.invalid",
+      "mobile": "+91 51868 40571",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0125",
+      "name": "Meera Gill",
+      "email": "meera.gill.0125@example.invalid",
+      "mobile": "+91 55525 28211",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0126",
+      "name": "Farhan Patil",
+      "email": "farhan.patil.0126@example.invalid",
+      "mobile": "+91 59445 96370",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0127",
+      "name": "Neha Das",
+      "email": "neha.das.0127@example.invalid",
+      "mobile": "+91 59739 59272",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0128",
+      "name": "Aditi Mishra",
+      "email": "aditi.mishra.0128@example.invalid",
+      "mobile": "+91 51689 24593",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0129",
+      "name": "Sanjay Joshi",
+      "email": "sanjay.joshi.0129@example.invalid",
+      "mobile": "+91 57834 32058",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0130",
+      "name": "Rahul Nair",
+      "email": "rahul.nair.0130@example.invalid",
+      "mobile": "+91 51161 40775",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0131",
+      "name": "Neha Pillai",
+      "email": "neha.pillai.0131@example.invalid",
+      "mobile": "+91 51868 69132",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0132",
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma.0132@example.invalid",
+      "mobile": "+91 52853 74524",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0133",
+      "name": "Naveen Kapoor",
+      "email": "naveen.kapoor.0133@example.invalid",
+      "mobile": "+91 59581 84385",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0134",
+      "name": "Kiran Shah",
+      "email": "kiran.shah.0134@example.invalid",
+      "mobile": "+91 57364 85019",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0135",
+      "name": "Harsh Saxena",
+      "email": "harsh.saxena.0135@example.invalid",
+      "mobile": "+91 53447 23830",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0136",
+      "name": "Ananya Mishra",
+      "email": "ananya.mishra.0136@example.invalid",
+      "mobile": "+91 56966 74541",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0137",
+      "name": "Deepa Sethi",
+      "email": "deepa.sethi.0137@example.invalid",
+      "mobile": "+91 54786 19749",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0138",
+      "name": "Farhan Gill",
+      "email": "farhan.gill.0138@example.invalid",
+      "mobile": "+91 54079 42428",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0139",
+      "name": "Rohan Iyer",
+      "email": "rohan.iyer.0139@example.invalid",
+      "mobile": "+91 50378 01901",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0140",
+      "name": "Vidya Mishra",
+      "email": "vidya.mishra.0140@example.invalid",
+      "mobile": "+91 53386 45694",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0141",
+      "name": "Manav Saxena",
+      "email": "manav.saxena.0141@example.invalid",
+      "mobile": "+91 53877 63964",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0142",
+      "name": "Neha Kulkarni",
+      "email": "neha.kulkarni.0142@example.invalid",
+      "mobile": "+91 52877 83000",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0143",
+      "name": "Aditi Verma",
+      "email": "aditi.verma.0143@example.invalid",
+      "mobile": "+91 52982 04913",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0144",
+      "name": "Vidya Mishra",
+      "email": "vidya.mishra.0144@example.invalid",
+      "mobile": "+91 56481 95725",
+      "city": "Pune"
+    },
+    {
+      "customer_id": "C-0145",
+      "name": "Omkar Singh",
+      "email": "omkar.singh.0145@example.invalid",
+      "mobile": "+91 51917 45314",
+      "city": "Indore"
+    },
+    {
+      "customer_id": "C-0146",
+      "name": "Devika Chopra",
+      "email": "devika.chopra.0146@example.invalid",
+      "mobile": "+91 50731 81327",
+      "city": "Mysuru"
+    },
+    {
+      "customer_id": "C-0147",
+      "name": "Devika Menon",
+      "email": "devika.menon.0147@example.invalid",
+      "mobile": "+91 53462 40414",
+      "city": "Nagpur"
+    },
+    {
+      "customer_id": "C-0148",
+      "name": "Suresh Pandey",
+      "email": "suresh.pandey.0148@example.invalid",
+      "mobile": "+91 53185 56918",
+      "city": "Kochi"
+    },
+    {
+      "customer_id": "C-0149",
+      "name": "Vidya Gill",
+      "email": "vidya.gill.0149@example.invalid",
+      "mobile": "+91 55422 21375",
+      "city": "Jaipur"
+    },
+    {
+      "customer_id": "C-0150",
+      "name": "Neha Kulkarni",
+      "email": "neha.kulkarni.0150@example.invalid",
+      "mobile": "+91 59433 68040",
+      "city": "Nagpur"
+    }
+  ]
+}

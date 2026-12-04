@@ -1,0 +1,1726 @@
+openapi: 3.1.0
+info:
+  title: policy-advisor-assist
+  description: Clause store and coverage decision service over synthetic health insurance wordings. All
+    insurers, plans, policies and people are synthetic (acceler training material). Not approved for real
+    customer data.
+  version: 1.0.0
+paths:
+  /wordings:
+    post:
+      tags:
+      - wordings
+      summary: Ingest a wording version and its endorsements
+      description: Publisher callers only; idempotent on content hash; one transaction, all or nothing.
+      operationId: ingest_wording_wordings_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WordingDocument'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/IngestResponse'
+        '200':
+          description: Identical content was already stored; nothing changed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/IngestResponse'
+        '401':
+          description: Missing or unknown bearer token
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '403':
+          description: Forbidden
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '409':
+          description: Conflict with a stored version
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '422':
+          description: Validation failed or the request cannot be processed
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+      security:
+      - HTTPBearer: []
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: false
+        description: 'Repeat a POST safely: the same key with the same body from the same caller returns
+          the first response with Idempotent-Replayed: true; the same key with a different body is rejected
+          with 422 idempotency-key-reuse; the same key while the first request is still running gets 409
+          idempotency-request-in-progress. Keys expire after PA_IDEMPOTENCY_TTL_SECONDS.'
+        schema:
+          type: string
+          minLength: 1
+          maxLength: 255
+  /policies/{policy_id}:
+    get:
+      tags:
+      - policies
+      summary: Get a policy with its terms and prior cover
+      operationId: get_policy_policies__policy_id__get
+      security:
+      - HTTPBearer: []
+      parameters:
+      - name: policy_id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Policy Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Policy'
+        '401':
+          description: Missing or unknown bearer token
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '403':
+          description: Forbidden
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '404':
+          description: Not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '422':
+          description: Validation failed or the request cannot be processed
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+  /policies/{policy_id}/clauses:
+    get:
+      tags:
+      - policies
+      summary: Resolve the clauses in force for a policy on a date
+      description: 'The wording version in force at the start of the term containing ``as_of``, with the
+
+        endorsements effective on or before that term start.'
+      operationId: get_clauses_policies__policy_id__clauses_get
+      security:
+      - HTTPBearer: []
+      parameters:
+      - name: policy_id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Policy Id
+      - name: as_of
+        in: query
+        required: true
+        schema:
+          type: string
+          format: date
+          description: The date to resolve for, such as the admission date. Required.
+          title: As Of
+        description: The date to resolve for, such as the admission date. Required.
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Resolution'
+        '401':
+          description: Missing or unknown bearer token
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '403':
+          description: Forbidden
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '404':
+          description: Not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '422':
+          description: Validation failed or the request cannot be processed
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+  /coverage/evaluate:
+    post:
+      tags:
+      - coverage
+      summary: Decide whether a claim is covered and the payable amount
+      description: Every reason cites a clause id and version. Every decision writes an audit record.
+      operationId: evaluate_coverage_coverage_evaluate_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Claim'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/EvaluateResponse'
+        '401':
+          description: Missing or unknown bearer token
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '403':
+          description: Forbidden
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '404':
+          description: Not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '422':
+          description: Validation failed or the request cannot be processed
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '409':
+          description: Conflict with a stored version, or a request with the same Idempotency-Key is still
+            running
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+      security:
+      - HTTPBearer: []
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: false
+        description: 'Repeat a POST safely: the same key with the same body from the same caller returns
+          the first response with Idempotent-Replayed: true; the same key with a different body is rejected
+          with 422 idempotency-key-reuse; the same key while the first request is still running gets 409
+          idempotency-request-in-progress. Keys expire after PA_IDEMPOTENCY_TTL_SECONDS.'
+        schema:
+          type: string
+          minLength: 1
+          maxLength: 255
+  /audit/{decision_id}:
+    get:
+      tags:
+      - audit
+      summary: Read the audit record of a decision
+      description: A decision the caller may not see answers 404, as an unknown decision id does.
+      operationId: get_audit_audit__decision_id__get
+      security:
+      - HTTPBearer: []
+      parameters:
+      - name: decision_id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Decision Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuditRecord'
+        '401':
+          description: Missing or unknown bearer token
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '403':
+          description: Forbidden
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '404':
+          description: Not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '422':
+          description: Validation failed or the request cannot be processed
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+  /audit/{decision_id}/replay:
+    post:
+      tags:
+      - audit
+      summary: Re-run a recorded decision and compare it with the original
+      description: Denied or unknown decisions answer 404; a record that no longer validates answers 422.
+      operationId: replay_audit_audit__decision_id__replay_post
+      security:
+      - HTTPBearer: []
+      parameters:
+      - name: decision_id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Decision Id
+      - name: Idempotency-Key
+        in: header
+        required: false
+        description: 'Repeat a POST safely: the same key with the same body from the same caller returns
+          the first response with Idempotent-Replayed: true; the same key with a different body is rejected
+          with 422 idempotency-key-reuse; the same key while the first request is still running gets 409
+          idempotency-request-in-progress. Keys expire after PA_IDEMPOTENCY_TTL_SECONDS.'
+        schema:
+          type: string
+          minLength: 1
+          maxLength: 255
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReplayResult'
+        '401':
+          description: Missing or unknown bearer token
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '403':
+          description: Forbidden
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '404':
+          description: Not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '422':
+          description: Validation failed or the request cannot be processed
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        '409':
+          description: Conflict with a stored version, or a request with the same Idempotency-Key is still
+            running
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+  /healthz:
+    get:
+      tags:
+      - operations
+      summary: Liveness
+      operationId: healthz_healthz_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+  /readyz:
+    get:
+      tags:
+      - operations
+      summary: 'Readiness: database and registered checks'
+      operationId: readyz_readyz_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Readiness'
+        '503':
+          description: Not ready
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+components:
+  schemas:
+    AssociatedExpensesParams:
+      properties:
+        rule:
+          type: string
+          const: associated_expenses
+          title: Rule
+          default: associated_expenses
+        kinds:
+          items:
+            type: string
+            enum:
+            - room
+            - associated_medical_expense
+            - pharmacy_consumables
+            - implants_devices
+            - diagnostics
+            - icu
+          type: array
+          title: Kinds
+      additionalProperties: false
+      type: object
+      required:
+      - kinds
+      title: AssociatedExpensesParams
+      description: Definition of the line kinds that count as associated medical expenses.
+    AuditRecord:
+      properties:
+        decision_id:
+          type: string
+          title: Decision Id
+        recorded_at:
+          type: string
+          format: date-time
+          title: Recorded At
+        caller_id:
+          type: string
+          title: Caller Id
+        claim:
+          additionalProperties: true
+          type: object
+          title: Claim
+        resolution:
+          $ref: '#/components/schemas/ResolutionSummary'
+        clauses:
+          items:
+            $ref: '#/components/schemas/ClauseUse'
+          type: array
+          title: Clauses
+        decision:
+          $ref: '#/components/schemas/Decision'
+      type: object
+      required:
+      - decision_id
+      - recorded_at
+      - caller_id
+      - claim
+      - resolution
+      - clauses
+      - decision
+      title: AuditRecord
+      description: 'Stored for every ``POST /coverage/evaluate`` decision.
+
+
+        ``claim`` is the claim input without its personal fields (claim notes). ``clauses``
+
+        lists every clause in force with a content hash, so a replay can say exactly which
+
+        clause changed if a decision no longer reproduces.'
+    CisRow:
+      properties:
+        heading:
+          type: string
+          title: Heading
+        description:
+          type: string
+          title: Description
+        clause_ids:
+          items:
+            type: string
+          type: array
+          title: Clause Ids
+          default: []
+      additionalProperties: false
+      type: object
+      required:
+      - heading
+      - description
+      title: CisRow
+      description: One row of the Customer Information Sheet.
+    Citation:
+      properties:
+        clause_id:
+          type: string
+          title: Clause Id
+        version:
+          type: string
+          title: Version
+        wording_id:
+          type: string
+          title: Wording Id
+        endorsement_id:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Endorsement Id
+      type: object
+      required:
+      - clause_id
+      - version
+      - wording_id
+      title: Citation
+      description: 'Where a reason comes from: a clause at a wording version, possibly via an endorsement.'
+    Claim:
+      properties:
+        policy_id:
+          type: string
+          pattern: ^P-\d{4}$
+          title: Policy Id
+        admission_date:
+          type: string
+          format: date
+          title: Admission Date
+        days:
+          type: integer
+          maximum: 365.0
+          minimum: 1.0
+          title: Days
+        condition_category:
+          anyOf:
+          - type: string
+            maxLength: 80
+          - type: 'null'
+          title: Condition Category
+        accident:
+          type: boolean
+          title: Accident
+          default: false
+        room_category:
+          type: string
+          enum:
+          - general_ward
+          - twin_sharing
+          - single_private
+          - deluxe
+          - suite
+          title: Room Category
+        room_tariff_per_day:
+          type: integer
+          maximum: 10000000.0
+          minimum: 0.0
+          title: Room Tariff Per Day
+        icu_days:
+          type: integer
+          maximum: 365.0
+          minimum: 0.0
+          title: Icu Days
+          default: 0
+        billing_practice:
+          anyOf:
+          - type: string
+            enum:
+            - room_category
+            - uniform
+          - type: 'null'
+          title: Billing Practice
+        non_disclosure_alleged:
+          type: boolean
+          title: Non Disclosure Alleged
+          default: false
+        line_items:
+          items:
+            $ref: '#/components/schemas/LineItem'
+          type: array
+          maxItems: 200
+          minItems: 1
+          title: Line Items
+        notes:
+          anyOf:
+          - type: string
+            maxLength: 4000
+          - type: 'null'
+          title: Notes
+      additionalProperties: false
+      type: object
+      required:
+      - policy_id
+      - admission_date
+      - days
+      - room_category
+      - room_tariff_per_day
+      - line_items
+      title: Claim
+      description: 'A hospitalisation claim.
+
+
+        ``condition_category`` and ``billing_practice`` are optional on purpose: when the
+
+        engine needs one of them and it is missing, the decision is
+
+        ``insufficient_information`` instead of a guess.'
+    ClaimLimitParams:
+      properties:
+        rule:
+          type: string
+          const: claim_limit
+          title: Rule
+          default: claim_limit
+        categories:
+          items:
+            type: string
+          type: array
+          title: Categories
+        percent_of_sum_insured:
+          anyOf:
+          - type: integer
+            maximum: 100.0
+            minimum: 1.0
+          - type: 'null'
+          title: Percent Of Sum Insured
+        cap:
+          anyOf:
+          - type: integer
+            minimum: 1.0
+          - type: 'null'
+          title: Cap
+      additionalProperties: false
+      type: object
+      required:
+      - categories
+      title: ClaimLimitParams
+      description: A per-claim limit for the listed condition categories.
+    Clause:
+      properties:
+        clause_id:
+          type: string
+          pattern: ^[A-Z]{3}-[A-Z]{3}-\d+(\.\d+)*$
+          title: Clause Id
+          examples:
+          - ALD-BAS-4.5
+        parent_id:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Parent Id
+        kind:
+          type: string
+          enum:
+          - definition
+          - benefit
+          - exclusion
+          - exception
+          - sub_limit
+          - waiting_period
+          - condition
+          title: Kind
+        title:
+          type: string
+          maxLength: 200
+          minLength: 1
+          title: Title
+        text:
+          type: string
+          maxLength: 8000
+          minLength: 1
+          title: Text
+        params:
+          oneOf:
+          - $ref: '#/components/schemas/TextParams'
+          - $ref: '#/components/schemas/WaitingPeriodParams'
+          - $ref: '#/components/schemas/ExclusionParams'
+          - $ref: '#/components/schemas/ExceptionParams'
+          - $ref: '#/components/schemas/DailyLimitParams'
+          - $ref: '#/components/schemas/ClaimLimitParams'
+          - $ref: '#/components/schemas/CoPayParams'
+          - $ref: '#/components/schemas/AssociatedExpensesParams'
+          - $ref: '#/components/schemas/ProportionateDeductionParams'
+          - $ref: '#/components/schemas/GracePeriodParams'
+          - $ref: '#/components/schemas/ContinuityCreditParams'
+          - $ref: '#/components/schemas/MoratoriumParams'
+          title: Params
+          discriminator:
+            propertyName: rule
+            mapping:
+              associated_expenses: '#/components/schemas/AssociatedExpensesParams'
+              claim_limit: '#/components/schemas/ClaimLimitParams'
+              co_pay: '#/components/schemas/CoPayParams'
+              continuity_credit: '#/components/schemas/ContinuityCreditParams'
+              daily_limit: '#/components/schemas/DailyLimitParams'
+              exception: '#/components/schemas/ExceptionParams'
+              exclusion: '#/components/schemas/ExclusionParams'
+              grace_period: '#/components/schemas/GracePeriodParams'
+              moratorium: '#/components/schemas/MoratoriumParams'
+              proportionate_deduction: '#/components/schemas/ProportionateDeductionParams'
+              text: '#/components/schemas/TextParams'
+              waiting_period: '#/components/schemas/WaitingPeriodParams'
+      additionalProperties: false
+      type: object
+      required:
+      - clause_id
+      - kind
+      - title
+      - text
+      title: Clause
+      description: One numbered clause of a wording.
+    ClauseUse:
+      properties:
+        citation:
+          $ref: '#/components/schemas/Citation'
+        content_hash:
+          type: string
+          title: Content Hash
+      type: object
+      required:
+      - citation
+      - content_hash
+      title: ClauseUse
+      description: One resolved clause the decision was made under, fingerprinted.
+    CoPayParams:
+      properties:
+        rule:
+          type: string
+          const: co_pay
+          title: Rule
+          default: co_pay
+        percent:
+          type: integer
+          maximum: 100.0
+          minimum: 0.0
+          title: Percent
+      additionalProperties: false
+      type: object
+      required:
+      - percent
+      title: CoPayParams
+      description: The share of every admissible claim the policyholder pays.
+    ContinuityCreditParams:
+      properties:
+        rule:
+          type: string
+          const: continuity_credit
+          title: Rule
+          default: continuity_credit
+        limit:
+          type: string
+          const: previous_sum_insured
+          title: Limit
+          default: previous_sum_insured
+      additionalProperties: false
+      type: object
+      title: ContinuityCreditParams
+      description: Credit for earlier continuous cover is limited to the earlier sum insured.
+    DailyLimitParams:
+      properties:
+        rule:
+          type: string
+          const: daily_limit
+          title: Rule
+          default: daily_limit
+        applies_to:
+          type: string
+          enum:
+          - room
+          - icu
+          title: Applies To
+        percent_of_sum_insured:
+          type: integer
+          maximum: 100.0
+          minimum: 1.0
+          title: Percent Of Sum Insured
+        daily_cap:
+          anyOf:
+          - type: integer
+            minimum: 1.0
+          - type: 'null'
+          title: Daily Cap
+      additionalProperties: false
+      type: object
+      required:
+      - applies_to
+      - percent_of_sum_insured
+      title: DailyLimitParams
+      description: A per-day limit as a percentage of sum insured, optionally capped in rupees.
+    Decision:
+      properties:
+        policy_id:
+          type: string
+          title: Policy Id
+        admission_date:
+          type: string
+          format: date
+          title: Admission Date
+        wording_id:
+          type: string
+          title: Wording Id
+        term_no:
+          type: integer
+          title: Term No
+        outcome:
+          type: string
+          enum:
+          - covered
+          - covered_with_limits
+          - not_covered
+          - insufficient_information
+          title: Outcome
+        billed:
+          type: integer
+          title: Billed
+        claim_limit:
+          type: integer
+          title: Claim Limit
+        pre_copay_payable:
+          type: integer
+          title: Pre Copay Payable
+        payable:
+          type: integer
+          title: Payable
+        reasons:
+          items:
+            $ref: '#/components/schemas/Reason'
+          type: array
+          title: Reasons
+        missing_information:
+          items:
+            type: string
+          type: array
+          title: Missing Information
+          default: []
+        trace:
+          items:
+            $ref: '#/components/schemas/TraceStep'
+          type: array
+          title: Trace
+          default: []
+      type: object
+      required:
+      - policy_id
+      - admission_date
+      - wording_id
+      - term_no
+      - outcome
+      - billed
+      - claim_limit
+      - pre_copay_payable
+      - payable
+      - reasons
+      title: Decision
+      description: 'What the engine decided for one claim.
+
+
+        ``claim_limit`` is the most the claim can receive before co-pay: the sum insured
+
+        available after waiting-period credit, reduced by any per-condition limit. It is 0 when
+
+        nothing is payable.'
+    Endorsement:
+      properties:
+        endorsement_id:
+          type: string
+          pattern: ^END-[A-Z]{3}-[A-Z]{3}-\d{4}-\d{2}$
+          title: Endorsement Id
+        title:
+          type: string
+          maxLength: 200
+          minLength: 1
+          title: Title
+        text:
+          type: string
+          maxLength: 8000
+          minLength: 1
+          title: Text
+        effective_from:
+          type: string
+          format: date
+          title: Effective From
+        operation:
+          type: string
+          enum:
+          - replace
+          - add
+          - replace_exception
+          title: Operation
+        target_clause_id:
+          type: string
+          pattern: ^[A-Z]{3}-[A-Z]{3}-\d+(\.\d+)*$
+          title: Target Clause Id
+        clauses:
+          items:
+            $ref: '#/components/schemas/Clause'
+          type: array
+          minItems: 1
+          title: Clauses
+      additionalProperties: false
+      type: object
+      required:
+      - endorsement_id
+      - title
+      - text
+      - effective_from
+      - operation
+      - target_clause_id
+      - clauses
+      title: Endorsement
+      description: 'An insurer amendment to one clause of one wording version.
+
+
+        ``replace`` swaps the target clause for ``clauses[0]`` (same id, same kind); ``add``
+
+        introduces ``clauses[0]`` whose id is the target; ``replace_exception`` replaces the
+
+        exception clauses under the target exclusion and leaves the exclusion itself in force.'
+    EvaluateResponse:
+      properties:
+        decision_id:
+          type: string
+          title: Decision Id
+        policy_id:
+          type: string
+          title: Policy Id
+        admission_date:
+          type: string
+          format: date
+          title: Admission Date
+        wording_id:
+          type: string
+          title: Wording Id
+        term_no:
+          type: integer
+          title: Term No
+        outcome:
+          type: string
+          enum:
+          - covered
+          - covered_with_limits
+          - not_covered
+          - insufficient_information
+          title: Outcome
+        billed:
+          type: integer
+          title: Billed
+        claim_limit:
+          type: integer
+          title: Claim Limit
+        pre_copay_payable:
+          type: integer
+          title: Pre Copay Payable
+        payable:
+          type: integer
+          title: Payable
+        reasons:
+          items:
+            $ref: '#/components/schemas/Reason'
+          type: array
+          title: Reasons
+        missing_information:
+          items:
+            type: string
+          type: array
+          title: Missing Information
+      type: object
+      required:
+      - decision_id
+      - policy_id
+      - admission_date
+      - wording_id
+      - term_no
+      - outcome
+      - billed
+      - claim_limit
+      - pre_copay_payable
+      - payable
+      - reasons
+      - missing_information
+      title: EvaluateResponse
+      description: The decision returned to the caller. The full rule trace is in the audit record.
+    ExceptionParams:
+      properties:
+        rule:
+          type: string
+          const: exception
+          title: Rule
+          default: exception
+        categories:
+          items:
+            type: string
+          type: array
+          title: Categories
+          default: []
+        accidents:
+          type: boolean
+          title: Accidents
+          default: false
+      additionalProperties: false
+      type: object
+      title: ExceptionParams
+      description: Carves categories (or accidents) back out of the parent exclusion or waiting period.
+    ExclusionParams:
+      properties:
+        rule:
+          type: string
+          const: exclusion
+          title: Rule
+          default: exclusion
+        code:
+          type: string
+          title: Code
+        categories:
+          items:
+            type: string
+          type: array
+          title: Categories
+      additionalProperties: false
+      type: object
+      required:
+      - code
+      - categories
+      title: ExclusionParams
+      description: Claims whose condition category is listed are excluded unless an exception applies.
+    GracePeriodParams:
+      properties:
+        rule:
+          type: string
+          const: grace_period
+          title: Rule
+          default: grace_period
+        days:
+          type: integer
+          minimum: 0.0
+          title: Days
+        cover_for_instalment_premiums:
+          type: boolean
+          title: Cover For Instalment Premiums
+          default: true
+      additionalProperties: false
+      type: object
+      required:
+      - days
+      title: GracePeriodParams
+      description: Renewal grace period; cover during the gap exists only for instalment premiums.
+    Health:
+      properties:
+        status:
+          type: string
+          title: Status
+      type: object
+      required:
+      - status
+      title: Health
+    IngestResponse:
+      properties:
+        wording_id:
+          type: string
+          title: Wording Id
+        content_hash:
+          type: string
+          title: Content Hash
+        created:
+          type: boolean
+          title: Created
+        endorsements_created:
+          items:
+            type: string
+          type: array
+          title: Endorsements Created
+        endorsements_unchanged:
+          items:
+            type: string
+          type: array
+          title: Endorsements Unchanged
+      type: object
+      required:
+      - wording_id
+      - content_hash
+      - created
+      - endorsements_created
+      - endorsements_unchanged
+      title: IngestResponse
+    LineItem:
+      properties:
+        kind:
+          type: string
+          enum:
+          - room
+          - associated_medical_expense
+          - pharmacy_consumables
+          - implants_devices
+          - diagnostics
+          - icu
+          title: Kind
+        description:
+          type: string
+          maxLength: 200
+          minLength: 1
+          title: Description
+        amount:
+          type: integer
+          maximum: 100000000.0
+          minimum: 1.0
+          title: Amount
+      additionalProperties: false
+      type: object
+      required:
+      - kind
+      - description
+      - amount
+      title: LineItem
+      description: One line of the hospital bill, tagged by kind.
+    MoratoriumParams:
+      properties:
+        rule:
+          type: string
+          const: moratorium
+          title: Rule
+          default: moratorium
+        months:
+          type: integer
+          minimum: 1.0
+          title: Months
+      additionalProperties: false
+      type: object
+      required:
+      - months
+      title: MoratoriumParams
+      description: After this many months of continuous cover, non-disclosure cannot reduce a claim.
+    Policy:
+      properties:
+        policy_id:
+          type: string
+          pattern: ^P-\d{4}$
+          title: Policy Id
+          examples:
+          - P-2207
+        customer_id:
+          type: string
+          title: Customer Id
+        insurer_code:
+          type: string
+          title: Insurer Code
+        plan_code:
+          type: string
+          title: Plan Code
+        first_inception:
+          type: string
+          format: date
+          title: First Inception
+        issue_date:
+          type: string
+          format: date
+          title: Issue Date
+        terms:
+          items:
+            $ref: '#/components/schemas/PolicyTerm'
+          type: array
+          minItems: 1
+          title: Terms
+        prior_cover:
+          items:
+            $ref: '#/components/schemas/PriorCover'
+          type: array
+          title: Prior Cover
+          default: []
+        declared_conditions:
+          items:
+            type: string
+          type: array
+          title: Declared Conditions
+          default: []
+      additionalProperties: false
+      type: object
+      required:
+      - policy_id
+      - customer_id
+      - insurer_code
+      - plan_code
+      - first_inception
+      - issue_date
+      - terms
+      title: Policy
+      description: A policy with its full term history.
+    PolicyTerm:
+      properties:
+        term_no:
+          type: integer
+          minimum: 1.0
+          title: Term No
+        start:
+          type: string
+          format: date
+          title: Start
+        end:
+          type: string
+          format: date
+          title: End
+        sum_insured:
+          type: integer
+          minimum: 1.0
+          title: Sum Insured
+        renewal:
+          type: string
+          enum:
+          - new
+          - on_time
+          - grace
+          - late
+          title: Renewal
+        premium_mode:
+          type: string
+          enum:
+          - annual
+          - instalment
+          title: Premium Mode
+          default: annual
+      additionalProperties: false
+      type: object
+      required:
+      - term_no
+      - start
+      - end
+      - sum_insured
+      - renewal
+      title: PolicyTerm
+      description: 'One policy year. ``renewal`` records how the term began.
+
+
+        ``new``: first issue. ``on_time``: renewed the day after the previous term ended.
+
+        ``grace``: renewed late but within the grace period, so continuity is kept.
+
+        ``late``: renewed after the grace period, so continuity is broken.'
+    PriorCover:
+      properties:
+        source:
+          type: string
+          enum:
+          - portability
+          - migration
+          title: Source
+        insurer_code:
+          type: string
+          title: Insurer Code
+        plan_code:
+          type: string
+          title: Plan Code
+        policy_ref:
+          type: string
+          title: Policy Ref
+        start:
+          type: string
+          format: date
+          title: Start
+        end:
+          type: string
+          format: date
+          title: End
+        sum_insured:
+          type: integer
+          minimum: 1.0
+          title: Sum Insured
+      additionalProperties: false
+      type: object
+      required:
+      - source
+      - insurer_code
+      - plan_code
+      - policy_ref
+      - start
+      - end
+      - sum_insured
+      title: PriorCover
+      description: Continuous cover held before this policy, credited under the continuity rules.
+    ProportionateDeductionParams:
+      properties:
+        rule:
+          type: string
+          const: proportionate_deduction
+          title: Rule
+          default: proportionate_deduction
+        billing_practice:
+          type: string
+          const: room_category
+          title: Billing Practice
+          default: room_category
+      additionalProperties: false
+      type: object
+      title: ProportionateDeductionParams
+      description: Proportionate deduction applies only when the hospital bills by room category.
+    Readiness:
+      properties:
+        status:
+          type: string
+          title: Status
+        checks:
+          additionalProperties:
+            type: boolean
+          type: object
+          title: Checks
+      type: object
+      required:
+      - status
+      - checks
+      title: Readiness
+    Reason:
+      properties:
+        code:
+          type: string
+          title: Code
+        message:
+          type: string
+          title: Message
+        citation:
+          $ref: '#/components/schemas/Citation'
+        amount:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Amount
+      type: object
+      required:
+      - code
+      - message
+      - citation
+      title: Reason
+      description: 'One step of a decision the advisor can read, with the clause that justifies it.
+
+
+        ``amount`` is the rupee effect of the step on the payable amount (negative for a
+
+        reduction), or ``None`` when the step does not change the amount.'
+    ReplayResult:
+      properties:
+        decision_id:
+          type: string
+          title: Decision Id
+        matches:
+          type: boolean
+          title: Matches
+        original_outcome:
+          type: string
+          enum:
+          - covered
+          - covered_with_limits
+          - not_covered
+          - insufficient_information
+          title: Original Outcome
+        replayed_outcome:
+          type: string
+          enum:
+          - covered
+          - covered_with_limits
+          - not_covered
+          - insufficient_information
+          title: Replayed Outcome
+        original_payable:
+          type: integer
+          title: Original Payable
+        replayed_payable:
+          type: integer
+          title: Replayed Payable
+        differences:
+          items:
+            type: string
+          type: array
+          title: Differences
+        changed_clauses:
+          items:
+            $ref: '#/components/schemas/Citation'
+          type: array
+          title: Changed Clauses
+      type: object
+      required:
+      - decision_id
+      - matches
+      - original_outcome
+      - replayed_outcome
+      - original_payable
+      - replayed_payable
+      - differences
+      - changed_clauses
+      title: ReplayResult
+      description: The outcome of ``POST /audit/{decision_id}/replay``.
+    Resolution:
+      properties:
+        policy_id:
+          type: string
+          title: Policy Id
+        as_of:
+          type: string
+          format: date
+          title: As Of
+        term:
+          $ref: '#/components/schemas/PolicyTerm'
+        in_grace_gap:
+          type: boolean
+          title: In Grace Gap
+          default: false
+        wording_id:
+          type: string
+          title: Wording Id
+        insurer_code:
+          type: string
+          title: Insurer Code
+        plan_code:
+          type: string
+          title: Plan Code
+        version:
+          type: string
+          title: Version
+        endorsements_applied:
+          items:
+            type: string
+          type: array
+          title: Endorsements Applied
+          default: []
+        clauses:
+          items:
+            $ref: '#/components/schemas/ResolvedClause'
+          type: array
+          title: Clauses
+      type: object
+      required:
+      - policy_id
+      - as_of
+      - term
+      - wording_id
+      - insurer_code
+      - plan_code
+      - version
+      - clauses
+      title: Resolution
+      description: The clauses in force for one policy on one date, and the term that decided them.
+    ResolutionSummary:
+      properties:
+        wording_id:
+          type: string
+          title: Wording Id
+        version:
+          type: string
+          title: Version
+        term_no:
+          type: integer
+          title: Term No
+        term_start:
+          type: string
+          format: date
+          title: Term Start
+        in_grace_gap:
+          type: boolean
+          title: In Grace Gap
+        endorsements_applied:
+          items:
+            type: string
+          type: array
+          title: Endorsements Applied
+      type: object
+      required:
+      - wording_id
+      - version
+      - term_no
+      - term_start
+      - in_grace_gap
+      - endorsements_applied
+      title: ResolutionSummary
+    ResolvedClause:
+      properties:
+        clause_id:
+          type: string
+          title: Clause Id
+        parent_id:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Parent Id
+        kind:
+          type: string
+          enum:
+          - definition
+          - benefit
+          - exclusion
+          - exception
+          - sub_limit
+          - waiting_period
+          - condition
+          title: Kind
+        title:
+          type: string
+          title: Title
+        text:
+          type: string
+          title: Text
+        params:
+          oneOf:
+          - $ref: '#/components/schemas/TextParams'
+          - $ref: '#/components/schemas/WaitingPeriodParams'
+          - $ref: '#/components/schemas/ExclusionParams'
+          - $ref: '#/components/schemas/ExceptionParams'
+          - $ref: '#/components/schemas/DailyLimitParams'
+          - $ref: '#/components/schemas/ClaimLimitParams'
+          - $ref: '#/components/schemas/CoPayParams'
+          - $ref: '#/components/schemas/AssociatedExpensesParams'
+          - $ref: '#/components/schemas/ProportionateDeductionParams'
+          - $ref: '#/components/schemas/GracePeriodParams'
+          - $ref: '#/components/schemas/ContinuityCreditParams'
+          - $ref: '#/components/schemas/MoratoriumParams'
+          title: Params
+          discriminator:
+            propertyName: rule
+            mapping:
+              associated_expenses: '#/components/schemas/AssociatedExpensesParams'
+              claim_limit: '#/components/schemas/ClaimLimitParams'
+              co_pay: '#/components/schemas/CoPayParams'
+              continuity_credit: '#/components/schemas/ContinuityCreditParams'
+              daily_limit: '#/components/schemas/DailyLimitParams'
+              exception: '#/components/schemas/ExceptionParams'
+              exclusion: '#/components/schemas/ExclusionParams'
+              grace_period: '#/components/schemas/GracePeriodParams'
+              moratorium: '#/components/schemas/MoratoriumParams'
+              proportionate_deduction: '#/components/schemas/ProportionateDeductionParams'
+              text: '#/components/schemas/TextParams'
+              waiting_period: '#/components/schemas/WaitingPeriodParams'
+        version:
+          type: string
+          title: Version
+        wording_id:
+          type: string
+          title: Wording Id
+        endorsement_id:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Endorsement Id
+      type: object
+      required:
+      - clause_id
+      - parent_id
+      - kind
+      - title
+      - text
+      - params
+      - version
+      - wording_id
+      title: ResolvedClause
+      description: A clause as it applies to one policy term, with its provenance.
+    TextParams:
+      properties:
+        rule:
+          type: string
+          const: text
+          title: Rule
+          default: text
+      additionalProperties: false
+      type: object
+      title: TextParams
+      description: A clause that people read but the engine does not evaluate.
+    TraceStep:
+      properties:
+        step:
+          type: string
+          title: Step
+        result:
+          type: string
+          title: Result
+        citation:
+          anyOf:
+          - $ref: '#/components/schemas/Citation'
+          - type: 'null'
+        detail:
+          additionalProperties: true
+          type: object
+          title: Detail
+      type: object
+      required:
+      - step
+      - result
+      title: TraceStep
+      description: One rule the engine evaluated, kept in the audit record.
+    WaitingPeriodParams:
+      properties:
+        rule:
+          type: string
+          const: waiting_period
+          title: Rule
+          default: waiting_period
+        code:
+          type: string
+          title: Code
+        scope:
+          type: string
+          enum:
+          - initial
+          - specific_disease
+          - pre_existing
+          title: Scope
+        days:
+          anyOf:
+          - type: integer
+            minimum: 1.0
+          - type: 'null'
+          title: Days
+        months:
+          anyOf:
+          - type: integer
+            minimum: 1.0
+          - type: 'null'
+          title: Months
+        categories:
+          items:
+            type: string
+          type: array
+          title: Categories
+          default: []
+      additionalProperties: false
+      type: object
+      required:
+      - code
+      - scope
+      title: WaitingPeriodParams
+      description: 'A waiting period counted from the start of continuous cover.
+
+
+        ``scope`` decides which claims it applies to: every claim (initial), claims whose
+
+        condition is listed in ``categories`` (specific_disease), or claims for a condition the
+
+        policyholder declared as pre-existing (pre_existing).'
+    WordingDocument:
+      properties:
+        _synthetic:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Synthetic
+        insurer_code:
+          type: string
+          pattern: ^[A-Z]{3}$
+          title: Insurer Code
+          examples:
+          - ALD
+        insurer_name:
+          type: string
+          maxLength: 120
+          minLength: 1
+          title: Insurer Name
+        plan_code:
+          type: string
+          pattern: ^[A-Z]{3}-[A-Z]{3}$
+          title: Plan Code
+          examples:
+          - ALD-BAS
+        plan_name:
+          type: string
+          maxLength: 120
+          minLength: 1
+          title: Plan Name
+        version:
+          type: string
+          pattern: ^v\d+$
+          title: Version
+          examples:
+          - v2
+        effective_from:
+          type: string
+          format: date
+          title: Effective From
+        effective_to:
+          anyOf:
+          - type: string
+            format: date
+          - type: 'null'
+          title: Effective To
+        clauses:
+          items:
+            $ref: '#/components/schemas/Clause'
+          type: array
+          minItems: 1
+          title: Clauses
+        customer_information_sheet:
+          items:
+            $ref: '#/components/schemas/CisRow'
+          type: array
+          title: Customer Information Sheet
+          default: []
+        endorsements:
+          items:
+            $ref: '#/components/schemas/Endorsement'
+          type: array
+          title: Endorsements
+          default: []
+      additionalProperties: false
+      type: object
+      required:
+      - insurer_code
+      - insurer_name
+      - plan_code
+      - plan_name
+      - version
+      - effective_from
+      - clauses
+      title: WordingDocument
+      description: 'The body of ``POST /wordings``: one wording version and any endorsements to it.'
+    Problem:
+      additionalProperties: true
+      description: The problem details object. Extra members (``errors``, ``checks``) are allowed.
+      properties:
+        type:
+          examples:
+          - https://acceler.example/problems/policy-not-found
+          title: Type
+          type: string
+        title:
+          title: Title
+          type: string
+        status:
+          title: Status
+          type: integer
+        detail:
+          title: Detail
+          type: string
+        instance:
+          title: Instance
+          type: string
+        request_id:
+          anyOf:
+          - type: string
+          - type: 'null'
+          default: null
+          title: Request Id
+      required:
+      - type
+      - title
+      - status
+      - detail
+      - instance
+      title: Problem
+      type: object
+  securitySchemes:
+    HTTPBearer:
+      type: http
+      description: Synthetic caller token
+      scheme: bearer

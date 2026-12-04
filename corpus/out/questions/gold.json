@@ -1,0 +1,1613 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "questions": [
+    {
+      "question_id": "G-001",
+      "question": "What is the waiting period for cataract under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-002",
+      "question": "What is the waiting period for hernia surgery under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-003",
+      "question": "How long must I wait before a knee replacement is covered by Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-004",
+      "question": "How long is the pre-existing disease waiting period on Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-005",
+      "question": "Is there a waiting period in the first month of Alder Basic, and does it apply to accidents?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-3.1.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-006",
+      "question": "What is the room rent limit on Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-5.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-007",
+      "question": "Is ICU covered in full under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-5.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-008",
+      "question": "Does Alder Basic have a co-payment on claims?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-5.5",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-009",
+      "question": "How much is paid for cataract surgery under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-5.4",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-010",
+      "question": "Which charges are reduced proportionately when the room is above the limit under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-5.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-1.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-011",
+      "question": "Is cosmetic surgery covered under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.5",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-012",
+      "question": "Is reconstruction after an accident covered under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.5",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-4.5.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-013",
+      "question": "What does Excl15 say in Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.12",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-014",
+      "question": "Is an ectopic pregnancy covered by Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.15",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-4.15.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-015",
+      "question": "Is maternity covered under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.15",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-016",
+      "question": "What happens to my waiting periods if I port to Alder Basic from another insurer?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-6.4",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-017",
+      "question": "What is the grace period for renewing Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-6.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-018",
+      "question": "After how many years can Alder Basic no longer contest a claim for non-disclosure?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-6.5",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-019",
+      "question": "Does Alder Basic cover road ambulance charges?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-2.4",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-020",
+      "question": "Are injuries from rock climbing covered under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.6",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-021",
+      "question": "Does Alder Basic pay for weight loss surgery?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-4.3.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-022",
+      "question": "Which wording version applies to my renewal under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-6.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-023",
+      "question": "Is treatment for alcohol addiction covered under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.9",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-024",
+      "question": "Are IVF costs covered under Alder Basic?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-4.14",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-025",
+      "question": "What is the waiting period for cataract under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-026",
+      "question": "What is the waiting period for hernia surgery under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-027",
+      "question": "How long must I wait before a knee replacement is covered by Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-028",
+      "question": "How long is the pre-existing disease waiting period on Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-029",
+      "question": "Is there a waiting period in the first month of Alder Plus, and does it apply to accidents?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-3.1.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-030",
+      "question": "What is the room rent limit on Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-5.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-031",
+      "question": "Is ICU covered in full under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-5.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-032",
+      "question": "Does Alder Plus have a co-payment on claims?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-5.5",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-033",
+      "question": "How much is paid for cataract surgery under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-5.4",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-034",
+      "question": "Which charges are reduced proportionately when the room is above the limit under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-5.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-1.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-035",
+      "question": "Is cosmetic surgery covered under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.5",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-036",
+      "question": "Is reconstruction after an accident covered under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.5",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-4.5.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-037",
+      "question": "What does Excl15 say in Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.12",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-038",
+      "question": "Is an ectopic pregnancy covered by Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.15",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-4.15.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-039",
+      "question": "Is maternity covered under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.15",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-040",
+      "question": "What happens to my waiting periods if I port to Alder Plus from another insurer?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-6.4",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-041",
+      "question": "What is the grace period for renewing Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-6.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-042",
+      "question": "After how many years can Alder Plus no longer contest a claim for non-disclosure?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-6.5",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-043",
+      "question": "Does Alder Plus cover road ambulance charges?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-2.4",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-044",
+      "question": "Are injuries from rock climbing covered under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.6",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-045",
+      "question": "Does Alder Plus pay for weight loss surgery?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-4.3.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-046",
+      "question": "Which wording version applies to my renewal under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-6.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-047",
+      "question": "Is treatment for alcohol addiction covered under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.9",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-048",
+      "question": "Are IVF costs covered under Alder Plus?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-4.14",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-049",
+      "question": "What is the waiting period for cataract under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-050",
+      "question": "What is the waiting period for hernia surgery under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-051",
+      "question": "How long must I wait before a knee replacement is covered by Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-052",
+      "question": "How long is the pre-existing disease waiting period on Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-053",
+      "question": "Is there a waiting period in the first month of Teak Family Floater, and does it apply to accidents?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-3.1.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-054",
+      "question": "What is the room rent limit on Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-5.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-055",
+      "question": "Is ICU covered in full under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-5.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-056",
+      "question": "Does Teak Family Floater have a co-payment on claims?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-5.5",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-057",
+      "question": "How much is paid for cataract surgery under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-5.4",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-058",
+      "question": "Which charges are reduced proportionately when the room is above the limit under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-5.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-1.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-059",
+      "question": "Is cosmetic surgery covered under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.5",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-060",
+      "question": "Is reconstruction after an accident covered under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.5",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-4.5.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-061",
+      "question": "What does Excl15 say in Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.12",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-062",
+      "question": "Is an ectopic pregnancy covered by Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.15",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-4.15.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-063",
+      "question": "Is maternity covered under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.15",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-064",
+      "question": "What happens to my waiting periods if I port to Teak Family Floater from another insurer?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-6.4",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-065",
+      "question": "What is the grace period for renewing Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-6.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-066",
+      "question": "After how many years can Teak Family Floater no longer contest a claim for non-disclosure?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-6.5",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-067",
+      "question": "Does Teak Family Floater cover road ambulance charges?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-2.4",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-068",
+      "question": "Are injuries from rock climbing covered under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.6",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-069",
+      "question": "Does Teak Family Floater pay for weight loss surgery?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-4.3.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-070",
+      "question": "Which wording version applies to my renewal under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-6.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-071",
+      "question": "Is treatment for alcohol addiction covered under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.9",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-072",
+      "question": "Are IVF costs covered under Teak Family Floater?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-4.14",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "single"
+    },
+    {
+      "question_id": "G-073",
+      "question": "If I am admitted for cataract surgery in my first year on Alder Basic, does a waiting period apply, and how much is paid?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-5.4",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-074",
+      "question": "Is intensive care after an accident in the first month of Alder Basic covered?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-3.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-3.1.1",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-5.2",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-075",
+      "question": "Does Alder Basic pay for the ambulance and for the medicines bought after discharge?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-2.4",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-2.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-076",
+      "question": "Can I still renew Alder Basic a week after the due date, and is my cover for earlier illnesses kept?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-BAS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-BAS-6.3",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-BAS-6.4",
+          "version": "v3",
+          "wording_id": "ALD-BAS@v3",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-077",
+      "question": "If I am admitted for cataract surgery in my first year on Alder Plus, does a waiting period apply, and how much is paid?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-5.4",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-078",
+      "question": "Is intensive care after an accident in the first month of Alder Plus covered?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-3.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-3.1.1",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-5.2",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-079",
+      "question": "Does Alder Plus pay for the ambulance and for the medicines bought after discharge?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-2.4",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-2.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-080",
+      "question": "Can I still renew Alder Plus a week after the due date, and is my cover for earlier illnesses kept?",
+      "insurer_code": "ALD",
+      "plan_code": "ALD-PLS",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "ALD-PLS-6.3",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "ALD-PLS-6.4",
+          "version": "v2",
+          "wording_id": "ALD-PLS@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-081",
+      "question": "If I am admitted for cataract surgery in my first year on Teak Family Floater, does a waiting period apply, and how much is paid?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-5.4",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-082",
+      "question": "Is intensive care after an accident in the first month of Teak Family Floater covered?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-3.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-3.1.1",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-5.2",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-083",
+      "question": "Does Teak Family Floater pay for the ambulance and for the medicines bought after discharge?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-2.4",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-2.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    },
+    {
+      "question_id": "G-084",
+      "question": "Can I still renew Teak Family Floater a week after the due date, and is my cover for earlier illnesses kept?",
+      "insurer_code": "TEK",
+      "plan_code": "TEK-FAM",
+      "policy_id": null,
+      "as_of": "2026-11-30",
+      "answers": [
+        {
+          "clause_id": "TEK-FAM-6.3",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        },
+        {
+          "clause_id": "TEK-FAM-6.4",
+          "version": "v2",
+          "wording_id": "TEK-FAM@v2",
+          "endorsement_id": null
+        }
+      ],
+      "answer_type": "multi"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# See sections/01-spec-driven-development/state.toml for the format.
+
+[[area]]
+name = "retrieval functions written in the notebook"
+present_from = 3
+starter_through = 3
+paths = [
+  "src/policy_advisor/retrieval/",
+  "tests/retrieval/",
+  "evals/__init__.py",
+  "evals/cache/",
+]
+starter = [
+  { path = "src/policy_advisor/retrieval/chunking.py", source = "lab/chunking.py" },  # clause_aware_chunks: notebook step 1.2
+  { path = "src/policy_advisor/retrieval/fusion.py", source = "lab/fusion.py" },      # reciprocal_rank_fusion: step 2.3
+  { path = "src/policy_advisor/retrieval/rerank.py", source = "lab/rerank.py" },      # rerank_top_n: step 2.5
+  { path = "src/policy_advisor/retrieval/filters.py", source = "lab/filters.py" },    # version_filter: step 2.4
+]
+
+[[area]]
+name = "advisor endpoint and evaluation harness"
+present_from = 4
+starter_through = 3
+paths = [
+  "src/policy_advisor/advisor/",
+  "mk/live.mk",
+  "tests/advisor/",
+  "evals/run.py",
+  "evals/breakdowns.py",
+  "evals/gate.py",
+  "evals/thresholds.toml",
+  "evals/langsmith_sync.py",
+  "evals/stubs.py",
+  "evals/bundle.py",
+  "evals/notebook.py",
+  "evals/execute_notebooks.py",
+  "evals/results/",
+]
+starter = []

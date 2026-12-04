@@ -1,0 +1,33 @@
+# How this section's code arrives. scripts/workspace.py reads every sections/*/state.toml.
+#
+# present_from     the first section whose lab workspace contains the area's paths
+# starter_through  the starter entries apply to lab workspaces of this section and earlier
+# A starter entry either copies a file from this folder (source) or deletes a path (delete).
+
+[[area]]
+name = "rules core"
+present_from = 1
+starter_through = 1
+paths = []
+starter = [
+  { path = "src/policy_advisor/resolve/resolver.py", source = "lab/resolver.py" },      # ticket T2, signatures fixed
+  { path = "src/policy_advisor/rules/engine.py", source = "lab/engine.py" },            # ticket T3, built by the end of the section
+  { path = "src/policy_advisor/rules/credits.py", delete = true },
+  { path = "src/policy_advisor/rules/deduction.py", delete = true },
+  { path = "tests/unit/test_credits.py", delete = true },
+  { path = "tests/unit/test_deduction.py", delete = true },
+  { path = "tests/unit/test_resolver.py", delete = true },
+  { path = "tests/properties/test_inv3_endorsement_timing.py", source = "lab/test_inv3_endorsement_timing.py" },  # strategy given, you write the assertion
+  { path = "tests/conftest.py", source = "lab/conftest.py" },                           # skips tests for code not built yet, with reasons
+  { path = "specs/spec.md", source = "lab/spec.md" },                                   # the skeleton you fill
+  { path = "openapi/v1.yaml", delete = true },                                          # the contract is committed at the end of the section
+]
+
+[[area]]
+name = "end-to-end tests"
+present_from = 1
+starter_through = 1
+paths = []
+starter = [
+  { path = "tests/e2e/", delete = true },   # needs the resolver and engine; present from section 2 on
+]

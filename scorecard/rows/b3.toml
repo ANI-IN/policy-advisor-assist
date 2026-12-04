@@ -1,0 +1,23 @@
+# Section 3 scorecard rows (design section 7). Red in the section 1 lab, where evals/ does not
+# exist, and in the section 3 lab, where the retrieval functions are still to be written;
+# Retrieval and Version filter turn green when the pipeline is built. Thresholds live in
+# evals/thresholds.toml, written from the build baseline and replaced at the dry-run.
+
+[[row]]
+name = "Retrieval"
+block = "B3"
+command = "uv run --frozen python -m evals.gate retrieval"
+pass_when = "exit code 0 and output contains \"retrieval: PASS\""
+
+[[row]]
+name = "Version filter"
+block = "B3"
+command = "uv run --frozen python -m evals.gate version-filter"
+pass_when = "exit code 0 and output contains \"version-filter: PASS\""
+
+[[row]]
+name = "Faithfulness"
+block = "B3"
+command = "uv run --frozen python -m evals.gate faithfulness"
+pass_when = "exit code 0"
+needs_key = "OPENAI_API_KEY|ANTHROPIC_API_KEY"

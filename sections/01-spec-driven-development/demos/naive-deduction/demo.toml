@@ -1,0 +1,10 @@
+title = "A proportionate deduction that also cuts exempt lines breaks INV-5"
+base = "end of 01"
+message = "Apply the proportionate deduction to every bill line"
+files = [{ path = "src/policy_advisor/rules/deduction.py", source = "deduction.py" }]
+commands = [
+  ["git", "diff", "--stat", "start"],
+  ["uv", "run", "--frozen", "python", "-m", "pytest", "tests/properties/test_inv5_exempt_lines.py", "-q", "-p", "no:cacheprovider"],
+]
+expect = """INV-5 fails: adding a pharmacy line of 1 rupee does not raise the payable by 1 rupee,
+because the deduction cut a line the wording exempts. Read the shrunk example Hypothesis prints."""

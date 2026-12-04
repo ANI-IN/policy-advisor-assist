@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Pre-commit hook: gitleaks on the staged changes. A finding blocks the commit.
+# Install for this clone with `make security-hooks` (git config core.hooksPath security/git-hooks).
+# Needs Docker; the image and the config are the ones `make gitleaks` and CI use.
+set -euo pipefail
+
+image="${GITLEAKS_IMAGE:-zricethezav/gitleaks:v8.30.1}"
+root="$(git rev-parse --show-toplevel)"
+if command -v cygpath >/dev/null 2>&1; then
+    root="$(cygpath -w "$root")"
+fi
+
+if ! docker info >/dev/null 2>&1; then
+    echo "pre-commit: Docker is not running, so gitleaks cannot scan this commit." >&2
+    echo "pre-commit: start Docker and commit again." >&2
+    exit 1
+fi
+
+MSYS_NO_PATHCONV=1 docker run --rm -v "${root}:/repo" "$image" \
+    git --pre-commit --staged --config /repo/security/gitleaks.toml \
+    --no-banner --redact=80 --verbose /repo || {
+    echo "pre-commit: gitleaks found a secret in the staged changes; the commit was blocked." >&2
+    echo "pre-commit: remove the value, keep keys in environment variables, and commit again." >&2
+    exit 1
+}

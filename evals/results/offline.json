@@ -1,0 +1,3867 @@
+{
+  "generated_at": "2026-12-03T23:49:28+00:00",
+  "machine": "Windows AMD64, Python 3.12.10",
+  "offline": true,
+  "entries": {
+    "13": {
+      "label": "Recall at 5, gold, fixed-size chunks",
+      "value": 0.9127,
+      "source": "build"
+    },
+    "14": {
+      "label": "Recall at 5, gold, clause-aware chunks",
+      "value": 0.9147,
+      "source": "build"
+    },
+    "15": {
+      "label": "MRR, gold, Dense only",
+      "value": 0.7953,
+      "source": "build"
+    },
+    "16": {
+      "label": "p95 retrieval latency (ms), Dense only",
+      "value": 117.68,
+      "source": "build machine; the deck cell is measured at the dry-run"
+    },
+    "17": {
+      "label": "MRR, gold, BM25 only",
+      "value": 0.8007,
+      "source": "build"
+    },
+    "18": {
+      "label": "p95 retrieval latency (ms), BM25 only",
+      "value": 10.68,
+      "source": "build machine; the deck cell is measured at the dry-run"
+    },
+    "19": {
+      "label": "MRR, gold, Hybrid (RRF)",
+      "value": 0.7931,
+      "source": "build"
+    },
+    "20": {
+      "label": "p95 retrieval latency (ms), Hybrid (RRF)",
+      "value": 144.18,
+      "source": "build machine; the deck cell is measured at the dry-run"
+    },
+    "21": {
+      "label": "MRR, gold, Rerank top 20",
+      "value": 0.9024,
+      "source": "build"
+    },
+    "22": {
+      "label": "p95 retrieval latency (ms), Rerank top 20",
+      "value": 3421.04,
+      "source": "build machine; the deck cell is measured at the dry-run"
+    },
+    "23": {
+      "label": "MRR, gold, Rerank top 50",
+      "value": 0.9002,
+      "source": "build"
+    },
+    "24": {
+      "label": "p95 retrieval latency (ms), Rerank top 50",
+      "value": 7942.2,
+      "source": "build machine; the deck cell is measured at the dry-run"
+    },
+    "25": {
+      "label": "Citation validity, version set, No filter",
+      "value": 0.2833,
+      "source": "build"
+    },
+    "26": {
+      "label": "Recall at 5, version set, No filter",
+      "value": 1.0,
+      "source": "build"
+    },
+    "27": {
+      "label": "Citation validity, version set, Post-filter the top 5",
+      "value": 1.0,
+      "source": "build"
+    },
+    "28": {
+      "label": "Recall at 5, version set, Post-filter the top 5",
+      "value": 1.0,
+      "source": "build"
+    },
+    "29": {
+      "label": "Citation validity, version set, Pre-filter in the vector query",
+      "value": 1.0,
+      "source": "build"
+    },
+    "30": {
+      "label": "Recall at 5, version set, Pre-filter in the vector query",
+      "value": 1.0,
+      "source": "build"
+    },
+    "31": {
+      "label": "Recall at 1, gold, final",
+      "value": 0.7857,
+      "source": "build"
+    },
+    "32": {
+      "label": "Recall at 3, gold, final",
+      "value": 0.9464,
+      "source": "build"
+    },
+    "33": {
+      "label": "Recall at 5, gold, final",
+      "value": 0.9821,
+      "source": "build"
+    },
+    "34": {
+      "label": "Recall at 10, gold, final",
+      "value": 1.0,
+      "source": "build"
+    },
+    "35": {
+      "label": "Precision at 1, gold, final",
+      "value": 0.8571,
+      "source": "build"
+    },
+    "36": {
+      "label": "Precision at 3, gold, final",
+      "value": 0.3571,
+      "source": "build"
+    },
+    "37": {
+      "label": "Precision at 5, gold, final",
+      "value": 0.2262,
+      "source": "build"
+    },
+    "38": {
+      "label": "Precision at 10, gold, final",
+      "value": 0.1179,
+      "source": "build"
+    },
+    "39": {
+      "label": "MRR, gold, final",
+      "value": 0.9131,
+      "source": "build"
+    },
+    "40": {
+      "label": "Citation validity, gold, final",
+      "value": 1.0,
+      "source": "build"
+    },
+    "41": {
+      "label": "Misses: Chunk boundary",
+      "value": 0,
+      "source": "build"
+    },
+    "42": {
+      "label": "Misses: Vocabulary mismatch (codes, abbreviations)",
+      "value": 1,
+      "source": "build"
+    },
+    "43": {
+      "label": "Misses: Wrong version",
+      "value": 0,
+      "source": "build"
+    },
+    "44": {
+      "label": "Misses: Ranked too low (below k)",
+      "value": 0,
+      "source": "build"
+    },
+    "45": {
+      "label": "Misses: Needs more than one clause",
+      "value": 3,
+      "source": "build"
+    },
+    "46": {
+      "label": "Recall at 5, gold, final",
+      "value": 0.9821,
+      "source": "build"
+    },
+    "47": {
+      "label": "MRR, gold, final",
+      "value": 0.9131,
+      "source": "build"
+    },
+    "48": {
+      "label": "Recall at 5, holdout, single run",
+      "value": 1.0,
+      "source": "build"
+    },
+    "49": {
+      "label": "MRR, holdout, single run",
+      "value": 1.0,
+      "source": "build"
+    },
+    "50": {
+      "label": "Recall at 5 bootstrap interval, 15-question sample",
+      "value": {
+        "sample_size": 15,
+        "recall@5": 1.0,
+        "interval_95": [
+          1.0,
+          1.0
+        ],
+        "width": 0.0
+      },
+      "source": "build"
+    },
+    "51": {
+      "label": "Recall at 5 bootstrap interval, 60-question sample",
+      "value": {
+        "sample_size": 60,
+        "recall@5": 0.9806,
+        "interval_95": [
+          0.9556,
+          1.0
+        ],
+        "width": 0.0444
+      },
+      "source": "build"
+    },
+    "78": {
+      "label": "ADR 0005: recall at 5 and citation validity, post-filter against pre-filter",
+      "value": {
+        "post": {
+          "recall@5": 1.0,
+          "validity": 1.0
+        },
+        "pre": {
+          "recall@5": 1.0,
+          "validity": 1.0
+        }
+      },
+      "source": "build"
+    },
+    "79": {
+      "label": "ADR 0006: MRR gain of rerank top 20 over hybrid, and the reranker stage's own p95",
+      "value": {
+        "mrr_gain": 0.1093,
+        "rerank_stage_p50_ms": 1344.5,
+        "rerank_stage_p95_ms": 3312.62
+      },
+      "source": "MRR: build. Stage latency: build machine, ONNX Runtime on CPU; the deck cell is measured at the dry-run"
+    }
+  },
+  "configs": [
+    {
+      "config": "chunk-fixed",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.4226,
+      "recall@3": 0.7321,
+      "recall@5": 0.9127,
+      "recall@10": 0.9841,
+      "precision@1": 0.4524,
+      "precision@3": 0.2738,
+      "precision@5": 0.2071,
+      "precision@10": 0.1167,
+      "mrr": 0.6361,
+      "citation_validity": 1.0,
+      "citations": 175,
+      "answered": 81,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "needs_more_than_one_clause": 3,
+        "ranked_too_low": 3,
+        "chunk_boundary": 5
+      }
+    },
+    {
+      "config": "chunk-clause",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.631,
+      "recall@3": 0.8571,
+      "recall@5": 0.9147,
+      "recall@10": 0.9742,
+      "precision@1": 0.6786,
+      "precision@3": 0.3214,
+      "precision@5": 0.2095,
+      "precision@10": 0.1143,
+      "mrr": 0.7953,
+      "citation_validity": 1.0,
+      "citations": 163,
+      "answered": 80,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "needs_more_than_one_clause": 4,
+        "ranked_too_low": 5
+      }
+    },
+    {
+      "config": "dense",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.631,
+      "recall@3": 0.8571,
+      "recall@5": 0.9147,
+      "recall@10": 0.9742,
+      "precision@1": 0.6786,
+      "precision@3": 0.3214,
+      "precision@5": 0.2095,
+      "precision@10": 0.1143,
+      "mrr": 0.7953,
+      "citation_validity": 1.0,
+      "citations": 163,
+      "answered": 80,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "needs_more_than_one_clause": 4,
+        "ranked_too_low": 5
+      }
+    },
+    {
+      "config": "bm25",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.6607,
+      "recall@3": 0.8155,
+      "recall@5": 0.8512,
+      "recall@10": 0.9286,
+      "precision@1": 0.7143,
+      "precision@3": 0.3095,
+      "precision@5": 0.2,
+      "precision@10": 0.1107,
+      "mrr": 0.8007,
+      "citation_validity": 1.0,
+      "citations": 177,
+      "answered": 79,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "vocabulary_mismatch": 9,
+        "ranked_too_low": 3,
+        "needs_more_than_one_clause": 3
+      }
+    },
+    {
+      "config": "hybrid",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.6369,
+      "recall@3": 0.8552,
+      "recall@5": 0.9107,
+      "recall@10": 0.9762,
+      "precision@1": 0.6786,
+      "precision@3": 0.3254,
+      "precision@5": 0.2143,
+      "precision@10": 0.1155,
+      "mrr": 0.7931,
+      "citation_validity": 1.0,
+      "citations": 180,
+      "answered": 81,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "vocabulary_mismatch": 5,
+        "needs_more_than_one_clause": 4
+      }
+    },
+    {
+      "config": "rerank-20",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.7857,
+      "recall@3": 0.9107,
+      "recall@5": 0.9464,
+      "recall@10": 0.9762,
+      "precision@1": 0.8571,
+      "precision@3": 0.3452,
+      "precision@5": 0.219,
+      "precision@10": 0.1155,
+      "mrr": 0.9024,
+      "citation_validity": 1.0,
+      "citations": 174,
+      "answered": 79,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "vocabulary_mismatch": 4,
+        "needs_more_than_one_clause": 3
+      }
+    },
+    {
+      "config": "rerank-50",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.7857,
+      "recall@3": 0.8988,
+      "recall@5": 0.9464,
+      "recall@10": 0.9643,
+      "precision@1": 0.8571,
+      "precision@3": 0.3413,
+      "precision@5": 0.219,
+      "precision@10": 0.1143,
+      "mrr": 0.9002,
+      "citation_validity": 1.0,
+      "citations": 176,
+      "answered": 79,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "vocabulary_mismatch": 4,
+        "needs_more_than_one_clause": 3
+      }
+    },
+    {
+      "config": "final",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.7857,
+      "recall@3": 0.9464,
+      "recall@5": 0.9821,
+      "recall@10": 1.0,
+      "precision@1": 0.8571,
+      "precision@3": 0.3571,
+      "precision@5": 0.2262,
+      "precision@10": 0.1179,
+      "mrr": 0.9131,
+      "citation_validity": 1.0,
+      "citations": 174,
+      "answered": 79,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "needs_more_than_one_clause": 3,
+        "vocabulary_mismatch": 1
+      }
+    },
+    {
+      "config": "dense+qt",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.6786,
+      "recall@3": 0.875,
+      "recall@5": 0.9147,
+      "recall@10": 0.9742,
+      "precision@1": 0.7262,
+      "precision@3": 0.3333,
+      "precision@5": 0.2095,
+      "precision@10": 0.1143,
+      "mrr": 0.8211,
+      "citation_validity": 1.0,
+      "citations": 163,
+      "answered": 80,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "needs_more_than_one_clause": 4,
+        "ranked_too_low": 5
+      }
+    },
+    {
+      "config": "bm25+qt",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.7202,
+      "recall@3": 0.8869,
+      "recall@5": 0.9226,
+      "recall@10": 0.9643,
+      "precision@1": 0.7738,
+      "precision@3": 0.3333,
+      "precision@5": 0.2143,
+      "precision@10": 0.1143,
+      "mrr": 0.8631,
+      "citation_validity": 1.0,
+      "citations": 177,
+      "answered": 79,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "vocabulary_mismatch": 6,
+        "needs_more_than_one_clause": 3
+      }
+    },
+    {
+      "config": "hybrid+qt",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.7202,
+      "recall@3": 0.9028,
+      "recall@5": 0.9345,
+      "recall@10": 1.0,
+      "precision@1": 0.7619,
+      "precision@3": 0.3413,
+      "precision@5": 0.219,
+      "precision@10": 0.1179,
+      "mrr": 0.8591,
+      "citation_validity": 1.0,
+      "citations": 180,
+      "answered": 82,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "vocabulary_mismatch": 3,
+        "needs_more_than_one_clause": 4
+      }
+    },
+    {
+      "config": "final-no-qt",
+      "question_set": "gold",
+      "questions": 84,
+      "recall@1": 0.7857,
+      "recall@3": 0.9107,
+      "recall@5": 0.9464,
+      "recall@10": 0.9762,
+      "precision@1": 0.8571,
+      "precision@3": 0.3452,
+      "precision@5": 0.219,
+      "precision@10": 0.1155,
+      "mrr": 0.9024,
+      "citation_validity": 1.0,
+      "citations": 174,
+      "answered": 79,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {
+        "vocabulary_mismatch": 4,
+        "needs_more_than_one_clause": 3
+      }
+    },
+    {
+      "config": "filter-none",
+      "question_set": "version",
+      "questions": 20,
+      "recall@1": 0.3,
+      "recall@3": 0.6,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "precision@1": 0.3,
+      "precision@3": 0.2,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "mrr": 0.525,
+      "citation_validity": 0.2833,
+      "citations": 60,
+      "answered": 20,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {}
+    },
+    {
+      "config": "filter-post",
+      "question_set": "version",
+      "questions": 20,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "precision@1": 1.0,
+      "precision@3": 0.3333,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "mrr": 1.0,
+      "citation_validity": 1.0,
+      "citations": 33,
+      "answered": 20,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {}
+    },
+    {
+      "config": "filter-pre",
+      "question_set": "version",
+      "questions": 20,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "precision@1": 1.0,
+      "precision@3": 0.3333,
+      "precision@5": 0.2,
+      "precision@10": 0.1,
+      "mrr": 1.0,
+      "citation_validity": 1.0,
+      "citations": 41,
+      "answered": 20,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {}
+    },
+    {
+      "config": "final",
+      "question_set": "holdout",
+      "questions": 21,
+      "recall@1": 0.9048,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "precision@1": 1.0,
+      "precision@3": 0.4286,
+      "precision@5": 0.2571,
+      "precision@10": 0.1286,
+      "mrr": 1.0,
+      "citation_validity": 1.0,
+      "citations": 54,
+      "answered": 21,
+      "faithfulness_offline": 1.0,
+      "faithfulness_judge": null,
+      "misses": {}
+    }
+  ],
+  "version_filter_by_k": [
+    {
+      "filter": "none",
+      "k": 1,
+      "recall": 0.3,
+      "citation_validity": 0.3
+    },
+    {
+      "filter": "none",
+      "k": 3,
+      "recall": 0.6,
+      "citation_validity": 0.2586
+    },
+    {
+      "filter": "none",
+      "k": 5,
+      "recall": 1.0,
+      "citation_validity": 0.2833
+    },
+    {
+      "filter": "post",
+      "k": 1,
+      "recall": 0.3,
+      "citation_validity": 1.0
+    },
+    {
+      "filter": "post",
+      "k": 3,
+      "recall": 0.6,
+      "citation_validity": 1.0
+    },
+    {
+      "filter": "post",
+      "k": 5,
+      "recall": 1.0,
+      "citation_validity": 1.0
+    },
+    {
+      "filter": "pre",
+      "k": 1,
+      "recall": 1.0,
+      "citation_validity": 1.0
+    },
+    {
+      "filter": "pre",
+      "k": 3,
+      "recall": 1.0,
+      "citation_validity": 1.0
+    },
+    {
+      "filter": "pre",
+      "k": 5,
+      "recall": 1.0,
+      "citation_validity": 1.0
+    }
+  ],
+  "tables": {
+    "query_type_rule": "identifier: the question contains a clause or exclusion code (Excl<n>, Code <n>, Clause <n>, a clause number such as 5.2, or a clause id such as ALD-BAS-3.2); abbreviation: otherwise, it contains a capitalised abbreviation of 2 to 5 letters (ICU, IVF); paraphrase: everything else.",
+    "hybrid_by_query_type": [
+      {
+        "query_type": "identifier",
+        "config": "dense",
+        "questions": 3,
+        "question_ids": [
+          "G-013",
+          "G-037",
+          "G-061"
+        ],
+        "recall@5": 0.6667,
+        "mrr": 0.181
+      },
+      {
+        "query_type": "identifier",
+        "config": "bm25",
+        "questions": 3,
+        "question_ids": [
+          "G-013",
+          "G-037",
+          "G-061"
+        ],
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "query_type": "identifier",
+        "config": "hybrid",
+        "questions": 3,
+        "question_ids": [
+          "G-013",
+          "G-037",
+          "G-061"
+        ],
+        "recall@5": 1.0,
+        "mrr": 0.7778
+      },
+      {
+        "query_type": "abbreviation",
+        "config": "dense",
+        "questions": 6,
+        "question_ids": [
+          "G-007",
+          "G-024",
+          "G-031",
+          "G-048",
+          "G-055",
+          "G-072"
+        ],
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "query_type": "abbreviation",
+        "config": "bm25",
+        "questions": 6,
+        "question_ids": [
+          "G-007",
+          "G-024",
+          "G-031",
+          "G-048",
+          "G-055",
+          "G-072"
+        ],
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "query_type": "abbreviation",
+        "config": "hybrid",
+        "questions": 6,
+        "question_ids": [
+          "G-007",
+          "G-024",
+          "G-031",
+          "G-048",
+          "G-055",
+          "G-072"
+        ],
+        "recall@5": 0.1667,
+        "mrr": 0.1167
+      },
+      {
+        "query_type": "paraphrase",
+        "config": "dense",
+        "questions": 75,
+        "question_ids": [
+          "G-001",
+          "G-002",
+          "G-003",
+          "G-004",
+          "G-005",
+          "G-006",
+          "G-008",
+          "G-009",
+          "G-010",
+          "G-011",
+          "G-012",
+          "G-014",
+          "G-015",
+          "G-016",
+          "G-017",
+          "G-018",
+          "G-019",
+          "G-020",
+          "G-021",
+          "G-022",
+          "G-023",
+          "G-025",
+          "G-026",
+          "G-027",
+          "G-028",
+          "G-029",
+          "G-030",
+          "G-032",
+          "G-033",
+          "G-034",
+          "G-035",
+          "G-036",
+          "G-038",
+          "G-039",
+          "G-040",
+          "G-041",
+          "G-042",
+          "G-043",
+          "G-044",
+          "G-045",
+          "G-046",
+          "G-047",
+          "G-049",
+          "G-050",
+          "G-051",
+          "G-052",
+          "G-053",
+          "G-054",
+          "G-056",
+          "G-057",
+          "G-058",
+          "G-059",
+          "G-060",
+          "G-062",
+          "G-063",
+          "G-064",
+          "G-065",
+          "G-066",
+          "G-067",
+          "G-068",
+          "G-069",
+          "G-070",
+          "G-071",
+          "G-073",
+          "G-074",
+          "G-075",
+          "G-076",
+          "G-077",
+          "G-078",
+          "G-079",
+          "G-080",
+          "G-081",
+          "G-082",
+          "G-083",
+          "G-084"
+        ],
+        "recall@5": 0.9178,
+        "mrr": 0.8035
+      },
+      {
+        "query_type": "paraphrase",
+        "config": "bm25",
+        "questions": 75,
+        "question_ids": [
+          "G-001",
+          "G-002",
+          "G-003",
+          "G-004",
+          "G-005",
+          "G-006",
+          "G-008",
+          "G-009",
+          "G-010",
+          "G-011",
+          "G-012",
+          "G-014",
+          "G-015",
+          "G-016",
+          "G-017",
+          "G-018",
+          "G-019",
+          "G-020",
+          "G-021",
+          "G-022",
+          "G-023",
+          "G-025",
+          "G-026",
+          "G-027",
+          "G-028",
+          "G-029",
+          "G-030",
+          "G-032",
+          "G-033",
+          "G-034",
+          "G-035",
+          "G-036",
+          "G-038",
+          "G-039",
+          "G-040",
+          "G-041",
+          "G-042",
+          "G-043",
+          "G-044",
+          "G-045",
+          "G-046",
+          "G-047",
+          "G-049",
+          "G-050",
+          "G-051",
+          "G-052",
+          "G-053",
+          "G-054",
+          "G-056",
+          "G-057",
+          "G-058",
+          "G-059",
+          "G-060",
+          "G-062",
+          "G-063",
+          "G-064",
+          "G-065",
+          "G-066",
+          "G-067",
+          "G-068",
+          "G-069",
+          "G-070",
+          "G-071",
+          "G-073",
+          "G-074",
+          "G-075",
+          "G-076",
+          "G-077",
+          "G-078",
+          "G-079",
+          "G-080",
+          "G-081",
+          "G-082",
+          "G-083",
+          "G-084"
+        ],
+        "recall@5": 0.9133,
+        "mrr": 0.8568
+      },
+      {
+        "query_type": "paraphrase",
+        "config": "hybrid",
+        "questions": 75,
+        "question_ids": [
+          "G-001",
+          "G-002",
+          "G-003",
+          "G-004",
+          "G-005",
+          "G-006",
+          "G-008",
+          "G-009",
+          "G-010",
+          "G-011",
+          "G-012",
+          "G-014",
+          "G-015",
+          "G-016",
+          "G-017",
+          "G-018",
+          "G-019",
+          "G-020",
+          "G-021",
+          "G-022",
+          "G-023",
+          "G-025",
+          "G-026",
+          "G-027",
+          "G-028",
+          "G-029",
+          "G-030",
+          "G-032",
+          "G-033",
+          "G-034",
+          "G-035",
+          "G-036",
+          "G-038",
+          "G-039",
+          "G-040",
+          "G-041",
+          "G-042",
+          "G-043",
+          "G-044",
+          "G-045",
+          "G-046",
+          "G-047",
+          "G-049",
+          "G-050",
+          "G-051",
+          "G-052",
+          "G-053",
+          "G-054",
+          "G-056",
+          "G-057",
+          "G-058",
+          "G-059",
+          "G-060",
+          "G-062",
+          "G-063",
+          "G-064",
+          "G-065",
+          "G-066",
+          "G-067",
+          "G-068",
+          "G-069",
+          "G-070",
+          "G-071",
+          "G-073",
+          "G-074",
+          "G-075",
+          "G-076",
+          "G-077",
+          "G-078",
+          "G-079",
+          "G-080",
+          "G-081",
+          "G-082",
+          "G-083",
+          "G-084"
+        ],
+        "recall@5": 0.9667,
+        "mrr": 0.8478
+      }
+    ],
+    "rrf_by_query_type": [
+      {
+        "query_type": "identifier",
+        "questions": 3,
+        "rrf_mrr_minus_best_single": -0.2222,
+        "rrf_recall@5_minus_best_single": 0.0,
+        "rrf_helps": false
+      },
+      {
+        "query_type": "abbreviation",
+        "questions": 6,
+        "rrf_mrr_minus_best_single": -0.8833,
+        "rrf_recall@5_minus_best_single": -0.8333,
+        "rrf_helps": false
+      },
+      {
+        "query_type": "paraphrase",
+        "questions": 75,
+        "rrf_mrr_minus_best_single": -0.009,
+        "rrf_recall@5_minus_best_single": 0.0489,
+        "rrf_helps": true
+      }
+    ],
+    "miss_taxonomy": [
+      {
+        "config": "chunk-fixed (dense, fixed-size chunks)",
+        "question_set": "gold",
+        "k": 5,
+        "questions": 84,
+        "misses": 11,
+        "by_cause": {
+          "chunk_boundary": 5,
+          "vocabulary_mismatch": 0,
+          "wrong_version": 0,
+          "ranked_too_low": 3,
+          "needs_more_than_one_clause": 3
+        },
+        "examples": {
+          "chunk_boundary": {
+            "question_id": "G-036",
+            "evidence": "fixed-500/ALD-PLS@v2/base/011 holds 33% of ALD-PLS-4.5"
+          },
+          "ranked_too_low": {
+            "question_id": "G-022",
+            "evidence": "ALD-BAS-6.1 at rank 6"
+          },
+          "needs_more_than_one_clause": {
+            "question_id": "G-010",
+            "evidence": "found 1 of 2 clauses in the top 5; ALD-BAS-1.2 at rank 8"
+          }
+        }
+      },
+      {
+        "config": "dense",
+        "question_set": "gold",
+        "k": 5,
+        "questions": 84,
+        "misses": 9,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 0,
+          "wrong_version": 0,
+          "ranked_too_low": 5,
+          "needs_more_than_one_clause": 4
+        },
+        "examples": {
+          "ranked_too_low": {
+            "question_id": "G-013",
+            "evidence": "ALD-BAS-4.12 at rank 7"
+          },
+          "needs_more_than_one_clause": {
+            "question_id": "G-010",
+            "evidence": "found 1 of 2 clauses in the top 5; ALD-BAS-1.2 at rank 8"
+          }
+        }
+      },
+      {
+        "config": "bm25",
+        "question_set": "gold",
+        "k": 5,
+        "questions": 84,
+        "misses": 15,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 9,
+          "wrong_version": 0,
+          "ranked_too_low": 3,
+          "needs_more_than_one_clause": 3
+        },
+        "examples": {
+          "vocabulary_mismatch": {
+            "question_id": "G-007",
+            "evidence": "ALD-BAS-5.2 shares no content word with the question"
+          },
+          "ranked_too_low": {
+            "question_id": "G-016",
+            "evidence": "ALD-BAS-6.4 at rank 7"
+          },
+          "needs_more_than_one_clause": {
+            "question_id": "G-074",
+            "evidence": "found 1 of 3 clauses in the top 5; ALD-BAS-3.1 at rank 8, ALD-BAS-3.1.1 at rank 8"
+          }
+        }
+      },
+      {
+        "config": "hybrid",
+        "question_set": "gold",
+        "k": 5,
+        "questions": 84,
+        "misses": 9,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 5,
+          "wrong_version": 0,
+          "ranked_too_low": 0,
+          "needs_more_than_one_clause": 4
+        },
+        "examples": {
+          "vocabulary_mismatch": {
+            "question_id": "G-007",
+            "evidence": "ALD-BAS-5.2 shares no content word with the question"
+          },
+          "needs_more_than_one_clause": {
+            "question_id": "G-058",
+            "evidence": "found 1 of 2 clauses in the top 5; TEK-FAM-1.2 at rank 8"
+          }
+        }
+      },
+      {
+        "config": "final without query expansion",
+        "question_set": "gold",
+        "k": 5,
+        "questions": 84,
+        "misses": 7,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 4,
+          "wrong_version": 0,
+          "ranked_too_low": 0,
+          "needs_more_than_one_clause": 3
+        },
+        "examples": {
+          "vocabulary_mismatch": {
+            "question_id": "G-007",
+            "evidence": "ALD-BAS-5.2 shares no content word with the question"
+          },
+          "needs_more_than_one_clause": {
+            "question_id": "G-074",
+            "evidence": "found 2 of 3 clauses in the top 5; ALD-BAS-5.2 at rank 8"
+          }
+        }
+      },
+      {
+        "config": "final",
+        "question_set": "gold",
+        "k": 5,
+        "questions": 84,
+        "misses": 4,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 1,
+          "wrong_version": 0,
+          "ranked_too_low": 0,
+          "needs_more_than_one_clause": 3
+        },
+        "examples": {
+          "vocabulary_mismatch": {
+            "question_id": "G-083",
+            "evidence": "TEK-FAM-2.3 shares no content word with the question"
+          },
+          "needs_more_than_one_clause": {
+            "question_id": "G-074",
+            "evidence": "found 2 of 3 clauses in the top 5; ALD-BAS-5.2 at rank 8"
+          }
+        }
+      },
+      {
+        "config": "filter-none (unfiltered, final pipeline)",
+        "question_set": "version",
+        "k": 1,
+        "questions": 20,
+        "misses": 14,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 0,
+          "wrong_version": 11,
+          "ranked_too_low": 3,
+          "needs_more_than_one_clause": 0
+        },
+        "examples": {
+          "wrong_version": {
+            "question_id": "V-001",
+            "evidence": "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4 holds ALD-BAS-5.4 from ALD-BAS@v2 (END-ALD-BAS-2024-02), not in force"
+          },
+          "ranked_too_low": {
+            "question_id": "V-003",
+            "evidence": "TEK-FAM-5.5 at rank 3"
+          }
+        }
+      },
+      {
+        "config": "filter-none (unfiltered, final pipeline)",
+        "question_set": "version",
+        "k": 3,
+        "questions": 20,
+        "misses": 8,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 0,
+          "wrong_version": 8,
+          "ranked_too_low": 0,
+          "needs_more_than_one_clause": 0
+        },
+        "examples": {
+          "wrong_version": {
+            "question_id": "V-001",
+            "evidence": "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4 holds ALD-BAS-5.4 from ALD-BAS@v2 (END-ALD-BAS-2024-02), not in force"
+          }
+        }
+      },
+      {
+        "config": "filter-none (unfiltered, final pipeline)",
+        "question_set": "version",
+        "k": 5,
+        "questions": 20,
+        "misses": 0,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 0,
+          "wrong_version": 0,
+          "ranked_too_low": 0,
+          "needs_more_than_one_clause": 0
+        },
+        "examples": {}
+      },
+      {
+        "config": "filter-pre (final)",
+        "question_set": "version",
+        "k": 1,
+        "questions": 20,
+        "misses": 0,
+        "by_cause": {
+          "chunk_boundary": 0,
+          "vocabulary_mismatch": 0,
+          "wrong_version": 0,
+          "ranked_too_low": 0,
+          "needs_more_than_one_clause": 0
+        },
+        "examples": {}
+      }
+    ],
+    "adr0005_recall_by_k": [
+      {
+        "filter": "none",
+        "recall@1": 0.3,
+        "recall@3": 0.6,
+        "recall@5": 1.0
+      },
+      {
+        "filter": "post",
+        "recall@1": 0.3,
+        "recall@3": 0.6,
+        "recall@5": 1.0
+      },
+      {
+        "filter": "pre",
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0
+      }
+    ],
+    "query_transformation": [
+      {
+        "config": "dense",
+        "query_type": "all",
+        "questions": 84,
+        "recall@5_off": 0.9147,
+        "recall@5_on": 0.9147,
+        "mrr_off": 0.7953,
+        "mrr_on": 0.8211
+      },
+      {
+        "config": "dense",
+        "query_type": "identifier",
+        "questions": 3,
+        "recall@5_off": 0.6667,
+        "recall@5_on": 0.6667,
+        "mrr_off": 0.181,
+        "mrr_on": 0.181
+      },
+      {
+        "config": "dense",
+        "query_type": "abbreviation",
+        "questions": 6,
+        "recall@5_off": 1.0,
+        "recall@5_on": 1.0,
+        "mrr_off": 1.0,
+        "mrr_on": 1.0
+      },
+      {
+        "config": "dense",
+        "query_type": "paraphrase",
+        "questions": 75,
+        "recall@5_off": 0.9178,
+        "recall@5_on": 0.9178,
+        "mrr_off": 0.8035,
+        "mrr_on": 0.8323
+      },
+      {
+        "config": "bm25",
+        "query_type": "all",
+        "questions": 84,
+        "recall@5_off": 0.8512,
+        "recall@5_on": 0.9226,
+        "mrr_off": 0.8007,
+        "mrr_on": 0.8631
+      },
+      {
+        "config": "bm25",
+        "query_type": "identifier",
+        "questions": 3,
+        "recall@5_off": 1.0,
+        "recall@5_on": 1.0,
+        "mrr_off": 1.0,
+        "mrr_on": 1.0
+      },
+      {
+        "config": "bm25",
+        "query_type": "abbreviation",
+        "questions": 6,
+        "recall@5_off": 0.0,
+        "recall@5_on": 0.5,
+        "mrr_off": 0.0,
+        "mrr_on": 0.5
+      },
+      {
+        "config": "bm25",
+        "query_type": "paraphrase",
+        "questions": 75,
+        "recall@5_off": 0.9133,
+        "recall@5_on": 0.9533,
+        "mrr_off": 0.8568,
+        "mrr_on": 0.8867
+      },
+      {
+        "config": "hybrid",
+        "query_type": "all",
+        "questions": 84,
+        "recall@5_off": 0.9107,
+        "recall@5_on": 0.9345,
+        "mrr_off": 0.7931,
+        "mrr_on": 0.8591
+      },
+      {
+        "config": "hybrid",
+        "query_type": "identifier",
+        "questions": 3,
+        "recall@5_off": 1.0,
+        "recall@5_on": 1.0,
+        "mrr_off": 0.7778,
+        "mrr_on": 0.7778
+      },
+      {
+        "config": "hybrid",
+        "query_type": "abbreviation",
+        "questions": 6,
+        "recall@5_off": 0.1667,
+        "recall@5_on": 0.5,
+        "mrr_off": 0.1167,
+        "mrr_on": 0.5833
+      },
+      {
+        "config": "hybrid",
+        "query_type": "paraphrase",
+        "questions": 75,
+        "recall@5_off": 0.9667,
+        "recall@5_on": 0.9667,
+        "mrr_off": 0.8478,
+        "mrr_on": 0.8844
+      },
+      {
+        "config": "final",
+        "query_type": "all",
+        "questions": 84,
+        "recall@5_off": 0.9464,
+        "recall@5_on": 0.9821,
+        "mrr_off": 0.9024,
+        "mrr_on": 0.9131
+      },
+      {
+        "config": "final",
+        "query_type": "identifier",
+        "questions": 3,
+        "recall@5_off": 1.0,
+        "recall@5_on": 1.0,
+        "mrr_off": 1.0,
+        "mrr_on": 1.0
+      },
+      {
+        "config": "final",
+        "query_type": "abbreviation",
+        "questions": 6,
+        "recall@5_off": 0.5,
+        "recall@5_on": 1.0,
+        "mrr_off": 0.1611,
+        "mrr_on": 0.3111
+      },
+      {
+        "config": "final",
+        "query_type": "paraphrase",
+        "questions": 75,
+        "recall@5_off": 0.98,
+        "recall@5_on": 0.98,
+        "mrr_off": 0.9578,
+        "mrr_on": 0.9578
+      }
+    ],
+    "query_extraction": [
+      {
+        "set": "gold",
+        "questions": 84,
+        "policy_id_correct": 84,
+        "as_of_correct": 84,
+        "plan_correct": 84,
+        "questions_expanded": 12
+      },
+      {
+        "set": "holdout",
+        "questions": 21,
+        "policy_id_correct": 21,
+        "as_of_correct": 21,
+        "plan_correct": 21,
+        "questions_expanded": 0
+      },
+      {
+        "set": "version",
+        "questions": 20,
+        "policy_id_correct": 20,
+        "as_of_correct": 20,
+        "plan_correct": 20,
+        "questions_expanded": 0
+      }
+    ],
+    "paired_bootstrap": [
+      {
+        "baseline": "hybrid",
+        "candidate": "rerank-20",
+        "metric": "MRR",
+        "questions": 84,
+        "mean_difference": 0.1093,
+        "interval_95": [
+          0.0645,
+          0.1595
+        ],
+        "excludes_zero": true,
+        "improved": 20,
+        "worsened": 1
+      },
+      {
+        "baseline": "hybrid",
+        "candidate": "rerank-20",
+        "metric": "recall@5",
+        "questions": 84,
+        "mean_difference": 0.0357,
+        "interval_95": [
+          -0.0139,
+          0.0873
+        ],
+        "excludes_zero": false,
+        "improved": 7,
+        "worsened": 2
+      },
+      {
+        "baseline": "final-no-qt",
+        "candidate": "final",
+        "metric": "MRR",
+        "questions": 84,
+        "mean_difference": 0.0107,
+        "interval_95": [
+          0.0,
+          0.0242
+        ],
+        "excludes_zero": false,
+        "improved": 3,
+        "worsened": 0
+      },
+      {
+        "baseline": "final-no-qt",
+        "candidate": "final",
+        "metric": "recall@5",
+        "questions": 84,
+        "mean_difference": 0.0357,
+        "interval_95": [
+          0.0,
+          0.0833
+        ],
+        "excludes_zero": false,
+        "improved": 3,
+        "worsened": 0
+      }
+    ],
+    "stage_latency": {
+      "runtime": "fastembed on ONNX Runtime, CPU only (CPUExecutionProvider), one process",
+      "configs": {
+        "dense": {
+          "p50_ms": 53.47,
+          "p95_ms": 117.68,
+          "n": 420,
+          "stages": {
+            "embed_query": {
+              "p50_ms": 18.86,
+              "p95_ms": 87.1,
+              "n": 420
+            },
+            "dense": {
+              "p50_ms": 23.83,
+              "p95_ms": 73.33,
+              "n": 420
+            }
+          }
+        },
+        "bm25": {
+          "p50_ms": 1.9,
+          "p95_ms": 10.68,
+          "n": 420,
+          "stages": {
+            "bm25": {
+              "p50_ms": 1.43,
+              "p95_ms": 6.05,
+              "n": 420
+            }
+          }
+        },
+        "hybrid": {
+          "p50_ms": 63.77,
+          "p95_ms": 144.18,
+          "n": 420,
+          "stages": {
+            "embed_query": {
+              "p50_ms": 23.88,
+              "p95_ms": 95.79,
+              "n": 420
+            },
+            "dense": {
+              "p50_ms": 22.45,
+              "p95_ms": 78.07,
+              "n": 420
+            },
+            "bm25": {
+              "p50_ms": 1.44,
+              "p95_ms": 5.57,
+              "n": 420
+            },
+            "fuse": {
+              "p50_ms": 0.17,
+              "p95_ms": 0.33,
+              "n": 420
+            }
+          }
+        },
+        "rerank-20": {
+          "p50_ms": 1401.38,
+          "p95_ms": 3421.04,
+          "n": 420,
+          "stages": {
+            "embed_query": {
+              "p50_ms": 23.94,
+              "p95_ms": 79.03,
+              "n": 420
+            },
+            "dense": {
+              "p50_ms": 20.69,
+              "p95_ms": 77.3,
+              "n": 420
+            },
+            "bm25": {
+              "p50_ms": 1.49,
+              "p95_ms": 7.6,
+              "n": 420
+            },
+            "fuse": {
+              "p50_ms": 0.17,
+              "p95_ms": 0.38,
+              "n": 420
+            },
+            "rerank": {
+              "p50_ms": 1344.5,
+              "p95_ms": 3312.62,
+              "n": 420
+            }
+          }
+        },
+        "rerank-50": {
+          "p50_ms": 4004.56,
+          "p95_ms": 7942.2,
+          "n": 420,
+          "stages": {
+            "embed_query": {
+              "p50_ms": 19.18,
+              "p95_ms": 77.75,
+              "n": 420
+            },
+            "dense": {
+              "p50_ms": 25.79,
+              "p95_ms": 78.33,
+              "n": 420
+            },
+            "bm25": {
+              "p50_ms": 1.44,
+              "p95_ms": 11.41,
+              "n": 420
+            },
+            "fuse": {
+              "p50_ms": 0.31,
+              "p95_ms": 0.77,
+              "n": 420
+            },
+            "rerank": {
+              "p50_ms": 3942.09,
+              "p95_ms": 7888.75,
+              "n": 420
+            }
+          }
+        }
+      }
+    }
+  },
+  "latency": {
+    "dense": {
+      "p50_ms": 53.47,
+      "p95_ms": 117.68,
+      "n": 420,
+      "stages": {
+        "embed_query": {
+          "p50_ms": 18.86,
+          "p95_ms": 87.1,
+          "n": 420
+        },
+        "dense": {
+          "p50_ms": 23.83,
+          "p95_ms": 73.33,
+          "n": 420
+        }
+      }
+    },
+    "bm25": {
+      "p50_ms": 1.9,
+      "p95_ms": 10.68,
+      "n": 420,
+      "stages": {
+        "bm25": {
+          "p50_ms": 1.43,
+          "p95_ms": 6.05,
+          "n": 420
+        }
+      }
+    },
+    "hybrid": {
+      "p50_ms": 63.77,
+      "p95_ms": 144.18,
+      "n": 420,
+      "stages": {
+        "embed_query": {
+          "p50_ms": 23.88,
+          "p95_ms": 95.79,
+          "n": 420
+        },
+        "dense": {
+          "p50_ms": 22.45,
+          "p95_ms": 78.07,
+          "n": 420
+        },
+        "bm25": {
+          "p50_ms": 1.44,
+          "p95_ms": 5.57,
+          "n": 420
+        },
+        "fuse": {
+          "p50_ms": 0.17,
+          "p95_ms": 0.33,
+          "n": 420
+        }
+      }
+    },
+    "rerank-20": {
+      "p50_ms": 1401.38,
+      "p95_ms": 3421.04,
+      "n": 420,
+      "stages": {
+        "embed_query": {
+          "p50_ms": 23.94,
+          "p95_ms": 79.03,
+          "n": 420
+        },
+        "dense": {
+          "p50_ms": 20.69,
+          "p95_ms": 77.3,
+          "n": 420
+        },
+        "bm25": {
+          "p50_ms": 1.49,
+          "p95_ms": 7.6,
+          "n": 420
+        },
+        "fuse": {
+          "p50_ms": 0.17,
+          "p95_ms": 0.38,
+          "n": 420
+        },
+        "rerank": {
+          "p50_ms": 1344.5,
+          "p95_ms": 3312.62,
+          "n": 420
+        }
+      }
+    },
+    "rerank-50": {
+      "p50_ms": 4004.56,
+      "p95_ms": 7942.2,
+      "n": 420,
+      "stages": {
+        "embed_query": {
+          "p50_ms": 19.18,
+          "p95_ms": 77.75,
+          "n": 420
+        },
+        "dense": {
+          "p50_ms": 25.79,
+          "p95_ms": 78.33,
+          "n": 420
+        },
+        "bm25": {
+          "p50_ms": 1.44,
+          "p95_ms": 11.41,
+          "n": 420
+        },
+        "fuse": {
+          "p50_ms": 0.31,
+          "p95_ms": 0.77,
+          "n": 420
+        },
+        "rerank": {
+          "p50_ms": 3942.09,
+          "p95_ms": 7888.75,
+          "n": 420
+        }
+      }
+    }
+  },
+  "bootstrap": [
+    {
+      "sample_size": 15,
+      "recall@5": 1.0,
+      "interval_95": [
+        1.0,
+        1.0
+      ],
+      "width": 0.0
+    },
+    {
+      "sample_size": 60,
+      "recall@5": 0.9806,
+      "interval_95": [
+        0.9556,
+        1.0
+      ],
+      "width": 0.0444
+    },
+    {
+      "sample_size": 84,
+      "recall@5": 0.9821,
+      "interval_95": [
+        0.9623,
+        0.996
+      ],
+      "width": 0.0337
+    }
+  ],
+  "final_misses": [
+    {
+      "question_id": "G-074",
+      "cause": "needs_more_than_one_clause",
+      "evidence": "found 2 of 3 clauses in the top 5; ALD-BAS-5.2 at rank 8"
+    },
+    {
+      "question_id": "G-078",
+      "cause": "needs_more_than_one_clause",
+      "evidence": "found 2 of 3 clauses in the top 5; ALD-PLS-5.2 at rank 8"
+    },
+    {
+      "question_id": "G-082",
+      "cause": "needs_more_than_one_clause",
+      "evidence": "found 2 of 3 clauses in the top 5; TEK-FAM-5.2 at rank 7"
+    },
+    {
+      "question_id": "G-083",
+      "cause": "vocabulary_mismatch",
+      "evidence": "TEK-FAM-2.3 shares no content word with the question"
+    }
+  ],
+  "failure_causes": [
+    "chunk_boundary",
+    "vocabulary_mismatch",
+    "wrong_version",
+    "ranked_too_low",
+    "needs_more_than_one_clause"
+  ],
+  "faithfulness": {
+    "offline": 1.0,
+    "judge": "not run: needs OPENAI_API_KEY or ANTHROPIC_API_KEY and --judge"
+  },
+  "timings": {
+    "index_build_s": 0.41,
+    "embedding_cache": "514 hits, 0 computed",
+    "eval_gold_chunk-fixed_s": 1.36,
+    "eval_gold_chunk-clause_s": 1.48,
+    "eval_gold_dense_s": 1.59,
+    "eval_gold_bm25_s": 0.36,
+    "eval_gold_hybrid_s": 1.74,
+    "eval_gold_rerank-20_s": 2.33,
+    "eval_gold_rerank-50_s": 2.6,
+    "eval_gold_final_s": 2.22,
+    "eval_gold_dense+qt_s": 1.84,
+    "eval_gold_bm25+qt_s": 0.34,
+    "eval_gold_hybrid+qt_s": 2.14,
+    "eval_gold_final-no-qt_s": 2.16,
+    "eval_version_filter-none_s": 0.52,
+    "eval_version_filter-post_s": 0.51,
+    "eval_version_filter-pre_s": 0.56,
+    "eval_holdout_final_s": 0.55,
+    "total_s": 2737.72
+  },
+  "caches_written": [],
+  "per_question": {
+    "final@gold": [
+      {
+        "question_id": "G-001",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.2",
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-002",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.2",
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/1.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-003",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.2",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-004",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/3.2",
+          "clause-aware/ALD-BAS@v3/base/1.5",
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-005",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/3.2",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/6.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-006",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/5.1",
+          "clause-aware/ALD-BAS@v3/base/5.3",
+          "clause-aware/ALD-BAS@v3/base/5.2",
+          "clause-aware/ALD-BAS@v3/base/1.2",
+          "clause-aware/ALD-BAS@v3/base/5.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-007",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "insufficient_information",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/1.2",
+          "clause-aware/ALD-BAS@v3/base/5.2",
+          "clause-aware/ALD-BAS@v3/base/2.5",
+          "clause-aware/ALD-BAS@v3/base/2.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-008",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/5.5",
+          "clause-aware/ALD-BAS@v3/base/6.5",
+          "clause-aware/ALD-BAS@v3/base/6.7",
+          "clause-aware/ALD-BAS@v3/base/4",
+          "clause-aware/ALD-BAS@v3/base/2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-009",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/5.2",
+          "clause-aware/ALD-BAS@v3/base/2.4",
+          "clause-aware/ALD-BAS@v3/base/5.1",
+          "clause-aware/ALD-BAS@v3/base/5.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-010",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/5.3",
+          "clause-aware/ALD-BAS@v3/base/5.1",
+          "clause-aware/ALD-BAS@v3/base/5.2",
+          "clause-aware/ALD-BAS@v3/base/1.2",
+          "clause-aware/ALD-BAS@v3/base/1.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-011",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.5",
+          "clause-aware/ALD-BAS@v3/base/2.5",
+          "clause-aware/ALD-BAS@v3/base/2.2",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/4.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-012",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.5",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/2.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-013",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.12",
+          "clause-aware/ALD-BAS@v3/base/4.13",
+          "clause-aware/ALD-BAS@v3/base/4.9",
+          "clause-aware/ALD-BAS@v3/base/4.14",
+          "clause-aware/ALD-BAS@v3/base/4.7"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-014",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.15",
+          "clause-aware/ALD-BAS@v3/base/4.14",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/END-ALD-BAS-2025-01/2.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-015",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.15",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/4.14",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/END-ALD-BAS-2025-01/2.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-016",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/6.4",
+          "clause-aware/ALD-BAS@v3/base/1.8",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-017",
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/1.4",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/6.4",
+          "clause-aware/ALD-BAS@v3/base/1.3",
+          "clause-aware/ALD-BAS@v3/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-018",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/6.5",
+          "clause-aware/ALD-BAS@v3/base/6.6",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/1.4",
+          "clause-aware/ALD-BAS@v3/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-019",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/2.4",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/1.2",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/5.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-020",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.6",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/4.7",
+          "clause-aware/ALD-BAS@v3/base/1.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-021",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.3",
+          "clause-aware/ALD-BAS@v3/base/4.5",
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/4",
+          "clause-aware/ALD-BAS@v3/base/2.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-022",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/6.1",
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/1.3",
+          "clause-aware/ALD-BAS@v3/base/6.4",
+          "clause-aware/ALD-BAS@v3/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-023",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.9",
+          "clause-aware/ALD-BAS@v3/base/2.5",
+          "clause-aware/ALD-BAS@v3/base/4.13",
+          "clause-aware/ALD-BAS@v3/base/4.2",
+          "clause-aware/ALD-BAS@v3/base/2.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-024",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "insufficient_information",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/2.4",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/4.14",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/4.15"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-025",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/6.3",
+          "clause-aware/ALD-PLS@v2/base/3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-026",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/6.3",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/1.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-027",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-028",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/1.5",
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-029",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/6.3",
+          "clause-aware/ALD-PLS@v2/base/6.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-030",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.3",
+          "clause-aware/ALD-PLS@v2/base/1.2",
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v2/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-031",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "insufficient_information",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/1.2",
+          "clause-aware/ALD-PLS@v2/base/5.2",
+          "clause-aware/ALD-PLS@v2/base/2.2",
+          "clause-aware/ALD-PLS@v2/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-032",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/5.5",
+          "clause-aware/ALD-PLS@v2/base/6.5",
+          "clause-aware/ALD-PLS@v2/base/6.7",
+          "clause-aware/ALD-PLS@v2/base/4",
+          "clause-aware/ALD-PLS@v2/base/2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-033",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v2/base/2.4",
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/4.5",
+          "clause-aware/ALD-PLS@v2/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-034",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/5.3",
+          "clause-aware/ALD-PLS@v2/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/1.2",
+          "clause-aware/ALD-PLS@v2/base/5.2",
+          "clause-aware/ALD-PLS@v2/base/1.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-035",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.5",
+          "clause-aware/ALD-PLS@v2/base/2.2",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/4.3",
+          "clause-aware/ALD-PLS@v2/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-036",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.5",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/6.5",
+          "clause-aware/ALD-PLS@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-037",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/END-ALD-PLS-2025-01/4.12",
+          "clause-aware/ALD-PLS@v2/base/4.9",
+          "clause-aware/ALD-PLS@v2/base/4.13",
+          "clause-aware/ALD-PLS@v2/base/4.7",
+          "clause-aware/ALD-PLS@v2/base/4.14"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-038",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.15",
+          "clause-aware/ALD-PLS@v2/base/4.14",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/3.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-039",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.15",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/4.14",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/2.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-040",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/6.4",
+          "clause-aware/ALD-PLS@v2/base/1.8",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/2",
+          "clause-aware/ALD-PLS@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-041",
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/1.4",
+          "clause-aware/ALD-PLS@v2/base/6.3",
+          "clause-aware/ALD-PLS@v2/base/6.4",
+          "clause-aware/ALD-PLS@v2/base/1.3",
+          "clause-aware/ALD-PLS@v2/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-042",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/6.5",
+          "clause-aware/ALD-PLS@v2/base/6.6",
+          "clause-aware/ALD-PLS@v2/base/6.3",
+          "clause-aware/ALD-PLS@v2/base/1.4",
+          "clause-aware/ALD-PLS@v2/base/3.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-043",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/2.4",
+          "clause-aware/ALD-PLS@v2/base/1.2",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/5.2",
+          "clause-aware/ALD-PLS@v2/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-044",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.6",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/4.7",
+          "clause-aware/ALD-PLS@v2/base/1.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-045",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.3",
+          "clause-aware/ALD-PLS@v2/base/4.5",
+          "clause-aware/ALD-PLS@v2/base/4",
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v2/base/2.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-046",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/6.1",
+          "clause-aware/ALD-PLS@v2/base/1.3",
+          "clause-aware/ALD-PLS@v2/base/6.3",
+          "clause-aware/ALD-PLS@v2/base/6.4",
+          "clause-aware/ALD-PLS@v2/base/1.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-047",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.9",
+          "clause-aware/ALD-PLS@v2/base/4.13",
+          "clause-aware/ALD-PLS@v2/base/4.2",
+          "clause-aware/ALD-PLS@v2/base/4.7",
+          "clause-aware/ALD-PLS@v2/base/2.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-048",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "insufficient_information",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/2.4",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/4.14",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/3.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-049",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.2",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/6.3",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/1.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-050",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.2",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/6.3",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/1.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-051",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.2",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-052",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/3.2",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/1.5",
+          "clause-aware/TEK-FAM@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-053",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/3.2",
+          "clause-aware/TEK-FAM@v2/base/6.3",
+          "clause-aware/TEK-FAM@v2/base/3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-054",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/5.1",
+          "clause-aware/TEK-FAM@v2/base/5.3",
+          "clause-aware/TEK-FAM@v2/base/5.2",
+          "clause-aware/TEK-FAM@v2/base/5.4",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-01/5.7"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-055",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/1.2",
+          "clause-aware/TEK-FAM@v2/base/5.2",
+          "clause-aware/TEK-FAM@v2/base/2.2",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-90/6.9"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-056",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/5.5",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-90/6.9",
+          "clause-aware/TEK-FAM@v2/base/6.7",
+          "clause-aware/TEK-FAM@v2/base/6.5",
+          "clause-aware/TEK-FAM@v2/base/4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-057",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/5.4",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-01/5.7",
+          "clause-aware/TEK-FAM@v2/base/5.2",
+          "clause-aware/TEK-FAM@v2/base/5.1",
+          "clause-aware/TEK-FAM@v2/base/2.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-058",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/5.3",
+          "clause-aware/TEK-FAM@v2/base/5.1",
+          "clause-aware/TEK-FAM@v2/base/5.2",
+          "clause-aware/TEK-FAM@v2/base/1.2",
+          "clause-aware/TEK-FAM@v2/base/1.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-059",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.5",
+          "clause-aware/TEK-FAM@v2/base/2.2",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/4.3",
+          "clause-aware/TEK-FAM@v2/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-060",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.5",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/1.3",
+          "clause-aware/TEK-FAM@v2/base/1.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-061",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.12",
+          "clause-aware/TEK-FAM@v2/base/4.9",
+          "clause-aware/TEK-FAM@v2/base/4.7",
+          "clause-aware/TEK-FAM@v2/base/4.14",
+          "clause-aware/TEK-FAM@v2/base/4.13"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-062",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.15",
+          "clause-aware/TEK-FAM@v2/base/4.14",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/6.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-063",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.15",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/1.3",
+          "clause-aware/TEK-FAM@v2/base/4.14",
+          "clause-aware/TEK-FAM@v2/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-064",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/6.4",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/1.8",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-065",
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/1.4",
+          "clause-aware/TEK-FAM@v2/base/6.3",
+          "clause-aware/TEK-FAM@v2/base/6.4",
+          "clause-aware/TEK-FAM@v2/base/1.3",
+          "clause-aware/TEK-FAM@v2/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-066",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/6.5",
+          "clause-aware/TEK-FAM@v2/base/6.3",
+          "clause-aware/TEK-FAM@v2/base/1.4",
+          "clause-aware/TEK-FAM@v2/base/6.6",
+          "clause-aware/TEK-FAM@v2/base/3.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-067",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/2.4",
+          "clause-aware/TEK-FAM@v2/base/1.2",
+          "clause-aware/TEK-FAM@v2/base/5.2",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/4.8"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-068",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.6",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/1.1",
+          "clause-aware/TEK-FAM@v2/base/4.7",
+          "clause-aware/TEK-FAM@v2/base/6.7"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-069",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.3",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-01/5.7",
+          "clause-aware/TEK-FAM@v2/base/5.4",
+          "clause-aware/TEK-FAM@v2/base/4",
+          "clause-aware/TEK-FAM@v2/base/4.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-070",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/6.1",
+          "clause-aware/TEK-FAM@v2/base/6.3",
+          "clause-aware/TEK-FAM@v2/base/1.3",
+          "clause-aware/TEK-FAM@v2/base/6.4",
+          "clause-aware/TEK-FAM@v2/base/1.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-071",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.9",
+          "clause-aware/TEK-FAM@v2/base/4.2",
+          "clause-aware/TEK-FAM@v2/base/2.2",
+          "clause-aware/TEK-FAM@v2/base/4.13",
+          "clause-aware/TEK-FAM@v2/base/4.7"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-072",
+        "recall@5": 1.0,
+        "rr": 0.2,
+        "status": "insufficient_information",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/2.4",
+          "clause-aware/TEK-FAM@v2/base/5.2",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/5.1",
+          "clause-aware/TEK-FAM@v2/base/4.14"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-073",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.2",
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-074",
+        "recall@5": 0.6666666666666666,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/3.2"
+        ],
+        "miss": "needs_more_than_one_clause"
+      },
+      {
+        "question_id": "G-075",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/2.4",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/6.7",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-076",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/6.3",
+          "clause-aware/ALD-BAS@v3/base/6.4",
+          "clause-aware/ALD-BAS@v3/base/3.1",
+          "clause-aware/ALD-BAS@v3/base/1.3",
+          "clause-aware/ALD-BAS@v3/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-077",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-078",
+        "recall@5": 0.6666666666666666,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/6.5"
+        ],
+        "miss": "needs_more_than_one_clause"
+      },
+      {
+        "question_id": "G-079",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/2.4",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/6.7",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/4.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-080",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/6.3",
+          "clause-aware/ALD-PLS@v2/base/6.4",
+          "clause-aware/ALD-PLS@v2/base/1.3",
+          "clause-aware/ALD-PLS@v2/base/3.1",
+          "clause-aware/ALD-PLS@v2/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-081",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.2",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/5.4",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "G-082",
+        "recall@5": 0.6666666666666666,
+        "rr": 0.3333,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/3.2"
+        ],
+        "miss": "needs_more_than_one_clause"
+      },
+      {
+        "question_id": "G-083",
+        "recall@5": 0.5,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/2.4",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/4",
+          "clause-aware/TEK-FAM@v2/base/6.7",
+          "clause-aware/TEK-FAM@v2/base/4.5"
+        ],
+        "miss": "vocabulary_mismatch"
+      },
+      {
+        "question_id": "G-084",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/6.3",
+          "clause-aware/TEK-FAM@v2/base/6.4",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/1.3",
+          "clause-aware/TEK-FAM@v2/base/1.4"
+        ],
+        "miss": null
+      }
+    ],
+    "filter-none@version": [
+      {
+        "question_id": "V-001",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4",
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v2/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/3.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-002",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-01/4.5",
+          "clause-aware/ALD-BAS@v3/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/4.5",
+          "clause-aware/ALD-BAS@v2/base/4.5",
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-003",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-90/6.9",
+          "clause-aware/TEK-FAM@v2/base/5.5",
+          "clause-aware/TEK-FAM@v1/base/5.5",
+          "clause-aware/TEK-FAM@v2/base/3.1",
+          "clause-aware/TEK-FAM@v2/base/2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-004",
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-005",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-006",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4",
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v2/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/3.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-007",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-01/4.5",
+          "clause-aware/ALD-BAS@v3/base/4.5",
+          "clause-aware/ALD-BAS@v2/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/4.5",
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-008",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4",
+          "clause-aware/ALD-BAS@v2/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v3/END-ALD-BAS-2025-01/2.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-009",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-01/4.5",
+          "clause-aware/ALD-BAS@v3/base/4.5",
+          "clause-aware/ALD-BAS@v2/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-010",
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-011",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v2/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-012",
+        "recall@5": 1.0,
+        "rr": 0.3333,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4",
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v2/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/3.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-013",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-01/4.5",
+          "clause-aware/ALD-BAS@v3/base/4.5",
+          "clause-aware/ALD-BAS@v2/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/4.5",
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-014",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-015",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-016",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-90/6.9",
+          "clause-aware/TEK-FAM@v2/base/5.5",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-01/5.7",
+          "clause-aware/TEK-FAM@v1/base/5.5",
+          "clause-aware/TEK-FAM@v1/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-017",
+        "recall@5": 1.0,
+        "rr": 0.25,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-90/6.9",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-01/5.7",
+          "clause-aware/TEK-FAM@v2/base/5.5",
+          "clause-aware/TEK-FAM@v1/base/5.5",
+          "clause-aware/TEK-FAM@v2/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-018",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v2/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-019",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-020",
+        "recall@5": 1.0,
+        "rr": 0.5,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/END-ALD-BAS-2024-02/5.4",
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v2/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/5.4",
+          "clause-aware/ALD-BAS@v3/base/3.2"
+        ],
+        "miss": null
+      }
+    ],
+    "filter-pre@version": [
+      {
+        "question_id": "V-001",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/base/5.4",
+          "clause-aware/ALD-BAS@v2/base/3.2",
+          "clause-aware/ALD-BAS@v2/base/3.1",
+          "clause-aware/ALD-BAS@v2/base/3.3",
+          "clause-aware/ALD-BAS@v2/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-002",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v2/base/4.5",
+          "clause-aware/ALD-BAS@v2/base/6.5",
+          "clause-aware/ALD-BAS@v2/base/2.1",
+          "clause-aware/ALD-BAS@v2/base/6.3",
+          "clause-aware/ALD-BAS@v2/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-003",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v1/base/5.5",
+          "clause-aware/TEK-FAM@v1/base/3.1",
+          "clause-aware/TEK-FAM@v1/base/6.3",
+          "clause-aware/TEK-FAM@v1/base/2",
+          "clause-aware/TEK-FAM@v1/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-004",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.1",
+          "clause-aware/ALD-PLS@v1/base/3.3",
+          "clause-aware/ALD-PLS@v1/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-005",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/2.1",
+          "clause-aware/ALD-PLS@v1/base/3.1",
+          "clause-aware/ALD-PLS@v1/base/6.7"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-006",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/3.2",
+          "clause-aware/ALD-BAS@v1/base/3.1",
+          "clause-aware/ALD-BAS@v1/base/3.3",
+          "clause-aware/ALD-BAS@v1/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-007",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v1/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/6.5",
+          "clause-aware/ALD-BAS@v1/base/2.1",
+          "clause-aware/ALD-BAS@v1/base/6.3",
+          "clause-aware/ALD-BAS@v1/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-008",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/3.2",
+          "clause-aware/ALD-BAS@v1/base/6.3",
+          "clause-aware/ALD-BAS@v1/base/3.1",
+          "clause-aware/ALD-BAS@v1/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-009",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v1/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/6.5",
+          "clause-aware/ALD-BAS@v1/base/2.1",
+          "clause-aware/ALD-BAS@v1/base/6.3",
+          "clause-aware/ALD-BAS@v1/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-010",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.1",
+          "clause-aware/ALD-PLS@v1/base/3.3",
+          "clause-aware/ALD-PLS@v1/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-011",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/2.1",
+          "clause-aware/ALD-PLS@v1/base/6.7",
+          "clause-aware/ALD-PLS@v1/base/5.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-012",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/3.2",
+          "clause-aware/ALD-BAS@v1/base/3.1",
+          "clause-aware/ALD-BAS@v1/base/3.3",
+          "clause-aware/ALD-BAS@v1/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-013",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v1/base/4.5",
+          "clause-aware/ALD-BAS@v1/base/6.5",
+          "clause-aware/ALD-BAS@v1/base/2.1",
+          "clause-aware/ALD-BAS@v1/base/6.3",
+          "clause-aware/ALD-BAS@v1/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-014",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.3",
+          "clause-aware/ALD-PLS@v1/base/3.1",
+          "clause-aware/ALD-PLS@v1/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-015",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/2.1",
+          "clause-aware/ALD-PLS@v1/base/3.1",
+          "clause-aware/ALD-PLS@v1/base/6.7"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-016",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v1/base/5.5",
+          "clause-aware/TEK-FAM@v1/base/3.1",
+          "clause-aware/TEK-FAM@v1/base/4.1",
+          "clause-aware/TEK-FAM@v1/base/6.3",
+          "clause-aware/TEK-FAM@v1/base/6.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-017",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v1/base/5.5",
+          "clause-aware/TEK-FAM@v1/base/3.1",
+          "clause-aware/TEK-FAM@v1/base/6.3",
+          "clause-aware/TEK-FAM@v1/base/6.5",
+          "clause-aware/TEK-FAM@v1/base/3.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-018",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.4",
+          "clause-aware/ALD-PLS@v1/base/3.2",
+          "clause-aware/ALD-PLS@v1/base/3.1",
+          "clause-aware/ALD-PLS@v1/base/3.3",
+          "clause-aware/ALD-PLS@v1/base/6.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-019",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v1/base/5.1",
+          "clause-aware/ALD-PLS@v1/base/5.3",
+          "clause-aware/ALD-PLS@v1/base/2.1",
+          "clause-aware/ALD-PLS@v1/base/3.1",
+          "clause-aware/ALD-PLS@v1/base/6.7"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "V-020",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v1/base/5.4",
+          "clause-aware/ALD-BAS@v1/base/3.2",
+          "clause-aware/ALD-BAS@v1/base/3.1",
+          "clause-aware/ALD-BAS@v1/base/3.3",
+          "clause-aware/ALD-BAS@v1/base/6.5"
+        ],
+        "miss": null
+      }
+    ],
+    "final@holdout": [
+      {
+        "question_id": "H-001",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/4",
+          "clause-aware/ALD-BAS@v3/base/1.5",
+          "clause-aware/ALD-BAS@v3/base/4.11"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-002",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.12",
+          "clause-aware/ALD-BAS@v3/base/6.5",
+          "clause-aware/ALD-BAS@v3/base/6.7",
+          "clause-aware/ALD-BAS@v3/base/6.6",
+          "clause-aware/ALD-BAS@v3/base/5.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-003",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/1.2",
+          "clause-aware/ALD-BAS@v3/base/5.1",
+          "clause-aware/ALD-BAS@v3/base/5.3",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/5.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-004",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/3.2",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/3.3",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/2.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-005",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.10",
+          "clause-aware/ALD-BAS@v3/base/4.2",
+          "clause-aware/ALD-BAS@v3/base/2.5",
+          "clause-aware/ALD-BAS@v3/base/2.2",
+          "clause-aware/ALD-BAS@v3/END-ALD-BAS-2025-01/2.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-006",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.4",
+          "clause-aware/ALD-BAS@v3/base/2.5",
+          "clause-aware/ALD-BAS@v3/base/2.2",
+          "clause-aware/ALD-BAS@v3/base/4.3",
+          "clause-aware/ALD-BAS@v3/base/4.5"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-007",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-BAS@v3/base/4.11",
+          "clause-aware/ALD-BAS@v3/base/2.1",
+          "clause-aware/ALD-BAS@v3/base/2.5",
+          "clause-aware/ALD-BAS@v3/base/2.3",
+          "clause-aware/ALD-BAS@v3/base/6.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-008",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/1.5",
+          "clause-aware/ALD-PLS@v2/base/4",
+          "clause-aware/ALD-PLS@v2/base/4.11"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-009",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/END-ALD-PLS-2025-01/4.12",
+          "clause-aware/ALD-PLS@v2/base/6.5",
+          "clause-aware/ALD-PLS@v2/base/5.5",
+          "clause-aware/ALD-PLS@v2/base/6.6",
+          "clause-aware/ALD-PLS@v2/base/4.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-010",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/1.2",
+          "clause-aware/ALD-PLS@v2/base/5.1",
+          "clause-aware/ALD-PLS@v2/base/5.3",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/2.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-011",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/3.2",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/3.3",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/3.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-012",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.10",
+          "clause-aware/ALD-PLS@v2/base/4.2",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/2.2",
+          "clause-aware/ALD-PLS@v2/base/2.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-013",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.4",
+          "clause-aware/ALD-PLS@v2/base/2.2",
+          "clause-aware/ALD-PLS@v2/base/4.3",
+          "clause-aware/ALD-PLS@v2/base/4.5",
+          "clause-aware/ALD-PLS@v2/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-014",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/ALD-PLS@v2/base/4.11",
+          "clause-aware/ALD-PLS@v2/base/2.1",
+          "clause-aware/ALD-PLS@v2/base/2.3",
+          "clause-aware/ALD-PLS@v2/base/6.4",
+          "clause-aware/ALD-PLS@v2/base/3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-015",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/4",
+          "clause-aware/TEK-FAM@v2/base/1.5",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/6.6"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-016",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.12",
+          "clause-aware/TEK-FAM@v2/base/6.5",
+          "clause-aware/TEK-FAM@v2/base/6.7",
+          "clause-aware/TEK-FAM@v2/base/6.6",
+          "clause-aware/TEK-FAM@v2/END-TEK-FAM-2025-90/6.9"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-017",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/1.2",
+          "clause-aware/TEK-FAM@v2/base/5.1",
+          "clause-aware/TEK-FAM@v2/base/5.3",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/5.2"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-018",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/3.2",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/3.3",
+          "clause-aware/TEK-FAM@v2/base/6.4"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-019",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.10",
+          "clause-aware/TEK-FAM@v2/base/4.2",
+          "clause-aware/TEK-FAM@v2/base/2.2",
+          "clause-aware/TEK-FAM@v2/base/6.4",
+          "clause-aware/TEK-FAM@v2/base/1.3"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-020",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.4",
+          "clause-aware/TEK-FAM@v2/base/4.3",
+          "clause-aware/TEK-FAM@v2/base/4.5",
+          "clause-aware/TEK-FAM@v2/base/2.2",
+          "clause-aware/TEK-FAM@v2/base/2.1"
+        ],
+        "miss": null
+      },
+      {
+        "question_id": "H-021",
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "answered",
+        "retrieved": [
+          "clause-aware/TEK-FAM@v2/base/4.11",
+          "clause-aware/TEK-FAM@v2/base/2.1",
+          "clause-aware/TEK-FAM@v2/base/6.4",
+          "clause-aware/TEK-FAM@v2/base/2.3",
+          "clause-aware/TEK-FAM@v2/base/1.8"
+        ],
+        "miss": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+# Core scorecard rows (design section 7). All four are red in the section 1 lab and turn
+# green in Section 1. A row whose tests are skipped is red: skipped means not built yet.
+
+[[row]]
+name = "Spec-line coverage"
+block = "B1"
+command = "make spec"
+pass_when = "exit code 0"
+
+[[row]]
+name = "Acceptance tests"
+block = "B1"
+command = "uv run --frozen python -m pytest tests/acceptance -q -rs -p no:cacheprovider"
+pass_when = "exit code 0 and no test skipped"
+
+[[row]]
+name = "Property tests"
+block = "B1"
+command = "HYPOTHESIS_PROFILE=ci uv run --frozen python -m pytest tests/properties -q -rs -p no:cacheprovider"
+pass_when = "exit code 0 and no test skipped"
+
+[[row]]
+name = "Contract"
+block = "B1, B2"
+command = "make contract"
+pass_when = "exit code 0"

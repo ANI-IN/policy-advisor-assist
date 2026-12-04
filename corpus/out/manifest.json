@@ -1,0 +1,33 @@
+{
+  "_synthetic": "Synthetic data for the acceler training lab. Fictitious insurers, plans, policies and people; not real insurance terms; not for use with real customer data.",
+  "seed": 7,
+  "counts": {
+    "wordings": 7,
+    "endorsements": 6,
+    "customers": 150,
+    "policies": 200,
+    "claims": 130,
+    "callers": 13,
+    "questions_gold": 84,
+    "questions_holdout": 21,
+    "questions_version": 20
+  },
+  "claim_scenarios": {
+    "general": 20,
+    "proportionate_deduction": 12,
+    "uniform_billing": 8,
+    "exclusion": 10,
+    "exclusion_exception": 8,
+    "initial_waiting": 8,
+    "accident_in_first_month": 6,
+    "specific_disease_waiting": 8,
+    "pre_existing_waiting": 8,
+    "missing_condition_category": 5,
+    "missing_billing_practice": 5,
+    "icu_limit": 8,
+    "cataract_limit": 6,
+    "grace_gap": 6,
+    "non_disclosure": 8,
+    "moratorium": 4
+  }
+}
