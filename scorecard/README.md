@@ -1,6 +1,6 @@
 # Scorecard
 
-`make scorecard` runs every row in `scorecard/rows/*.toml` and prints them section by section, green or red. It works on main and in any lab workspace: a red row for a section the workspace has not reached yet is the expected state. Design section 7 lists the rows and the section that turns each one green.
+`make scorecard` runs every row in `scorecard/rows/*.toml` and prints them section by section, green or red. It works on main and in any lab workspace: a red row for a section the workspace has not reached yet is the expected state. `docs/facilitator_guide.md`, part 6, lists the rows and the section that turns each one green.
 
 ```bash
 make scorecard                       # every row
@@ -16,9 +16,9 @@ Each area owns one file, `scorecard/rows/<area>.toml`, with one `[[row]]` table 
 
 ```toml
 [[row]]
-name = "Faithfulness"            # printed as is; keep the design's row names
+name = "Faithfulness"            # printed as is; keep the existing row names
 block = "B3"                     # the section that turns it green (B3 is Section 3); "B1, B2" when shared
-command = "make evals"
+command = "uv run --frozen python -m evals.gate faithfulness"
 pass_when = "exit code 0"
 needs_key = "OPENAI_API_KEY|ANTHROPIC_API_KEY"  # optional: a name or a list; A|B means either
 timeout = 1200                   # optional, seconds (default 1200)

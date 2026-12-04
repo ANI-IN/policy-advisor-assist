@@ -1,4 +1,4 @@
-"""Live-model checks: ``make live-check`` and ``make live-smoke`` (decision 9).
+"""Live-model checks: ``make live-check`` and ``make live-smoke``.
 
 ``python -m policy_advisor.advisor.live check``
     For each provider with a key (``ANTHROPIC_API_KEY``, ``OPENAI_API_KEY``), one tiny request.

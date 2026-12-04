@@ -9,7 +9,7 @@ Two checks, reported separately and never mixed:
   clause sentences, so on its answers this check confirms the citation wiring, not language
   understanding.
 - ``judge_support``: a live model reads each statement with its cited clauses and says whether
-  the clauses support it. This is the demo's faithfulness judge (decision 9): the model
+  the clauses support it. This is the demo's faithfulness judge: the model
   ``PA_LLM_PROVIDER`` resolves to (``live_text_model``). Without a key it returns ``None``, so
   a missing key never reads as a score. Each judge call's latency and tokens are kept in
   ``FaithfulnessResult.calls``.

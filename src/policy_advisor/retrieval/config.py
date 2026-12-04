@@ -1,6 +1,6 @@
 """Retrieval settings and the named pipeline configurations the block compares.
 
-Settings use the ``PA_`` prefix like the core settings (CONTRACT.md section 3). The core
+Settings use the ``PA_`` prefix like the core settings (``policy_advisor.settings``). The core
 ``Settings`` already fixes the embedding model, the reranker model and the Qdrant location;
 this module adds only what retrieval needs on top: where the corpus, the embedding cache and
 the downloaded models live.

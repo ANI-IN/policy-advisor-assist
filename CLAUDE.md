@@ -19,7 +19,8 @@ permission or CI, and those checks win if this file and they disagree.
 - `openapi/v1.yaml`: the published v1 contract, generated from the code.
   `openapi/v2.yaml`: the next contract version, where contract changes are written first.
 - `tests/`: `acceptance/` (one test per AC id), `properties/` (Hypothesis, INV-1 to INV-5),
-  `contract/`, `unit/`, `mcp/` (MCP server, client, hooks and settings).
+  `contract/`, `unit/`, `mcp/` (MCP server, client, hooks and settings); later sections add
+  `retrieval/`, `advisor/`, `review/`, `security/` and `e2e/`.
 - `corpus/`: the seeded generator and its committed output in `corpus/out/` (do not edit the
   output by hand).
 - `.claude/`: settings (permissions and hooks), hook scripts, the `/spec-slice` skill.

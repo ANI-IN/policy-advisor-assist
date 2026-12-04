@@ -23,7 +23,7 @@ Output validation and least privilege, enforced in code. The prompt may still ca
 ## Consequences
 
 - A planted document can still be retrieved and shown as a citation, but it cannot change an amount or trigger a tool the advisor is not allowed to call.
-- The same reasoning covers personal data: Aadhaar-format and PAN-format strings are redacted before the model call and before any trace, because LangSmith stores data in the US or EU.
+- The same reasoning covers personal data: Aadhaar-format and PAN-format strings are redacted before the model call and before any trace, because LangSmith's managed cloud stores data outside India (US, EU or APAC regions).
 
 ## Evidence in the lab
 

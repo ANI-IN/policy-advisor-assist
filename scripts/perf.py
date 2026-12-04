@@ -1,4 +1,4 @@
-"""p50 and p95 latency of the two budgeted endpoints: ``make perf`` (design section 4.4).
+"""p50 and p95 latency of the two budgeted endpoints: ``make perf``.
 
 Budgets, stated in ``specs/spec.md`` as design targets on the lab VM with the seeded corpus:
 p95 under 200 ms for ``POST /coverage/evaluate`` and under 50 ms for

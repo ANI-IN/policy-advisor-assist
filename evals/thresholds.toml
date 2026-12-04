@@ -1,4 +1,4 @@
-# Release gate thresholds for Section 3 (design section 7, scorecard rows Retrieval, Version
+# Release gate thresholds for Section 3 (scorecard rows Retrieval, Version
 # filter and Faithfulness).
 #
 # The retrieval values are the build baseline measured by `python -m evals.run` on the

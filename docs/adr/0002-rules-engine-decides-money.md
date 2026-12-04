@@ -1,7 +1,7 @@
 # ADR 0002: A deterministic rules engine decides coverage and money; the LLM only explains
 
 - Status: accepted
-- Section: 1, spec-driven development (reused in section 3 and as a section 5 security control)
+- Section: 1, spec-driven development (reused in Section 3 and as a Section 5 security control)
 - Code: `src/policy_advisor/rules/`, `POST /coverage/evaluate`
 
 ## Context

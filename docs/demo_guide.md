@@ -4,6 +4,8 @@ This guide takes a presenter through the complete Day 1 demo of the acceler Agen
 
 Every insurer, plan, policy, customer and token in the repository is synthetic. Say so once at the start and again whenever a screen shows a name or a number.
 
+Outputs labelled "verified run" come from the build team's rehearsal runs before release, on an OpenAI key with `PA_LLM_MODEL=gpt-6-luna`. Times, token counts and model wording change from run to run; read out what your run prints.
+
 ## How the demo is organised
 
 The day builds one service, `policy-advisor-assist`, across five sections. Each section asks one question, breaks something on purpose, finds the root cause with a real tool, and shows the fix.
@@ -32,7 +34,7 @@ Links used throughout:
 
 | Item | Why | How to check |
 |---|---|---|
-| A Linux shell: the lab VM, or WSL 2 Ubuntu on Windows | `make`, the demos and mutmut need Linux | `uname -s` prints `Linux` |
+| A Linux shell: the lab VM, or WSL 2 Ubuntu on Windows | `make` and mutmut need Linux | `uname -s` prints `Linux` |
 | `git`, `uv`, GNU `make` | Every command runs through `make` and `uv` | `make precheck` (step 0.2) |
 | Docker | Section 4 mutation run (outside Linux), Section 5 gitleaks demo | `docker version` |
 | An OpenAI or Anthropic API key | Every model call is live | `make live-check` (step 0.4) |
@@ -40,7 +42,7 @@ Links used throughout:
 | Claude Code, signed in on this machine | Section 2 live demos | `claude --version`, then run `claude` once and sign in |
 | A Google account with Colab | Section 3 | Open the notebook link above |
 
-Presenting from Windows 11 without a VM or WSL: follow `docs/local_setup_windows.md`. It gives the PowerShell command for every `make` target in this guide, the times and output from a tested run on Windows, and a morning-of-the-demo checklist. Section 4's mutation run and the gitleaks demo still need Docker Desktop there.
+Presenting from Windows 11 without a VM or WSL: follow `docs/local_setup_windows.md`. It gives the PowerShell command for every `make` target in this guide, the times and output from a rehearsal on Windows, and a morning-of-the-demo checklist. Section 4's mutation run and the gitleaks demo still need Docker Desktop there.
 
 Keys are entered by you, not by anyone else and not in a shared file. Never paste a key into a slide, a notebook cell, a terminal you are sharing on screen, or a chat.
 
@@ -198,7 +200,7 @@ make demo SECTION=02 NAME=rule-without-hook
 make demo SECTION=02 NAME=mcp-stdout-log
 ```
 
-**Expected output:** the raw view marks the startup log line `NOT JSON-RPC`, and `tests/mcp/test_stdio.py` fails.
+**Expected output:** the raw view marks the server's log lines `NOT JSON-RPC`, and `tests/mcp/test_stdio.py` fails.
 
 **Say:** a stdio MCP server may write only protocol messages to stdout. Logs go to stderr.
 
@@ -226,7 +228,7 @@ make demo SECTION=02 NAME=weak-tool-description
 
 Run the first code cell.
 
-**Expected output:**
+**Expected output** (from a build run of the notebook; the path and the number of pins depend on the runtime):
 
 ```text
 keys found in Secrets or the environment: ['OPENAI_API_KEY', 'LANGSMITH_API_KEY']
@@ -249,7 +251,7 @@ Live model: openai gpt-6-luna answered a test call in 1.9 s
 (reply '{"ok": true}'). Steps 2.4, 2.7 and 2.8 call it.
 ```
 
-If the key's project cannot use the default model, the check fails with the provider's real error and lists the models the key can use. Verified output with an OpenAI key whose project has no access to the default model:
+If the key's project cannot use the default model, the check fails with the provider's real error and lists up to 12 models the key can use. Output from a build run with an OpenAI key whose project has no access to the default model:
 
 ```text
 The openai model gpt-6.2-astra did not answer: PermissionDeniedError.
@@ -296,7 +298,7 @@ In the learner notebook, before step 2.3 is written, the same cell stores a trac
 Run the rest of the notebook.
 
 **Show:**
-- Step 2.7 prints the live answer with its citation, the latency and token use of that call, and whether each citation was kept. Verified output:
+- Step 2.7 prints the live answer with its citation, the latency and token use of that call, and whether each citation was kept. Verified run:
 
 ```text
 model (openai gpt-6-luna): Cataract treatment is payable up to 25% of the sum insured or Rs 40,000, whichever is lower, per eye per policy term. [ALD-BAS-5.4 v2]
@@ -305,7 +307,7 @@ model (openai gpt-6-luna): Cataract treatment is payable up to 25% of the sum in
 ```
 
 - It also prints the system prompt the live model gets. Point at the last rule: the model never computes a payable amount; that comes from the rules engine.
-- The final pipeline table (recall and precision at k, MRR, citation validity), then step 2.8 runs the faithfulness judge on the same live model. Verified run: MRR 0.9131, citation validity 1.0, and the LLM judge and the deterministic check both 1.0 on the first 12 gold questions. Your numbers come from your run; read them out rather than these.
+- The final pipeline table (recall and precision at k, MRR, citation validity), then step 2.8 runs the faithfulness judge on the same live model. The completed pipeline's MRR on the gold set is 0.9131 with citation validity 1.0 (`evals/results/offline.md`); in the verified run the LLM judge and the deterministic check both scored 1.0 on the first 12 gold questions. Read out your run's numbers rather than these.
 
 **Verify:** no cell ends in an error, and every answer cites clause ids from the version in force.
 
@@ -331,9 +333,9 @@ make demo SECTION=03 NAME=no-version-filter
 make demo SECTION=04 NAME=add-portability-credit
 ```
 
-Needs Linux (the lab VM or WSL) or Docker for mutmut.
+The mutation step needs Linux (the lab VM or WSL) or Docker: the lab's runner, `mutation/runner.py`, runs mutmut only on Linux and otherwise starts a container.
 
-**Expected output:** `git show --stat` lists the pull request's files; its own tests pass; the mutation run on the changed module then prints its score and counts (a verified run: `score 78.8% killed 156 survived 42`). To show the surviving mutants themselves, with their diffs, run `cd workspaces/04-add-portability-credit && make mutate-results`. A surviving mutant is a change to the credit rule that no test notices.
+**Expected output:** `git show --stat` lists the pull request's four files; its own tests pass; the mutation run on the changed module then prints its score and counts (a verified run: `score 78.8% killed 156 survived 42`). To show the surviving mutants themselves, with their diffs, run `cd workspaces/04-add-portability-credit && make mutate-results`. A surviving mutant is a change to the credit rule that no test notices.
 
 **Say:** green checks are not evidence that the rule is right. Surviving mutants show where the tests are blind.
 

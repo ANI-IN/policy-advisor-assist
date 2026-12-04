@@ -1,5 +1,5 @@
 # Operations targets: end-to-end session, latency, environment check, scorecard.
-# Owned by infra. The fixed names (e2e, perf, precheck, scorecard) are in CONTRACT section 7.
+# The docs and the scorecard call these targets by name (e2e, perf, precheck, scorecard).
 
 E2E_ARGS ?=
 PERF_ARGS ?=

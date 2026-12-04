@@ -1,4 +1,4 @@
-"""HTTP routes of the v1 contract (design section 4.3)."""
+"""HTTP routes of the v1 contract."""
 
 from __future__ import annotations
 

@@ -27,4 +27,4 @@ Measure before choosing. The rule written for this service: use the reranker onl
 
 ## Evidence in the lab
 
-MRR on the gold set and p95 retrieval latency for dense only, BM25 only, hybrid, rerank top 20 and rerank top 50, from `rag_lab.ipynb` section 2. MRR comes from the completed notebook; the latency figures are measured on the lab VM and the Colab runtime at the dry-run.
+MRR on the gold set and p95 retrieval latency for dense only, BM25 only, hybrid, rerank top 20 and rerank top 50, from `rag_lab.ipynb` section 2 and `make evals`. The build run (`evals/results/offline.md`) gives MRR 0.7931 for hybrid, 0.9024 for rerank top 20 and 0.9002 for rerank top 50. On the build machine (CPU, caches bypassed) the reranker stage's p95 was 3,313 ms for the top 20 and 7,889 ms for the top 50, against a hybrid p95 of 144 ms for the whole retrieval. The latency figures for the deck are measured at the dry-run on the hardware the class uses.

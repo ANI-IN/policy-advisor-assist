@@ -145,7 +145,7 @@ _STRUCTURAL_KEYS = ("decision_id", "recorded_at", "resolution", "clauses")
 def keep_engine_inputs(original: dict[str, Any], redacted: dict[str, Any]) -> dict[str, Any]:
     """The redacted audit record with every engine input restored from ``original``.
 
-    Audit redactors receive the whole record (CONTRACT.md section 3), but only free text may
+    Audit redactors receive the whole record (``registry.audit_redactors``), but only free text may
     change: the line-item descriptions, the reason messages and the trace. The claim's engine
     inputs, the decision id, the resolution and the clause fingerprints are taken from the
     original, so a redactor can never change what a replay decides.

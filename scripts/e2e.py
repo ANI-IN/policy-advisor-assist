@@ -1,4 +1,4 @@
-"""End-to-end session against a running service: ``make e2e`` (design section 4.6).
+"""End-to-end session against a running service: ``make e2e``.
 
 The script starts a stack, runs one scripted session through every feature the tree has,
 and stops the stack again if it started it. A feature that the tree does not have yet is
@@ -51,7 +51,7 @@ REPO = Path(__file__).resolve().parent.parent
 CORPUS = REPO / "corpus" / "out"
 VAR = REPO / "var"
 
-#: Design section 4.4: p95 targets on the lab VM with the seeded corpus.
+#: p95 targets on the lab VM with the seeded corpus.
 # The first /advisor/ask loads the embedding model and the index; it has no latency budget.
 ADVISOR_TIMEOUT_S = 180.0
 BUDGET_MS = {"evaluate": 200.0, "clauses": 50.0}
@@ -120,7 +120,7 @@ def run(
 
 
 def verhoeff_valid(number: str) -> bool:
-    """Aadhaar numbers end in a Verhoeff check digit (design section 4.5)."""
+    """Aadhaar numbers end in a Verhoeff check digit."""
     d = (
         (0, 1, 2, 3, 4, 5, 6, 7, 8, 9),
         (1, 2, 3, 4, 0, 6, 7, 8, 9, 5),
@@ -1076,7 +1076,7 @@ def stage_denials(ctx: Context) -> str:
 
     if ctx.features.injection_target and ctx.external_base_url and shutil.which("make"):
         env = {**os.environ, "PA_API_BASE_URL": ctx.external_base_url}
-        # With a model key the injection set runs on the live model (decision 9); without one,
+        # With a model key the injection set runs on the live model; without one,
         # on the offline simulator, the CI fallback.
         target = "injection-live" if live_injection_available() else "injection"
         result = run(["make", "--no-print-directory", target], env=env, check=False)

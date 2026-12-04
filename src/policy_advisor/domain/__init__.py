@@ -1,4 +1,4 @@
-"""Domain model: wordings, policies, claims and decisions (design section 4.2)."""
+"""Domain model: wordings, policies, claims and decisions."""
 
 from policy_advisor.domain.claim import Claim, LineItem
 from policy_advisor.domain.clauses import Clause, Endorsement, WordingDocument, WordingVersion

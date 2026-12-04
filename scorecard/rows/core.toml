@@ -1,4 +1,4 @@
-# Core scorecard rows (design section 7). All four are red in the section 1 lab and turn
+# Core scorecard rows. All four are red in the section 1 lab and turn
 # green in Section 1. A row whose tests are skipped is red: skipped means not built yet.
 
 [[row]]

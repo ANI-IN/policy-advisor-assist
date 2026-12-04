@@ -1,6 +1,6 @@
 """Section 5 security controls, registered through the core extension registry.
 
-``create_app`` imports this module and calls ``register(app, registry)`` (CONTRACT.md section 3,
+``create_app`` imports this module and calls ``register(app, registry)`` (see
 ``policy_advisor.api.extensions.EXTENSIONS``). Everything Section 5 adds to the running service
 is switched on here, in one place. Until you fill it in, it switches on nothing.
 

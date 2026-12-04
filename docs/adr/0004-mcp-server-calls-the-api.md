@@ -30,4 +30,4 @@ Transport is stdio: Claude Code starts the server from `.mcp.json`, and the Pyth
 
 ## Evidence in the lab
 
-`make mcp-test` at the end of section 3, with hybrid search behind `search_clauses`, passes without any change to the clients or the contract tests. `make e2e` starts the server over stdio and checks that `search_clauses` and `evaluate_coverage` agree with the API on every tree that has the server, from section 2 on.
+`make mcp-test` at the end of Section 3, with hybrid search behind `search_clauses`, passes without any change to the clients or the contract tests. `make e2e` starts the server over stdio and checks that `search_clauses` and `evaluate_coverage` agree with the API on every tree that has the server, from Section 2 on.

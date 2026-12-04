@@ -1,4 +1,4 @@
-# CI for main and pull requests: the checks in design section 4.6. A make target that the tree
+# CI for main and pull requests: the repository checks. A make target that the tree
 # does not have is skipped with a notice, so the same file runs in a lab workspace.
 # Third-party actions and images are pinned to a commit or a version tag.
 name: ci

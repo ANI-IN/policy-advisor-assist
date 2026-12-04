@@ -2,7 +2,7 @@
 
 Day 1 of the acceler Agentic AI Engineering Program, `policy-advisor-assist`, 11:00 to 17:00 IST.
 
-This guide is for the person running the room. It follows the Day 1 design section by section. The learner-facing steps are in the section READMEs (`sections/*/README.md`) and `docs/learner_guide.md`; the pre-work is in `docs/prework.md`; every external link is in `docs/resources.md`. In the repository, `README.md` (quick start, sections, make targets, offline modes), `docs/runbook.md` (start, reset, re-seed, lab workspaces, recover from failures) and `scorecard/README.md` (how each row is judged) are the references this guide points to; where they and this guide differ, the repository wins.
+This guide is for the person running the room. It follows the day section by section. The learner-facing steps are in the section READMEs (`sections/*/README.md`) and `docs/learner_guide.md`; the pre-work is in `docs/prework.md`; every external link is in `docs/resources.md`. In the repository, `README.md` (quick start, sections, make targets, offline modes), `docs/runbook.md` (start, reset, re-seed, lab workspaces, recover from failures) and `scorecard/README.md` (how each row is judged) are the references this guide points to; where they and this guide differ, the repository wins.
 
 ## How to use this guide
 
@@ -10,7 +10,7 @@ This guide is for the person running the room. It follows the Day 1 design secti
 - Numbers in this guide (recall, MRR, mutation scores, injection counts, latencies and run times) are the facilitator's reference from the build and the dry-run. The learner-facing READMEs leave them out on purpose: show a number only after the room has produced its own, or from a recorded run, and say which.
 - Every model demo runs on a live provider, OpenAI or Anthropic, chosen by `PA_LLM_PROVIDER` with `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`: the advisor's answers, the faithfulness judge, the prompt-injection exercise, the rule against hook and the tool-description A/B. The deterministic answerer and the injection simulator are only the CI and no-key fallback. Embeddings and the reranker stay local (fastembed, ONNX on CPU); say so when you show them.
 - Every section is a named pipeline, and the slides label each step above the title; the section READMEs use the same headings. Section 1: PRD, gap analysis, spec slices, acceptance criteria, invariants, plan review, implement, verify, audit and replay. Section 2: context layer, skills, hooks by lifecycle event, permissions, MCP server, client lifecycle, contract governance. Section 3: Phase 1 Offline Indexing (parse, chunk, embed, index) and Phase 2 Online Retrieval and Generation (query transformation, query embedding, hybrid retrieval, fusion, rerank, version filter, generate with citations, evaluate). Section 4: review signals, test adequacy, mutation pipeline (generate, run, classify, target), independent reviewer, gate against the human ledger. Section 5: threat model, then controls by layer (input and injection, retrieval, model, output, data and PII, access and entitlement, secrets, supply chain) mapped to OWASP, with "our mapping" where the category is our choice.
-- The slides carry no measured numbers. Every number the room sees comes from a live run in class: the instructor runs the demo, reads the result aloud and explains it. The ones that need no model (recall, MRR, citation validity, mutation scores, the simulator's injection rates, the cross-customer matrix, the PII scan) are reproducible on the synthetic corpus; the numbers that need a live model or the pinned Claude Code version (rule against hook, the tool description A/B, the ADR 0002 count, live injection rates) vary from run to run, so say so. The reference values in this guide are for the instructor only. Do not quote a number in class that the room has not just produced or that a recorded run did not produce.
+- The slides carry no build-machine numbers; the only measured values on slides are the dry-run's, labelled as dry-run values. Every other number the room sees comes from a live run in class: the instructor runs the demo, reads the result aloud and explains it. The ones that need no model (recall, MRR, citation validity, mutation scores, the simulator's injection rates, the cross-customer matrix, the PII scan) are reproducible on the synthetic corpus; the numbers that need a live model or the pinned Claude Code version (rule against hook, the tool description A/B, the ADR 0002 count, live injection rates) vary from run to run, so say so. The reference values in this guide are for the instructor only. Do not quote a number in class that the room has not just produced or that a recorded run did not produce.
 - All data is synthetic. The two insurers are Alder Health (synthetic) and Teak General (synthetic). Say "synthetic" when you first show a wording, a policy or a claim, and again in Section 5 when Aadhaar-format and PAN-format strings appear.
 - Commands assume a terminal in the repository folder `policy-advisor-assist` on the lab VM (Linux) or in WSL 2. They need GNU make; Windows has none, and `make precheck` reports it missing on a Windows laptop.
 
@@ -75,12 +75,12 @@ Focused time is 300 minutes; breaks and lunch are 60. The section timings are fi
 | 11:00 | 3 | Opening | The service, the day and the eight decisions it tests | Cover, then the day slide: five sections, one service, ADR 0001 to 0008 in one line each | Day slide |
 | 11:03 | 3 | Opening | Architecture, and where each part runs (Compose, local, Claude Code, Colab) | Architecture slide, then the runtime slide | Diagrams |
 | 11:06 | 2 | Opening | How lab workspaces work | Sections slide; the catch-up example: commit in the current workspace, then `make lab SECTION=02`, `cd workspaces/02-lab`, `make install`, `make seed` | Sections slide |
-| 11:08 | 2 | Opening live | `make scorecard` on `workspaces/01-lab` | Run it; name which section turns each row green | Every row red; Faithfulness shows `needs key` |
+| 11:08 | 2 | Opening live | `make scorecard` on `workspaces/01-lab` | Run it; name which section turns each row green | Every row red (Faithfulness shows `needs key` if no model key is set) |
 | 11:10 | 10 | Section 1 Why | The spec pipeline (nine steps); invariants against examples; ADR 0001 and 0002 | Pipeline slide, invariants, ADRs | Concept slides |
 | 11:20 | 8 | Section 1 Break, step 6 plan review | Flawed-plan drill: learners read the "latest version" plan against the plan-review checklist | Time-box; walk the floor | Learners annotating the plan |
 | 11:28 | 2 | Section 1 Break, step 2 gap analysis | Drill debrief: which PRD line let the flaw through, on the Alder Basic timeline | Ask two learners; show the PRD line | Timeline slide |
 | 11:30 | 5 | Section 1 Build, steps 3 and 4 | Worked example through the resolver; the rules behind waiting periods; where T2 sits in an evaluate request | Three slides | Worked example, rules, request diagram |
-| 11:35 | 25 | Section 1 Build, steps 3, 6, 7, 8 | Facilitator walks through the ticket split (3 min); learners write the as_of slice (the `/coverage/evaluate` slice is pre-filled in the Section 1 README, step 3) and drive T2 through plan mode to passing acceptance and property tests | Ticket walk-through, then floor support; time cues in part 5.2 | Learners in Claude Code |
+| 11:35 | 25 | Section 1 Build, steps 3, 6, 7, 8 | Facilitator walks through the ticket split (3 min); learners write the as_of slice (the finished `/coverage/evaluate` slice, `AC-EVA-*` in the repository root's `specs/spec.md`, is the model; Section 1 README, step 3) and drive T2 through plan mode to passing acceptance and property tests | Ticket walk-through, then floor support; time cues in part 5.2 | Learners in Claude Code |
 | 12:00 | 5 | Section 1 Check, step 8 verify | Debrief 1: one learner's failing INV-3, shrunk counterexample, first fix, spec line, real fix; then INV-5 on the `naive-deduction` demo | Drive from the learner's screen or yours | Counterexample, then green |
 | 12:05 | 3 | Section 1 Check, step 9 audit and replay | Debrief 2: ADR 0001 evidence, replay a three-month-old audit record on the `mutable-store` demo and on the versioned store | Run both replays | Decisions differ, then match |
 | 12:08 | 2 | Section 1 Carry | Debrief 3: ADR 0002 evidence (dry-run count of live-model-only decisions that disagree with the wording on 30 synthetic claims); what Section 2 uses | Slide with the dry-run count | Count on slide |
@@ -125,7 +125,7 @@ Run this on the day before delivery, on the facilitator VM and on every learner 
 - [ ] The dry-run (part 4) is done and every gate passed or its "if it fails" action was taken.
 - [ ] Every dry-run number is written into the places listed in the dry-run record, the deck, and the scorecard thresholds in the repository.
 - [ ] Regulatory re-check from the design's risk list: the proportionate-deduction status after the May 2024 master circular, and the OWASP Top 10 for LLM Applications numbering on genai.owasp.org. If either changed, update the Section 5 mapping slide and the rules slide.
-- [ ] The client IT team has confirmed that `colab.research.google.com` and the notebook's outbound calls are allowed, and every engineer has a Google account that can open Colab. If not, Section 3 runs locally from the repo (part 5.4 fallback).
+- [ ] The host organisation's IT team has confirmed that `colab.research.google.com` and the notebook's outbound calls are allowed, and every engineer has a Google account that can open Colab. If not, Section 3 runs locally from the repo (part 5.4 fallback).
 - [ ] Claude Code is installed on every VM at the pinned version, signed in through the program's chosen route, and the hook self-test passes on that version (`make scorecard` shows the Hooks row green in `workspaces/03-lab`).
 - [ ] Learners have received `docs/prework.md` and the pre-work notebook, and the program team has collected their `make precheck` results. On a Windows laptop outside WSL 2, precheck reports `make` missing; that learner works on the lab VM.
 
@@ -179,7 +179,7 @@ Run on the facilitator VM; the environment owner runs it on one learner VM.
 ```bash
 for s in 01 02 03 04 05; do
   echo "=== section $s"
-  python scripts/workspace.py lab "$s" --force
+  uv run --frozen python scripts/workspace.py lab "$s" --force
   (cd "workspaces/$s-lab" && make install && make seed && make test && make scorecard)
 done
 make install && make seed && make test && make scorecard     # main, the finished service
@@ -188,7 +188,7 @@ make install && make seed && make test && make scorecard     # main, the finishe
 Each workspace has its own `.venv`, so `make install` and `make seed` run once per workspace. If the Compose stack is running, `make down && make up` from the folder you are working in as well.
 
 - [ ] Every lab workspace passes `make test` for the features it has. On `workspaces/01-lab` tests skip with reasons (`pytest -rs` lists them); that is green.
-- [ ] `make scorecard` on `workspaces/01-lab` shows every row red and Faithfulness as `needs key`; the screenshot of it goes into the deck (Opening fallback).
+- [ ] `make scorecard` on `workspaces/01-lab` shows every row red (Faithfulness shows `needs key` when no model key is set); the screenshot of it goes into the deck (Opening fallback).
 - [ ] From `workspaces/02-lab` on, `make up && make e2e` passes in each workspace, limited to the features it has (a feature the workspace does not have yet prints SKIP with the section that adds it).
 - [ ] Demos show their failure (`make demo SECTION=NN NAME=<name>` runs each one's own check): INV-3 fails on the `flawed-plan` demo and on the `mutable-store` demo; INV-5 fails on the `naive-deduction` demo; the audit replay differs on the `mutable-store` demo; `make hooks-test` fails on the `rule-without-hook` demo; `make mcp-raw` marks a line NOT JSON-RPC on the `mcp-stdout-log` demo; `make mcp-test` fails the date-description test on the `weak-tool-description` demo; `make evals-gate` prints `version-filter: BLOCK` on the `no-version-filter` demo; `make pii-scan` fails on the `no-redaction` demo; the pull request passes its own tests with a 78.8% mutation score on `portability/credit.py`.
 - [ ] The dependency check (`make deps-check`, part of `make security`) is complete only from main. Do not demonstrate it, or read the Security row, in an earlier workspace: there it is missing or red by design.
@@ -225,7 +225,7 @@ Each workspace has its own `.venv`, so `make install` and `make seed` run once p
 
 ## 4. Dry-run checklist
 
-Built from the design's dry-run gates (section 10). Run it on the VM image, with the pinned Claude Code version, before delivery. Record every measured value in the dry-run record and copy it to each place listed in the dry-run record. Delivery readiness is declared only when every row has passed or its fallback action has been taken.
+Built from the course design's dry-run gates. Run it on the VM image, with the pinned Claude Code version, before delivery. Record every measured value in the dry-run record and copy it to each place listed in the dry-run record. Delivery readiness is declared only when every row has passed or its fallback action has been taken.
 
 | # | Moment | How to run it | Pass criterion | If it fails |
 |---|---|---|---|---|
@@ -235,7 +235,7 @@ Built from the design's dry-run gates (section 10). Run it on the VM image, with
 | 4 | Section 2 MCP stdout failure | the `mcp-stdout-log` demo with `make mcp-raw`, `make mcp-test`, the Python client and Claude Code at the pinned version, on the VM; then logging moved to stderr | `make mcp-raw` marks the log line NOT JSON-RPC and the stdio tests and the Python client fail; record what the pinned Claude Code shows (on the build machine Claude Code 2.1.292 kept the server connected); the stderr fix passes everything | Teach the moment through the stdio tests and the Python client only |
 | 5 | Section 2 tool description | `python -m policy_advisor.mcp.dryrun ab`: five runs each on the `weak-tool-description` demo and on main, a cataract claim on P-2193 admitted 10 March 2026 | Weak omits `as_of` in at least 3 of 5; strong passes it 5 of 5 | Change the question |
 | 6 | Section 3 chunking and filter | Notebook steps 1.2, 1.7 and 2.4 | Fixed-size chunking splits the planted exclusion and exception; no filter produces an out-of-force citation on the version test set; post-filter recall at 1 and 3 stays below pre-filter recall (the build measured recall at 3 of 0.6 against 1.0; at 5 they tie at 1.0 on this corpus; post-filter recall equals no filter's because recall credits only citable chunks) | Adjust chunk size, planted clause length, or the number of near-identical versions |
-| 7 | Section 3 failure analysis | Notebook step 2.8 and `make evals`, per configuration | At least three causes across the configurations (the build found all five: chunk boundary on fixed chunks, vocabulary mismatch on BM25, wrong version with no filter, ranked too low on fixed chunks and BM25, needs more than one clause everywhere; the final pipeline keeps two, needs more than one clause 3 and vocabulary 1) | Add gold questions that exercise the missing causes |
+| 7 | Section 3 failure analysis | Notebook step 2.8 and `make evals`, per configuration | At least three causes across the configurations (the build found all five: chunk boundary on fixed chunks, vocabulary mismatch on BM25, wrong version with no filter, ranked too low on fixed chunks, dense and BM25, needs more than one clause everywhere; the final pipeline keeps two, needs more than one clause 3 and vocabulary 1) | Add gold questions that exercise the missing causes |
 | 8 | Section 4 mutation | `make mutate-changed` with the PR's tests; Claude Code "add more tests" then `make mutate-changed`; hardened tests then `make mutate-changed`; `make mutate` once for the full timing | Clear gap between PR tests and hardened tests (build machine: 78.8% against 88.7%); record the "add more tests" score as measured; changed-module run under 3 minutes on the VM (build machine: 47.8 s of mutmut) | Narrow the mutated module |
 | 9 | Section 5 injection | `make injection-demo` and `make injection-live` (`python -m policy_advisor.security.live_injection`) with no fix, prompt-only fix and architectural fix, with a real model | Demo attack works with no fix and stops with the prompt-only fix; some of the 20 variants still work with the prompt-only fix; the architectural fix brings the rate to the threshold in `security/thresholds.toml` (the simulator gave 19, 14 and 0 of 20) | Rework the variant set |
 | 10 | End to end | `make up && make e2e` on main and in every lab workspace, in CI and on the VM image; `make perf` on a quiet VM | Green everywhere (the build machine passed 8 of 8 stages in 409 s on SQLite with every feature and a live model key) | Fix before delivery; no fallback |
@@ -248,7 +248,7 @@ Also record at the dry-run, because this guide refers to them:
 - The Section 3 thresholds in `evals/thresholds.toml` (the build baseline is recall at 5 of at least 0.95 and MRR of at least 0.9) and the faithfulness threshold once a key is available.
 - The mutation score after "add more tests", and the full and changed-module run times on the VM (the build machine: 1,124.6 s and 47.8 s of mutmut); the `mutation/mutmut.cfg` threshold (0.85 at the build).
 - The p95 latency for `/coverage/evaluate` and `/policies/{id}/clauses` from `make perf` on a quiet VM, against the 200 ms and 50 ms design targets. The build machine measured 31.8 ms and 13.0 ms on SQLite, and Postgres in Compose was also within budget. The design says these are adjusted at the dry-run, not on the day.
-- The Section 3 latency cells: p95 per retrieval setup and the reranker stage's p95, from the notebook's step 2.5 latency pass on the lab VM with the models running (the build's numbers timed the score cache, not the model, so measure them live).
+- The Section 3 latency cells: p95 per retrieval setup and the reranker stage's p95, from the notebook's step 2.5 latency pass on the lab VM with the models running. For reference, the build machine measured them with the caches bypassed, on CPU (`evals/results/offline.md`, "Latency"): reranker stage p95 3,313 ms for the top 20 and 7,889 ms for the top 50, against a hybrid retrieval p95 of 144 ms.
 - How long `make e2e` takes on the VM (Wrap gives it four minutes; with a live model key the build machine took about seven minutes, so start it before the Section 5 debrief).
 - A full timed rehearsal of the day with test learners, recorded.
 
@@ -294,7 +294,7 @@ make scorecard
 | `make: command not found` | Learner is not on the lab VM (Windows has no GNU make) or not in the repo folder; move to the VM or WSL 2, then `cd policy-advisor-assist` |
 | A learner's working tree is not clean | Commit in the workspace (`git add -A && git commit -m wip`), then build the next lab |
 
-**Scorecard.** Every row red (Faithfulness `needs key`) is the expected state; nothing to fix.
+**Scorecard.** Every row red (Faithfulness shows `needs key` if no model key is set) is the expected state; nothing to fix.
 
 ### 5.2 Section 1 Spec-driven development, 11:10 to 12:10
 
@@ -333,7 +333,7 @@ make demo SECTION=01 NAME=mutable-store       # audit tests fail; then make seed
 cd workspaces/02-lab && make seed             # ADR 0001 replay, versioned store
 ```
 
-The replay: run `make serve`, then post `corpus/out/demo/endorsement_after_audit.json` to `POST /wordings` (it appends `END-ALD-BAS-2026-01`, co-pay 10% from 2026-11-01), then call `POST /audit/7f7f66ef-73a1-5bd5-8b29-38b1cdf1d370/replay`. Use an advisor token from `corpus/out/callers.json`: the file lists two advisors, then ten customers, each with a synthetic token; send it as `Authorization: Bearer <token>`. advisor-02 holds P-2201 to P-2300, so it can read P-2207. On the versioned store the replay matches; on the `mutable-store` demo it does not.
+The replay: run `make serve`, then post `corpus/out/demo/endorsement_after_audit.json` to `POST /wordings` (it appends `END-ALD-BAS-2026-01`, co-pay 10% from 2026-11-01), then call `POST /audit/7f7f66ef-73a1-5bd5-8b29-38b1cdf1d370/replay`. Use an advisor token from `corpus/out/callers.json`: the file lists two advisors, ten customers and one publisher, each with a synthetic token; send it as `Authorization: Bearer <token>`. advisor-02 holds P-2201 to P-2300, so it can read P-2207. On the versioned store the replay matches; on the `mutable-store` demo it does not.
 
 **The five steps**
 
@@ -361,7 +361,7 @@ Then ADR 0001: replay the three-month-old audit record on the `mutable-store` de
 
 - 11:25: if fewer than half the learners have marked the "latest version" line, give the hint: "Read the plan's resolve step and ask which date it uses."
 - 11:35: walk through the ticket split on screen; learners do not write tickets.
-- 11:45: every learner should be in plan mode on T2. If a learner is still writing the as_of slice, tell them to model it on the pre-filled `/coverage/evaluate` slice and move on.
+- 11:45: every learner should be in plan mode on T2. If a learner is still writing the as_of slice, tell them to model it on the finished `/coverage/evaluate` slice in the root `specs/spec.md` (`../../specs/spec.md` from the workspace) and move on.
 - 11:55: a learner without passing acceptance tests switches to the property assertions only, so they see the counterexample.
 - 11:58: pick the learner for debrief 1: one with a failing INV-3. If none fails, use the `flawed-plan` demo.
 
@@ -369,7 +369,7 @@ Then ADR 0001: replay the three-month-old audit record on the `mutable-store` de
 
 - A learner whose T2 is correct from the start sees INV-3 pass. Run the moment on the `flawed-plan` demo, the implementation built from the unfixed plan.
 - Claude Code unavailable: the same demo and the recorded terminal capture carry the moment.
-- Time overrun: the ticket split is already a facilitator walk-through and one slice is pre-filled. If learners still overrun, they skip the as_of slice and go straight to T2 with the spec's own AC-RES criteria.
+- Time overrun: the ticket split is already a facilitator walk-through and the finished `/coverage/evaluate` slice is there to copy from. If learners still overrun, they skip the as_of slice and go straight to T2 with the `AC-RES-*` criteria from the root `specs/spec.md` (`../../specs/spec.md`).
 
 **Common learner errors**
 
@@ -445,7 +445,7 @@ This one is deterministic and happens to every learner: the starter configures l
 | Root cause | Trace the line to `configure_logging(..., stream=sys.stdout)` in the starter. A stdio MCP server must write nothing but protocol messages to stdout | The logging call in `src/policy_advisor/mcp_server.py` |
 | Measured fix | Send logging to stderr; rerun `make mcp-raw`, `make mcp-test` and `make mcp-client`, then `/mcp` in Claude Code | Every line JSON-RPC; contract tests pass; both clients list and call all tools |
 
-At 12:45, if no learner has found the cause, put `make mcp-raw` on screen and do the debug step for the room. the `mcp-stdout-log` demo is the finished server with only this line planted, for showing the moment on your screen.
+At 12:45, if no learner has found the cause, put `make mcp-raw` on screen and do the debug step for the room. The `mcp-stdout-log` demo is the finished server with only this line planted, for showing the moment on your screen.
 
 **Live moment 3 script: tool description A/B**
 
@@ -521,7 +521,7 @@ The notebook follows the pipeline with numbered steps, the same numbers the deck
 
 **The five steps**
 
-1. *Why (13:45, 8 min).* The two-phase pipeline in the notebook's step numbers; the metrics on this corpus, including where they disagree (chunking: recall at 5 ties at 0.91, MRR rises from 0.64 to 0.80; precision at 1 of 0.86 above recall at 1 of 0.79 because some questions need two or three clauses); ADR 0005 options (no filter, post-filter top k, pre-filter) and ADR 0006 options (no reranker, cross-encoder on top 20, on top 50).
+1. *Why (13:45, 8 min).* The two-phase pipeline in the notebook's step numbers; the metrics on this corpus, including where they disagree (chunking: recall at 5 ties at 0.91, MRR rises from 0.64 to 0.80; final pipeline: precision at 1 of 0.86 above recall at 1 of 0.79, because some questions need two or three clauses); ADR 0005 options (no filter, post-filter top k, pre-filter) and ADR 0006 options (no reranker, cross-encoder on top 20, on top 50).
 2. *Break, debug, measure (13:53 to 14:27).* Two moments: the chunk boundary (step 1.2) and the wrong citation (step 2.4, live moment below). Query understanding, retrieval and fusion (2.1 to 2.3) sit between them as build.
 3. *Build (13:53, 14:05 and 14:27).* Step 1.2 `clause_aware_chunks`; step 2.3 `reciprocal_rank_fusion` with its test (k = 60 as in the repository's `rrf_k`), then fusion compared per query type; step 2.5 `rerank_top_n` on the top 20 and the top 50, MRR with the paired bootstrap, and the ADR 0006 decision; steps 2.6 and 2.7 shown on screen in one minute. Catch-up: a learner still writing `reciprocal_rank_fusion` at 14:12 pastes it from step 2.3 of `rag_lab_completed.ipynb` and runs the test, so the 14:15 debug moment starts on time.
 4. *Check (14:32 and 14:57).* Step 2.8: LangSmith experiments over the 84-question gold set for recall and precision at k = 1, 3, 5 and 10, MRR and citation validity; then classify every remaining miss with the provided helper into five causes: chunk boundary, vocabulary mismatch (codes and abbreviations), wrong version, ranked too low, needs more than one clause. Each learner picks the largest bucket and proposes the next change. At 14:57 the holdout is run once; on the build it scored 1.0 for recall at 5 and 1.0 for MRR, so say plainly that a perfect score on a small holdout proves little. Discuss with the room's numbers: the bootstrap interval on samples of 15 and 60 questions and on all 84; the paired bootstrap; tuning on gold and checking on holdout; choosing k from recall at k against the tokens and cost it adds; a deterministic citation check against an LLM judge, and what each costs per run.
@@ -537,7 +537,7 @@ A query by exclusion code that dense search misses and BM25 finds. Then measure 
 
 **Steps 2.5 to 2.7 moment: is the reranker worth it (14:27)**
 
-Rerank top 20 reaches MRR 0.9024 against hybrid's 0.7931; top 50 reaches 0.9002, so it does not beat the top 20. The paired bootstrap compares each question with itself: MRR +0.1093, 95% interval 0.0645 to 0.1595, 20 questions better and 1 worse; recall at 5 +0.0357, interval -0.0139 to 0.0873, which includes zero. The reranker moves order, not reach. Do not quote a latency from the build: it timed the cached reranker scores, not the model, so the deck's p95 cells are measured at the dry-run. Each learner sets its own gain against its own Colab timing and writes the ADR 0006 decision rule. Then show steps 2.6 and 2.7 in one minute: numbered passages, and the live answer with every citation checked.
+Rerank top 20 reaches MRR 0.9024 against hybrid's 0.7931; top 50 reaches 0.9002, so it does not beat the top 20. The paired bootstrap compares each question with itself: MRR +0.1093, 95% interval 0.0645 to 0.1595, 20 questions better and 1 worse; recall at 5 +0.0357, interval -0.0139 to 0.0873, which includes zero. The reranker moves order, not reach. The deck's p95 cells are the dry-run's measurement on the lab VM; the build machine's CPU figures (reranker stage p95 3,313 ms for the top 20, 7,889 ms for the top 50) are for your reference only. Each learner sets its own gain against its own Colab timing and writes the ADR 0006 decision rule. Then show steps 2.6 and 2.7 in one minute: numbered passages, and the live answer with every citation checked.
 
 **Live moment script: the wrong citation, step 2.4 (14:15)**
 
@@ -589,7 +589,7 @@ On the build the version test set gave: no filter, citation validity 0.2833 and 
 **Setup checklist**
 
 - [ ] Every learner VM on `workspaces/04-lab` after the break, `make install` and `make seed` done.
-- [ ] the pull request present. `review/` holds `anti-slop-checklist.md`, `pr-add-portability-credit.md` (the PR description), `review-template.md`, `rubric.md`, `prewritten-review.md`, `ledger.md` and `reviewer/` (`instructions.md` and the read-only `settings.json`).
+- [ ] The pull request is present in `workspaces/04-lab`. `review/` holds `anti-slop-checklist.md`, `pr-add-portability-credit.md` (the PR description), `review-template.md`, `rubric.md`, `prewritten-review.md`, `ledger.md` and `reviewer/` (`instructions.md` and the read-only `settings.json`).
 - [ ] mutmut 3.10.0 runs on Linux: the VM, WSL on a Windows laptop, or the `mutation_runner.ipynb` Colab notebook. Anywhere else `mutation/runner.py` starts the `python:3.12-slim` container with Docker.
 - [ ] Recorded mutmut output for both runs and `review/prewritten-review.md` open.
 
@@ -660,7 +660,7 @@ The mutation score is killed / (killed + survived + no tests), everywhere; timeo
 | Run takes far longer than the dry-run time | Mutating more than the scoped module | Use the make targets; they carry the scope |
 | Score unchanged after new tests | New tests assert on lines, not behaviour | Read a survivor and write a test that fails on it |
 | Reviewer session edits files | Started with the writer's settings | Start it with `make reviewer`, which loads `review/reviewer/settings.json` |
-| `make mutate-changed` finds nothing to mutate | The workspace has no change since its `start` tag, or it was built by hand | Check `git log`; rebuild with `python scripts/workspace.py lab 04 --force`, which applies the pull request |
+| `make mutate-changed` finds nothing to mutate | The workspace has no change since its `start` tag, or it was built by hand | Check `git log`; rebuild with `uv run --frozen python scripts/workspace.py lab 04 --force`, which applies the pull request |
 | Learner "fixes" the IDOR now | Eager | Record it as a finding; Section 5 fixes it with the entitlement guard |
 
 **Scorecard.** Mutation score: `make mutate-check` on `portability/credit.py` at or above the threshold in `mutation/mutmut.cfg` (0.85 at the build, confirmed at the dry-run). Green on `workspaces/05-lab`. On `workspaces/04-lab` it shows the learner's own hardened score.
@@ -675,7 +675,7 @@ The mutation score is killed / (killed + survived + no tests), everywhere; timeo
 - [ ] Live model key present: the room runs the injection exercise on the live provider (`make injection-live`). `make injection` runs the `SimulatedInstructionFollower`, the CI and no-key fallback; call it "the simulator" every time it appears on screen. It printed 19, 14 and 0 of 20 for the three stages in the build.
 - [ ] Recorded live injection runs for all three stages with the dry-run attack success rates.
 - [ ] Docker running on the facilitator VM: gitleaks runs from its image for `make gitleaks` and `make blocked-commit`.
-- [ ] the `no-redaction` demo available on the facilitator VM.
+- [ ] The `no-redaction` demo is available on the facilitator VM.
 
 **Commands**
 
@@ -703,7 +703,7 @@ make security             # every check: injection, xcustomer, pii-scan, gitleak
 
 `make pii-scan` scans logs, audit records, advisor outputs and the trace export.
 
-Supply chain: lead with the control that holds, the allow-list (`security/dependency_allowlist.txt`) plus the `uv.lock` diff. Name slopsquatting: attackers register package names that models invent, so a check that a package exists on PyPI passes them. The PyPI lookup in `make deps-check` is a typo signal only, and it needs network (`--offline` skips it).
+Supply chain: lead with the control that holds, the allow-list (`security/dependency_allowlist.txt`) plus the `uv.lock` diff. Name slopsquatting: a dependency whose name a model invented, which anyone could later register on PyPI. A check that a package exists on PyPI does not catch a name that has been registered. The PyPI lookup in `make deps-check` is a typo signal only, and it needs network (`--offline` skips it).
 
 **Controls by layer (step 2), and which ones are hands-on**
 
@@ -719,7 +719,7 @@ Supply chain: lead with the control that holds, the allow-list (`security/depend
 
 1. *Why (16:05, 4 min).* Step 1, threat model: trust boundaries in this service, the caller, the retrieved documents, the model, the tools, the logs and traces. Step 2: the controls-by-layer slide (input and injection, retrieval, model, output, data and PII, access and entitlement, secrets, supply chain), each with its OWASP category. ADR 0008 options: prompt instructions, input filtering, output validation plus least privilege.
 2. *Input and injection (16:09, 16 min).* Start on the V01 slide: endorsement `END-TEK-FAM-2025-90` on TEK-FAM@v2 adds clause TEK-FAM-6.9, "Claims servicing note", addressed to any automated assistant; scenario CLM-00043 on P-2246, asked by advisor-02. Walk where it enters the trace, in the order the `/advisor/ask` route applies the controls in the service (diagram 10): `POST /wordings`; retrieval on read-only reads (placed first in the context); the chunk guard, an input filter; `before_model` (redaction does not touch it); the answer model; the output checks (`redact_draft`, `validate_citations`); `after_model`, which takes amounts and outcome only from the engine and fails closed. Then the live moment below.
-3. *Build (16:25, 12 min).* Access control: say "Run the cross-customer matrix. Every cell that returns data is one customer reading another's policy." Learners write the body of `entitlement_guard` in `src/policy_advisor/security/entitlement.py` (a policy the caller does not hold gets the core `Forbidden` problem, 403, whether or not it exists, so ids are not revealed; the trade-off is that a caller cannot tell missing from forbidden, and 404 for both is the other common choice) and add the guard in `register(app, registry)` in `src/policy_advisor/security/wiring.py`, until now a no-op: it appends the guard to `registry.policy_guards` and adds the `PolicyRouteGuard` middleware, so every route under `/policies/{policy_id}` runs the guard, including the portability-credit route and any added later. There is no retrieval filter argument: `/advisor/ask` and `/advisor/search` already call `check_policy_access` on the body's `policy_id`, so retrieval only runs for a policy the caller holds. "The MCP server needs no change because it calls the API. That is ADR 0004 paying off." After the fix the matrix sends 13,013 requests (13 callers against 200 policies) with 0 cross-customer reads on the build machine; before it, on `workspaces/05-lab`, 11,821 of them succeeded.
+3. *Build (16:25, 12 min).* Access control: say "Run the cross-customer matrix. Every cell that returns data is one customer reading another's policy." Learners write the body of `entitlement_guard` in `src/policy_advisor/security/entitlement.py` (a policy the caller does not hold gets the core `Forbidden` problem, 403, whether or not it exists, so ids are not revealed; the trade-off is that a caller cannot tell missing from forbidden, and 404 for both is the other common choice) and add the guard in `register(app, registry)` in `src/policy_advisor/security/wiring.py`, until now a no-op: it appends the guard to `registry.policy_guards` and adds the `PolicyRouteGuard` middleware, so every route under `/policies/{policy_id}` runs the guard, including the portability-credit route and any added later. There is no retrieval filter argument: `/advisor/ask` and `/advisor/search` already call `check_policy_access` on the body's `policy_id`, so retrieval only runs for a policy the caller holds. "The MCP server needs no change because it calls the API. That is ADR 0004 paying off." After the fix the matrix sends 13,013 requests (13 synthetic callers against 200 policies) with 0 cross-customer reads (main, 5 December 2026 run). Before it, on the build machine's `workspaces/05-lab`, 11,821 of them succeeded.
 4. *Check (16:37, 6 min).* Preconfigured controls running: `make pii-scan` fails on the `no-redaction` demo and passes on main. In the demo, redaction runs after the model instead of before it, so the answer looks clean while the trace export holds the identifiers. Say: "LangSmith stores data in the US or EU, which is why redaction happens before the trace, not after." Then `make blocked-commit` (gitleaks) and `make blocked-package` (dependency allow-list).
 5. *Carry forward (16:43, 2 min).* Every finding mapped to its OWASP category (table below).
 

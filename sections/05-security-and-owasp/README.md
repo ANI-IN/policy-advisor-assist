@@ -13,7 +13,7 @@ You follow a prompt injection planted in a policy document from ingestion to the
 | A commit that adds a key | `make blocked-commit` | gitleaks blocks the commit. Needs Docker. |
 | A package that is not on the allow-list | `make blocked-package` | The dependency check blocks it before it reaches `uv.lock`. |
 
-Run them from the repository root. The last three run on the finished service. Without make: `python scripts/workspace.py demo 05 no-redaction`.
+Run them from the repository root. The last three run on the finished service. Without make: `uv run --frozen python scripts/workspace.py demo 05 no-redaction`.
 
 ## Your turn
 
@@ -89,7 +89,7 @@ Done when the matrix shows zero successful cross-customer reads and entitled cal
 
 ### 3. Data and PII, secrets and supply chain
 
-The PII scan covers logs, audit records, advisor outputs and the trace export. The supply-chain control is the allow-list (`security/dependency_allowlist.txt`) plus the `uv.lock` diff: any new name is a reviewed change. Attackers register package names that models invent, so a check that a package exists on PyPI would let them through.
+The PII scan covers logs, audit records, advisor outputs and the trace export. The supply-chain control is the allow-list (`security/dependency_allowlist.txt`) plus the `uv.lock` diff: any new name is a reviewed change. A model can suggest a package name that does not exist, and anyone can register that name on PyPI later (slopsquatting), so a check that a package exists on PyPI is not enough on its own.
 
 Run the checks on your workspace:
 

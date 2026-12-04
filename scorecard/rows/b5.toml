@@ -1,4 +1,4 @@
-# Section 5 scorecard row (design section 7). make security runs the injection variant set
+# Section 5 scorecard row. make security runs the injection variant set
 # (offline simulator, at or below the threshold in security/thresholds.toml), the
 # cross-customer matrix (zero successful cross-customer reads), the PII scan (zero matches in
 # audit records, logs, the trace export and outputs), gitleaks (clean) and the dependency

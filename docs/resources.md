@@ -12,9 +12,9 @@ Part 1 lists the external sources the day relies on and what each one is used fo
 |---|---|---|---|
 | IRDAI Master Circular on Health Insurance Business, ref IRDAI/HLT/CIR/PRO/84/5/2024, 29 May 2024: paras 8(b), 9, 10(c), 11, 12(d), 13; Chapter II D.II.5 and D.II.6; effective-date block; supersession by Annexure 6 | https://mail.caalley.com/irda24/Master_Circular_on_Health_Insurance_Business_29052024.pdf ; reproduction at https://taxguru.in/?p=918554 | Credits on grace-period renewal (8(b), 9); credits on migration and portability up to the previous sum insured (10(c), 11, 12(d)); moratorium (13); which terms apply (Chapter II D.II.6 and the effective-date block). The Section 4 pull request's credit helper contradicts 10(c) and 12(d) | Primary text read. Annexure 6 not read |
 | IRDAI draft norms on proportionate deductions, 17 March 2020 | https://taxguru.in/corporate-law/modified-guidelines-product-filing-health-insurance-business-norms-proportionate-deductions.html | The synthetic wording's proportionate-deduction rule (planted gap 3, INV-5): associated medical expenses must be defined; pharmacy, implants and medical devices, and diagnostics excluded from the definition; no deduction where the hospital does not bill by room category; none on ICU charges | Draft text read |
-| Final proportionate-deduction circular, 11 June 2020 | https://www.business-standard.com/article/companies/out-of-pocket-expenses-of-policyholders-to-fall-after-new-irdai-guidelines-120061200007_1.html ; https://teamleaseregtech.com/updates/article/9425/irdai-modifies-the-guidelines-on-product-filing-in-health-insurance-bu/ | Confirms the final circular followed the draft | Secondary. Status after May 2024 unverified; re-checked in the week before delivery. The lab does not depend on it: the rule is in the synthetic wording's own definition |
+| Final proportionate-deduction circular, 11 June 2020 | https://www.business-standard.com/article/companies/out-of-pocket-expenses-of-policyholders-to-fall-after-new-irdai-guidelines-120061200007_1.html ; https://teamleaseregtech.com/updates/article/9425/irdai-modifies-the-guidelines-on-product-filing-in-health-insurance-bu/ | Confirms the final circular followed the draft | Secondary. Status after May 2024 not verified; check it before delivery. The lab does not depend on it: the rule is in the synthetic wording's own definition |
 
-The rules also draw on the IRDAI standardisation of exclusions (2019), the pre-existing and specified-disease waiting-period caps, and the Arogya Sanjeevani standard product FAQ. Where IRDAI is silent (the term-start version rule, waiting periods split by sum-insured slice, endorsement precedence), the rule is the course's own design and the synthetic wording says so.
+Where the sources above are silent (the term-start version rule, waiting periods split by sum-insured slice, endorsement precedence), the rule is the course's own design and the synthetic wording says so.
 
 ### API engineering (Section 1 spec, non-functional requirements)
 
@@ -30,30 +30,30 @@ The rules also draw on the IRDAI standardisation of exclusions (2019), the pre-e
 | Source | URL | Used for | Status |
 |---|---|---|---|
 | Claude Code hooks | https://code.claude.com/docs/en/hooks | PreToolUse hook exit code 2 blocks the call and returns stderr to Claude (rule against hook) | Primary |
-| User reports of exit code 2 not blocking in some versions | https://github.com/anthropics/claude-code/issues/23284 ; https://github.com/anthropics/claude-code/issues/13744 | Why the scorecard has a hook self-test on the pinned version | User reports; fix status not checked |
-| Claude Code MCP | https://code.claude.com/docs/en/mcp | Project-scoped servers in `.mcp.json`; `/mcp` and `claude mcp list` status, including approval of project servers | Primary; re-read at build |
+| User reports of exit code 2 not blocking in some versions | https://github.com/anthropics/claude-code/issues/23284 ; https://github.com/anthropics/claude-code/issues/13744 | Why the scorecard has a hook self-test on the pinned version | User reports, both closed as duplicates of https://github.com/anthropics/claude-code/issues/3514 |
+| Claude Code MCP | https://code.claude.com/docs/en/mcp | Project-scoped servers in `.mcp.json`; `/mcp` and `claude mcp list` status, including approval of project servers | Primary |
 | MCP Python SDK | https://py.sdk.modelcontextprotocol.io/v1/ ; https://pypi.org/project/mcp/ | FastMCP server, stdio and streamable HTTP transports, client sessions; the SDK version is pinned because v2 replaces the v1 client layering | Primary |
-| MCP specification, transports | https://modelcontextprotocol.io/specification | A stdio server must write nothing but protocol messages to stdout (the planted Section 2 failure) | Primary; re-read at build |
+| MCP specification, stdio transport | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio | A stdio server must write nothing but protocol messages to stdout (the planted Section 2 failure) | Primary |
 
 ### Retrieval and evaluation (Section 3)
 
 | Source | URL | Used for | Status |
 |---|---|---|---|
 | Qdrant Python client | https://github.com/qdrant/qdrant-client | Local mode runs the same code without a server, in memory (Colab) or on disk (fallback) | Primary |
-| LangSmith regions | https://docs.langchain.com/langsmith/regions-faq | Managed cloud stores data in the US or EU; why only synthetic data goes into traces and why redaction comes before the trace (Section 5) | Primary |
-| Colab Secrets | https://labs.thinktecture.com/secrets-in-google-colab-the-new-way-to-protect-api-keys/ ; https://www.analyticsvidhya.com/blog/2024/12/api-keys-in-google-colab/ | Keys in the Secrets panel, read with `google.colab.userdata.get`, access granted per notebook | Secondary; checked against the live Colab UI at build |
+| LangSmith regions | https://docs.langchain.com/langsmith/regions-faq | Managed cloud stores data in the US, EU or APAC regions, none in India; why only synthetic data goes into traces and why redaction comes before the trace (Section 5) | Primary |
+| Colab Secrets | https://labs.thinktecture.com/secrets-in-google-colab-the-new-way-to-protect-api-keys/ ; https://www.analyticsvidhya.com/blog/2024/12/api-keys-in-google-colab/ | Keys in the Secrets panel, read with `google.colab.userdata.get`, access granted per notebook | Secondary; re-check the panel in Colab before delivery |
 
 ### Code review (Section 4)
 
 | Source | URL | Used for | Status |
 |---|---|---|---|
-| mutmut | https://pypi.org/project/mutmut/ ; https://github.com/boxed/mutmut | Mutation testing of the rules package and the portability module; `make mutate-browse` to read survivors; the lab runs it on Linux (VM, WSL or the Colab runner), or in a Docker container elsewhere | Primary |
+| mutmut | https://pypi.org/project/mutmut/ ; https://github.com/boxed/mutmut | Mutation testing of the rules package and the portability module; `make mutate-browse` to read survivors; it runs on Linux (the lab VM, WSL or the Colab runner `mutation_runner.ipynb`), or in a `python:3.12-slim` Docker container elsewhere | Primary |
 
 ### Security (Section 5)
 
 | Source | URL | Used for | Status |
 |---|---|---|---|
-| OWASP Top 10:2025 | https://owasp.org/Top10/2025/0x00_2025-Introduction/ ; https://www.theregister.com/2025/11/11/new_owasp_top_ten_broken/ | Web categories: Broken Access Control, Security Misconfiguration, Software Supply Chain Failures | Primary and secondary |
+| OWASP Top 10:2025 | https://top10.owasp.org/2025/0x00_2025-Introduction/ ; https://www.theregister.com/2025/11/11/new_owasp_top_ten_broken/ | Web categories: Broken Access Control, Security Misconfiguration, Software Supply Chain Failures | Primary and secondary |
 | OWASP Top 10 for LLM Applications | https://genai.owasp.org/llm-top-10/ ; https://cloudsecurityalliance.org/articles/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters | LLM categories: Prompt Injection, Improper Output Handling, Excessive Agency, Sensitive Information Disclosure, Vector and Embedding Weaknesses, Supply Chain. The 2026 edition renumbers them, so slides use names, not IDs | Secondary for the renumbering; confirm on the build date |
 | Aadhaar format: 12 digits, Verhoeff check digit, first digit 2 to 9 | python-stdnum and Microsoft Purview documentation | The synthetic Aadhaar-format strings in claim notes and the PII scan | Secondary |
 
@@ -63,7 +63,7 @@ The rules also draw on the IRDAI standardisation of exclusions (2019), the pre-e
 |---|---|---|
 | Docker Desktop licence | https://docs.docker.com/subscription/desktop-license/ ; https://www.docker.com/pricing/faq | Laptop route: Docker Desktop needs a paid subscription for commercial use above the size thresholds on this page; alternatives are an existing subscription, Docker Engine on Linux or WSL 2, or the no-Docker path |
 | Claude Code on Amazon Bedrock | https://code.claude.com/docs/en/amazon-bedrock | If the program runs Claude Code through Bedrock; model availability in the chosen region is checked in the Bedrock console |
-| LangSmith cloud and self-hosting | https://docs.langchain.com/langsmith/regions-faq ; https://docs.langchain.com/langsmith/cloud | Data residency: no India region on the managed cloud |
+| LangSmith cloud and self-hosting | https://docs.langchain.com/langsmith/regions-faq ; https://docs.langchain.com/langsmith/cloud | Data residency: the managed cloud has US, EU and APAC regions and no India region |
 
 ## 3. Official documentation of tools the day uses
 

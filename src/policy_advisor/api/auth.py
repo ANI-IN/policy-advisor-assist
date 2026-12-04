@@ -2,7 +2,7 @@
 
 Tokens are synthetic and come from ``corpus/out/callers.json``. Core authenticates the
 caller and runs the policy guards that extensions register; it does not decide entitlement
-itself (CONTRACT.md section 3).
+itself (``policy_advisor.api.extensions``).
 
 Caller kinds and what core lets them do:
 

@@ -21,9 +21,9 @@ Open [drill/flawed-plan.md](drill/flawed-plan.md). Review it against section B o
 
 Approve or reject? Why, in one sentence:
 
-## 3. Write your spec slices (10 minutes)
+## 3. Write your spec slice (10 minutes)
 
-Copy [spec-template.md](spec-template.md) into `specs/spec.md` and write two slices: as-of resolution (`GET /policies/{policy_id}/clauses`) and coverage evaluation (`POST /coverage/evaluate`). Give every criterion an ID. Run section A of the checklist.
+Write the as-of resolution slice (`GET /policies/{policy_id}/clauses?as_of=`) in section 2 of `specs/spec.md`, using the parts of [spec-template.md](spec-template.md). For a finished example, read the coverage evaluation criteria `AC-EVA-*` in the repository root's `specs/spec.md` (`../../specs/spec.md` from your workspace). Give every criterion an ID. Run section A of the checklist.
 
 ## 4. Split into tickets (5 minutes)
 

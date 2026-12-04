@@ -3,8 +3,8 @@
 Every insurer, plan, clause and number here is invented for the acceler lab. The structure
 follows the shape of Indian health insurance wordings (numbered clauses, exclusions coded
 Excl01 to Excl18 with exceptions, waiting periods, sub-limits, a Customer Information Sheet)
-so the lab teaches the real shape of the problem. The current versions follow the rules
-table in design section 5; earlier versions differ in the ways listed in ``VERSIONS``.
+so the lab teaches the real shape of the problem. The current versions are built by the
+functions below; earlier versions differ in the ways listed in ``VERSIONS``.
 """
 
 from __future__ import annotations

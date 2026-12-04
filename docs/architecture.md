@@ -1,6 +1,6 @@
 # Architecture
 
-policy-advisor-assist stores insurer policy wordings as versioned clause trees, resolves which clauses were in force for a policy on a date, decides whether a hospitalisation claim is covered and for how much, and answers advisors' questions with citations. Every insurer, plan, policy, customer and token is synthetic. The service is a learning artifact built to production engineering standards; it is not approved for real customer data.
+policy-advisor-assist stores insurer policy wordings as versioned clause trees, resolves which clauses were in force for a policy on a date, decides whether a hospitalisation claim is covered and for how much, and answers advisors' questions with citations. Every insurer, plan, policy, customer and token is synthetic. The service is a teaching artifact and is not approved for real customer data.
 
 ## Components
 
@@ -17,10 +17,10 @@ flowchart LR
     subgraph api[FastAPI service]
         MW[Middleware<br/>request id, JSON logs,<br/>Idempotency-Key, problems]
         AUTH[auth<br/>bearer token to Caller]
-        GUARD[policy_guards<br/>entitlement, section 5]
+        GUARD[policy_guards<br/>entitlement, Section 5]
         ROUTES[Core routes<br/>/wordings /policies<br/>/coverage/evaluate /audit]
-        ADV["POST /advisor/ask<br/>section 3"]
-        PORT["GET /policies/{id}/portability-credit<br/>section 4"]
+        ADV["POST /advisor/ask<br/>Section 3"]
+        PORT["GET /policies/{id}/portability-credit<br/>Section 4"]
         RES[resolve<br/>clauses in force on a date]
         RULES[rules engine<br/>decision and payable]
         RET[retrieval<br/>dense, BM25, RRF,<br/>rerank, version filter]
@@ -53,11 +53,11 @@ flowchart LR
 | Resolver | `src/policy_advisor/resolve/` | The wording version in force at the start of the term containing a date, with the endorsements that apply to that term. |
 | Rules engine | `src/policy_advisor/rules/` | Waiting periods, credits across renewal, migration and portability, sub-limits, co-pay and proportionate deduction. Decides the outcome and the payable amount (ADR 0002). |
 | API | `src/policy_advisor/api/` | FastAPI app factory, routes, bearer-token callers, RFC 9457 problem details, Idempotency-Key handling, JSON logs with request ids, liveness and readiness. |
-| Extensions | `src/policy_advisor/api/extensions.py` | Later sections plug in here without editing core files: `advisor.api` (section 3), `portability.api` (section 4), `security.wiring` (section 5). A module that does not exist yet is skipped, which is how an earlier section's lab workspace lacks a later feature. |
+| Extensions | `src/policy_advisor/api/extensions.py` | Later sections plug in here without editing core files: `advisor.api` (Section 3), `portability.api` (Section 4), `security.wiring` (Section 5). A module that does not exist yet is skipped, which is how an earlier section's lab workspace lacks a later feature. |
 | Retrieval and advisor | `src/policy_advisor/retrieval/`, `src/policy_advisor/advisor/` | Clause-aware chunks with version and date payload; dense (fastembed `BAAI/bge-small-en-v1.5`), BM25 and reciprocal rank fusion; a local cross-encoder reranker; the version filter inside the query (ADR 0005, 0006). The answer model is OpenAI or Anthropic, chosen by `PA_LLM_PROVIDER` (`auto` prefers Anthropic, then OpenAI) with `PA_LLM_MODEL` to override the model; with no key, a deterministic offline answerer. |
 | Security | `src/policy_advisor/security/`, `security/` | Entitlement guards, output validation, the advisor's tool allow-list, PII redaction for logs, audit records and traces, the injection variant set and the gitleaks configuration (ADR 0008). |
 | MCP server | `src/policy_advisor/mcp_server.py`, `.mcp.json` | MCP Python SDK 1.x over stdio; every tool calls the HTTP API (ADR 0004). |
-| Synthetic corpus | `corpus/` | `corpus/generate.py --seed 7` writes insurers, plans, wordings, endorsements, 200 policies, claims, callers and question sets to `corpus/out/`. |
+| Synthetic corpus | `corpus/` | `python -m corpus.generate --seed 7 --out corpus/out` (`make corpus`) writes insurers, plans, wordings, endorsements, 6 endorsements, 150 customers, 200 policies, 130 claims, 13 callers and the gold, holdout and version question sets to `corpus/out/`. |
 
 ## Request paths
 
@@ -89,7 +89,7 @@ The Compose API container migrates and seeds itself on start. Configuration come
 | MCP, evals, security | `make mcp-test`, `make evals`, `make security` | CI |
 | Mutation on changed modules | `make mutate-changed` | CI on pull requests (ADR 0007) |
 | Secrets | gitleaks over the full history | CI |
-| End to end | `make e2e` (CI uses `make e2e-compose`) | CI and the lab VM |
-| Latency | `make perf`, `make perf-postgres` | Dry-run on the lab VM |
+| End to end | `make e2e` (CI uses `make e2e-compose`) | CI; the facilitator runs it at the wrap |
+| Latency | `make perf`, `make perf-postgres` | Measured at the dry-run |
 
 The scorecard (`make scorecard`) runs the rows each section contributes and prints them green or red; see `scorecard/README.md`.

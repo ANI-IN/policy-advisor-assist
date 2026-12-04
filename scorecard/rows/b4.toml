@@ -1,4 +1,4 @@
-# Section 4 scorecard row (design section 7). Red before the end of section 4: there is no
+# Section 4 scorecard row. Red before the end of section 4: there is no
 # mk/review.mk before section 4 and no tested portability credit module until its end.
 # make mutate-check runs mutmut on src/policy_advisor/portability/credit.py with tests/review
 # and exits 1 when the score is under the threshold in mutation/mutmut.cfg ([scope] threshold).

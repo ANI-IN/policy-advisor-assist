@@ -1,4 +1,4 @@
-"""The shipped embedding and reranker caches (CONTRACT section 4)."""
+"""The shipped embedding and reranker caches."""
 
 from __future__ import annotations
 

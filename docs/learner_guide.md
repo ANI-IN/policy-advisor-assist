@@ -8,7 +8,7 @@ All data is synthetic. The insurers are Alder Health (synthetic) and Teak Genera
 
 ## Your setup
 
-- Your own lab VM, with `policy-advisor-assist` cloned. You work on it alone all day. Commands in this guide are typed in a terminal there; they need GNU make, which the VM has.
+- Your own lab VM, with `policy-advisor-assist` cloned. You work on it alone all day. Commands in this guide are typed in a terminal there; they need GNU make, which the VM has. If you were told to use a Windows laptop without WSL, [local_setup_windows.md](local_setup_windows.md) gives the PowerShell command for each `make` target.
 - Claude Code, started with `claude` in the folder you are working in.
 - A browser signed in to Google for the Section 3 Colab notebook.
 - A model key. Every model step runs on a live provider, OpenAI or Anthropic, chosen by `PA_LLM_PROVIDER` with `OPENAI_API_KEY` or `ANTHROPIC_API_KEY` set in `.env` at the repository root. Embeddings and the reranker always run locally on CPU, with no key.
@@ -73,7 +73,7 @@ prints one line per row, red or green, section by section. In the Section 1 work
 ## The wrap
 
 1. Watch `make e2e` run the finished service end to end, then one advisor question through Claude Code over MCP, answered by the live model.
-2. Run the scorecard on the finished service (the repository root) and on your own Section 5 workspace:
+2. The instructor shows a scorecard run made on the finished service (the repository root) before the session. After the day, run it in your own Section 5 workspace:
 
    ```bash
    make scorecard

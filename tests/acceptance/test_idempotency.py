@@ -133,6 +133,27 @@ def test_a_replay_runs_the_policy_guards_again(seeded: TestClient, advisor: dict
     assert "idempotent-replayed" not in replay.headers
 
 
+@pytest.mark.spec("AC-API-10")
+def test_an_audit_replay_runs_the_policy_guards_again(
+    seeded: TestClient, advisor: dict[str, str]
+) -> None:
+    decided = seeded.post(
+        "/coverage/evaluate", json=claim_body("P-2207", date(2025, 6, 10)), headers=advisor
+    ).json()
+    path = f"/audit/{decided['decision_id']}/replay"
+    headers = {**advisor, "Idempotency-Key": "audit-entitled-then-not"}
+    assert seeded.post(path, headers=headers).status_code == 200
+
+    def revoked(caller: Caller, policy_id: str) -> None:
+        raise Forbidden(f"{caller.caller_id} no longer holds {policy_id}")
+
+    seeded.app.state.registry.policy_guards.append(revoked)  # type: ignore[attr-defined]
+    replay = seeded.post(path, headers=headers)
+    assert replay.status_code == 404
+    assert replay.json()["type"] == PROBLEM + "decision-not-found"
+    assert "idempotent-replayed" not in replay.headers
+
+
 @pytest.fixture
 def short_ttl_client(app_settings: Settings, database: Database) -> Iterator[TestClient]:
     settings = app_settings.model_copy(update={"idempotency_ttl_seconds": 60})

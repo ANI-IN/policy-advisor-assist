@@ -11,10 +11,10 @@ Run them from the repository root. Each builds a workspace with one change on to
 | Demo | Command | What to watch for |
 |---|---|---|
 | The same rule, written down and then enforced by a hook (live model) | `make demo SECTION=02 NAME=rule-without-hook` | Claude Code gets a task that tempts it to edit `openapi/v1.yaml`, once with the rule only in CLAUDE.md and once with the `guard_contract.py` hook registered. Watch whether v1 changed in each run. Guidance is usually followed; the hook makes the edit impossible. |
-| One log line on stdout breaks the MCP stream | `make demo SECTION=02 NAME=mcp-stdout-log` | The raw view marks the startup log line `NOT JSON-RPC`, and the stdio tests fail. A stdio MCP server may write only protocol messages to stdout; logs go to stderr. |
+| One log line on stdout breaks the MCP stream | `make demo SECTION=02 NAME=mcp-stdout-log` | The raw view marks the server's log lines on stdout `NOT JSON-RPC`, and the stdio tests fail. A stdio MCP server may write only protocol messages to stdout; logs go to stderr. |
 | Tool description A/B (live model) | `make demo SECTION=02 NAME=weak-tool-description` | The contract test that every date parameter says which date fails. Then Claude Code answers the same question about an admission on 10 March 2026, once with the weak description ("Gets the clauses for a policy.") and once with the precise one. Watch whether each run calls `get_clauses_in_force` with `as_of` set to the admission date. |
 
-The two live demos need Claude Code signed in on this machine (or `ANTHROPIC_API_KEY` in the repository's `.env`). Without make: `python scripts/workspace.py demo 02 <name>`.
+The two live demos need Claude Code signed in on this machine (or `ANTHROPIC_API_KEY` in the repository's `.env`). Without make: `uv run --frozen python scripts/workspace.py demo 02 <name>`.
 
 ## Your turn
 

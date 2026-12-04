@@ -29,7 +29,7 @@ The program runs on hosted Linux VMs built from one pre-baked image. Your VM alr
    make precheck
    ```
 
-`make precheck` runs the real toolchain rather than printing versions, because endpoint security policies can block a tool that is installed but not allowed to run. It checks that git, make, Python, uv, the project environment, the test runners (pytest, ruff and pyright, started as `python -m` modules), the pre-downloaded models, Docker and the service images, the ports, Claude Code and the free disk space all start and do their job on this machine. Each check prints one line marked PASS, FAIL, WARN, SKIP or OPT (an optional key that is not set), with a fix under every FAIL and WARN. The last line reads `precheck: green` when nothing failed; warnings do not make it red.
+`make precheck` runs the real toolchain rather than printing versions, because endpoint security policies can block a tool that is installed but not allowed to run. It checks that git, make, uv, Python 3.12, the project environment, the test runners (pytest, ruff and pyright, started as `python -m` modules), the pre-downloaded models, Docker and the service images, the ports, Claude Code and the free disk space all start and do their job on this machine. Each check prints one line marked PASS, FAIL, WARN, SKIP or OPT (an optional key that is not set), with a fix under every FAIL and WARN. The last line reads `precheck: green` when nothing failed; warnings do not make it red.
 
 A common warning is `localhost`: on some machines a connection to `localhost` tries IPv6 first and stalls. The run stays green; use `127.0.0.1` instead of `localhost` in any URL you set, as the fix line says.
 
@@ -69,7 +69,7 @@ Section 3 runs in Google Colab, and so does the self-check notebook in section 5
 
 1. Go to `https://colab.research.google.com` and sign in with the Google account you will use on the day.
 2. Open the self-check notebook: File, then Upload notebook, and choose `docs/prework_python_for_ts.ipynb` from the repository. Or open it straight from GitHub: `https://colab.research.google.com/github/ANI-IN/policy-advisor-assist/blob/main/docs/prework_python_for_ts.ipynb`.
-3. Run the first two cells (Runtime, then Run all is fine). The setup cell prints the Python and Pydantic versions.
+3. Run the install cell and the setup cell, the first two code cells. The setup cell prints the Python and Pydantic versions and `Setup done.`
 4. Find the Secrets panel: the key icon in the left sidebar. On the day you will choose **Add new secret** there and add `OPENAI_API_KEY` (or `ANTHROPIC_API_KEY`) and, for traces, `LANGSMITH_API_KEY`, then switch on **Notebook access** for each. If your key cannot use the default model, you also add `PA_LLM_MODEL`; the notebook lists the models your key can use. Code reads secrets with `google.colab.userdata.get`. Never type a key into a cell. You do not need a key for the pre-work.
 
 **If Colab is blocked** on your network, or your account cannot open it, tell the program team. Section 3 then runs locally from the repository with the same notebook.

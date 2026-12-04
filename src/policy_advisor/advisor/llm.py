@@ -1,4 +1,4 @@
-"""Answer models behind the advisor (CONTRACT.md section 4, decision 9).
+"""Answer models behind the advisor.
 
 Every provider takes the question and the retrieved passages and returns statements, each
 citing the passages it rests on. The advisor checks those citations afterwards; a provider

@@ -206,3 +206,13 @@ def test_threshold_check(tmp_path: Path, score: float | None, code: int) -> None
     report = tmp_path / "report.json"
     report.write_text(json.dumps({"score": score}), encoding="utf-8")
     assert runner.check_threshold(report, 0.9) == code
+
+
+def test_each_checkout_has_its_own_docker_work_dir(tmp_path: Path) -> None:
+    """Two checkouts running at once must not share /work/tree in the Docker volume."""
+    first = runner.docker_work_dir(tmp_path / "repo")
+    second = runner.docker_work_dir(tmp_path / "workspaces" / "04-add-portability-credit")
+    assert first.startswith("/work/")
+    assert second.startswith("/work/")
+    assert first != second
+    assert runner.docker_work_dir(tmp_path / "repo") == first

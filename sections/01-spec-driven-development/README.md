@@ -14,7 +14,7 @@ Each demo builds a workspace in `workspaces/` with one change on top of the end 
 | A deduction that also cuts exempt lines | `make demo SECTION=01 NAME=naive-deduction` | INV-5 fails: adding a small pharmacy line does not raise the payable by the same amount, because the deduction cut a line the wording exempts. Read the shrunk example Hypothesis prints. |
 | A store that updates wordings in place | `make demo SECTION=01 NAME=mutable-store` | The audit tests and INV-3 fail. Once a stored clause can change, replaying an old decision no longer gives the same answer. This is why wordings are append-only (ADR 0001). |
 
-Without make: `python scripts/workspace.py demo 01 flawed-plan`. In the demo workspace, `git diff start` shows the change.
+Without make: `uv run --frozen python scripts/workspace.py demo 01 flawed-plan`. In the demo workspace, `git diff start` shows the change.
 
 ## Your turn
 
@@ -63,9 +63,9 @@ Done when you have marked the line.
 
 The work splits into four agent-sized tickets: T1 ingestion (`POST /wordings`), T2 as_of resolution (`GET /policies/{id}/clauses?as_of=`), T3 rules engine (`POST /coverage/evaluate`) and T4 audit record and problem details. T1, T3 and T4 are built at the end of this section; you build T2.
 
-One slice is pre-filled so you can see the shape: the `/coverage/evaluate` criteria `AC-EVA-*` in `specs/spec.md`. Now write the as_of resolution slice:
+For the shape of a finished slice, read the `/coverage/evaluate` criteria `AC-EVA-*` in the repository root's `specs/spec.md` (`../../specs/spec.md` from your workspace); your workspace's `specs/spec.md` is a skeleton with that slice left empty. Now write the as_of resolution slice in section 2 of your skeleton:
 
-1. Copy `specs/spec-template.md` for `GET /policies/{id}/clauses?as_of=`. Non-goals and constraints are pre-filled.
+1. Use `specs/spec-template.md` for the parts of the slice for `GET /policies/{id}/clauses?as_of=`. Its constraints and non-goals are pre-filled.
 2. Write acceptance criteria with IDs in the existing style, for example `AC-RES-03`. Each must be testable and observable, and at least one must cover a failure path.
 3. Run the checklist's agent test on your slice: could an agent build this without asking a question, and would the spec tell it that it was wrong?
 

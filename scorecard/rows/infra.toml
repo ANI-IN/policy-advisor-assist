@@ -1,4 +1,4 @@
-# Infra scorecard row (design section 7). Red in the section 1 lab, where the resolver and
+# Infra scorecard row. Red in the section 1 lab, where the resolver and
 # rules engine are stubs; green from the end of section 1 on, for the features each
 # tree has. make e2e uses a stack that is already up (make up), or starts uvicorn on
 # SQLite, and fails when a p95 latency is over its budget.

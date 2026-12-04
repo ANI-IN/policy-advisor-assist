@@ -10,7 +10,7 @@ You build the retrieval behind the advisor in a Colab notebook: chunk the wordin
 |---|---|---|
 | Without the version filter, out-of-force wordings get cited | `make demo SECTION=03 NAME=no-version-filter` | The version-filter gate prints `BLOCK`: the draft answers cite clauses from wording versions that were not in force on the date. The fix filters inside the vector query, by the version in force, before ranking. |
 
-Run it from the repository root. Without make: `python scripts/workspace.py demo 03 no-version-filter`.
+Run it from the repository root. Without make: `uv run --frozen python scripts/workspace.py demo 03 no-version-filter`.
 
 ## Your turn
 

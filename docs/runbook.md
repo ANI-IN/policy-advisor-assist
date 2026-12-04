@@ -47,9 +47,9 @@ make install                        # the workspace has its own .venv
 make seed                           # migrations and corpus for this state
 ```
 
-Your `.env` stays in the repository root and is never copied into a workspace. Commands started through `python scripts/workspace.py run 02-lab -- <command>` read it from there; inside the workspace, export the keys you need in the shell or copy `.env.example` to `.env` yourself.
+Your `.env` stays in the repository root and is never copied into a workspace. Commands started through `uv run --frozen python scripts/workspace.py run 02-lab -- <command>` read it from there; inside the workspace, export the keys you need in the shell or copy `.env.example` to `.env` yourself.
 
-If you fall behind, keep what you have (`git add -A && git commit -m "wip"` inside the workspace) and build the next section's lab. `python scripts/workspace.py lab NN --force` rebuilds a workspace from scratch and discards its changes.
+If you fall behind, keep what you have (`git add -A && git commit -m "wip"` inside the workspace) and build the next section's lab. `uv run --frozen python scripts/workspace.py lab NN --force` rebuilds a workspace from scratch and discards its changes.
 
 If the Compose stack is running, rebuild it from the folder you are working in so the API image matches: `make down && make up`.
 
@@ -131,10 +131,10 @@ The environment owner creates `.env` on each VM. `.env` is git-ignored, the Clau
 | `make up` reports a port in use, or another clone's stack answers | `docker-compose.yml` names the project `policy-advisor-assist`, so two clones on one machine share one Compose stack and ports 8000, 5432 and 6333 | Run `make down` in the other clone first; run one stack per machine. |
 | Postgres errors about missing tables or columns after moving to another workspace | The volume holds a schema from another state | `docker compose down -v && make up`. |
 | `make e2e` fails | One stage failed; the stage line says which | Read the first FAIL line. A "SKIP" line is a feature this tree does not have yet, which is expected. Full results are in `var/e2e/result.json` and the API log in `var/e2e/server.log` (local mode). |
-| `make e2e` fails only in the latency stage | The VM is busy or slow | Rerun once; `make perf` gives 500-request figures. The budgets come from the dry-run. |
-| `make scorecard` row is red | See `scorecard/README.md` and the row's log in `var/scorecard/logs/` | A red row for a later block is expected. "needs key" means the row needs a key and was not run. |
+| `make e2e` fails only in the latency stage | The VM is busy or slow | Rerun once; `make perf` gives 500-request figures. The budgets are the design targets in `scripts/e2e.py` (p95 200 ms for evaluate, 50 ms for clauses); the dry-run may adjust them. |
+| `make scorecard` row is red | See `scorecard/README.md` and the row's log in `var/scorecard/logs/` | A red row for a later section is expected. "needs key" means the row needs a key and was not run. |
 | `make live-check` prints SKIP and exits 2 | No `ANTHROPIC_API_KEY` or `OPENAI_API_KEY` in the shell or `.env` | Set a key. The service keeps running on the offline answerer meanwhile. |
-| `make live-check` FAILs with a 404 or a model error | The account cannot use the default model | Set `PA_LLM_MODEL` to a model the account has, then rerun. |
+| `make live-check` FAILs with a 403, a 404 or a model error | The account cannot use the default model | Set `PA_LLM_MODEL` to a model the account has, then rerun. |
 | `POST /advisor/ask` returns 502 `model-provider-error` | The provider refused or failed the call; `detail` names the model and `provider_status` gives the provider's status | Same fix as the row above, then restart the service. |
 | `make demo` ends with `This demo did not run` (exit 78) | A step could not start: no Claude Code on PATH, or no key and no `--use-claude-login` | Install Claude Code in this shell and run `claude` once to sign in, then rerun the demo. |
 | Live calls fail with 429 | Rate limit on the provider account | The SDK retries with backoff (`PA_LLM_MAX_RETRIES`); for the smoke run, limit the injection set with `LIVE_ARGS="--variants V01,V05"`. |

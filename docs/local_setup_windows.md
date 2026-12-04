@@ -2,7 +2,7 @@
 
 This guide is for a presenter who runs the acceler Day 1 leadership demo (`docs/demo_guide.md`) on a Windows 11 laptop in PowerShell 7, with no virtual machine and no WSL. GNU make is not needed: every `make` target the demo uses is given below as the PowerShell command it runs.
 
-Every command, time and output line in this guide comes from one rehearsal on a Windows 11 Pro laptop (PowerShell 7.7.0) on 4 December 2026, on a fresh clone of `main` at commit `dcf93a37d015`. Times depend on the laptop, the network and the model provider; treat them as a guide to how long to wait, not as a promise.
+Every command, time and output line in this guide comes from rehearsals on one Windows 11 Pro laptop (PowerShell 7.7.0) on 4 and 5 December 2026, on a fresh clone of `main` at commit `dcf93a37d015`; where the two days differ, the guide says which run a line comes from. The release tag `day1-v1` is a later commit. Its code changes that affect this guide are `make serve` gaining `--reload-dir src` (already used in section 6), a fix to the PII scan that stops it matching digits inside UUIDs, so the stored audit record counts in section 7.11 may differ from the rehearsal, and a separate Docker work folder for each mutation run. Times depend on the laptop, the network and the model provider. Use them to judge how long to wait.
 
 Every insurer, plan, policy, customer and token in the repository is synthetic.
 
@@ -45,9 +45,9 @@ uv downloads Python 3.12 for the project by itself. The rehearsal laptop also ha
 ## 2. Clone
 
 ```powershell
-New-Item -ItemType Directory -Force C:\Users\Lenovo\Desktop\acceler-day1-demo | Out-Null
-git clone --branch main https://github.com/ANI-IN/policy-advisor-assist C:\Users\Lenovo\Desktop\acceler-day1-demo\policy-advisor-assist
-cd C:\Users\Lenovo\Desktop\acceler-day1-demo\policy-advisor-assist
+New-Item -ItemType Directory -Force $HOME\acceler-day1-demo | Out-Null
+git clone --branch main https://github.com/ANI-IN/policy-advisor-assist $HOME\acceler-day1-demo\policy-advisor-assist
+cd $HOME\acceler-day1-demo\policy-advisor-assist
 ```
 
 Took 3.6 s. Every command below runs from this folder.
@@ -108,7 +108,7 @@ uv run --frozen python scripts/precheck.py
 uv run --frozen python -m policy_advisor.advisor.live check
 ```
 
-These are `make precheck` and `make live-check`. The precheck took 113 s (it runs 66 unit tests). On this laptop it always ends `red` because of one line you can ignore:
+These are `make precheck` and `make live-check`. The precheck took 113 s (it runs the unit tests in `tests/unit`, 66 of them at the rehearsal). On this laptop it always ends `red` because of one line you can ignore:
 
 ```text
   FAIL  make              make: not found
@@ -131,7 +131,7 @@ PASS   openai     gpt-6-luna                      4454 ms  tokens in 26, out 23
 Open a second PowerShell window, go to the clone and leave this running for the whole demo. This is `make serve`.
 
 ```powershell
-cd C:\Users\Lenovo\Desktop\acceler-day1-demo\policy-advisor-assist
+cd $HOME\acceler-day1-demo\policy-advisor-assist
 uv run --frozen python -m uvicorn --factory policy_advisor.api.app:create_app --reload --reload-dir src --port 8000 --no-access-log
 ```
 
@@ -511,7 +511,7 @@ The rehearsal ran the API as a background process and stopped it with `taskkill 
 
 ## 11. Troubleshooting
 
-Every row is a problem seen in this rehearsal.
+Every row is a problem seen in these rehearsals.
 
 | Symptom | Cause | Fix |
 |---|---|---|
@@ -520,7 +520,7 @@ Every row is a problem seen in this rehearsal.
 | Precheck: `FAIL ports  in use by another program: API 8000, Postgres 5432, Qdrant 6333` | Another program holds those ports. `Get-NetTCPConnection -State Listen -LocalPort 8000,5432,6333` showed `wslrelay`: a WSL session left running | Stop that program, or start the API on another port (`--port 8100`) and set `$env:PA_API_BASE_URL = 'http://127.0.0.1:8100'` in the window you run the wrap from. Postgres and Qdrant ports matter only for the optional Docker path |
 | Precheck: `WARN localhost  a connection to localhost takes 2.1 s here` | `localhost` resolves slowly on this laptop (2.46 s against 0.02 s for `127.0.0.1`) | Use `http://127.0.0.1:...` in `PA_API_BASE_URL` (section 3) and in every URL you type |
 | `bash` in PowerShell starts WSL | `C:\WINDOWS\system32\bash.exe` is first on `PATH` | Call Git Bash by its full path: `& "C:\Program Files\Git\bin\bash.exe"` |
-| Section 4: `Not on Linux and Docker is not available: use the lab VM, WSL or Colab` | mutmut runs only on Linux | Expected on the no-VM path. Start Docker Desktop and run the demo again if you want the mutation numbers |
+| Section 4: `Not on Linux and Docker is not available: use the lab VM, WSL or Colab` | The lab's mutation runner (`mutation/runner.py`) runs mutmut only on Linux, or in Docker | Expected on the no-VM path. Start Docker Desktop and run the demo again if you want the mutation numbers |
 | `e2e: FAIL, the stack did not start: nothing answers http://127.0.0.1:8100/readyz` right after a demo | Most likely the API started with `--reload` was restarting after a demo wrote files under `workspaces\` (not confirmed) | Run the e2e command again (it passed on the second try), or start the API without `--reload` |
 | e2e denials stage: `injection set not run here (needs make and an HTTP stack)` | `scripts/e2e.py` runs the live injection set only through make | Run section 7.10 on its own |
 | Demo and workspace output says `make demo ...`, `make serve`, `make seed` | The scripts print make target names | Use the PowerShell command for that target from this guide |
@@ -536,8 +536,8 @@ Print this page.
 **Before you leave for the room**
 
 - [ ] Laptop on mains power, sleep turned off, notifications off.
-- [ ] PowerShell 7 open in `C:\Users\Lenovo\Desktop\acceler-day1-demo\policy-advisor-assist`.
-- [ ] `git status --short` prints nothing, or only `?? docs/local_setup_windows.md` (this guide).
+- [ ] PowerShell 7 open in `$HOME\acceler-day1-demo\policy-advisor-assist`.
+- [ ] `git status --short` prints nothing.
 - [ ] `uv run --frozen python -m policy_advisor.advisor.live check` prints `PASS` with your model (14 s).
 - [ ] `claude --version` prints a version; if Claude Code asks you to sign in, do it now.
 - [ ] Nothing else on port 8000: `Get-NetTCPConnection -State Listen -LocalPort 8000 -ErrorAction SilentlyContinue` prints nothing.

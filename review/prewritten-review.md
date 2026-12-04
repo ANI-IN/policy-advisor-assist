@@ -68,4 +68,4 @@ On the PR's own code the same two groups survive in a different form: `ported_su
 
 ## 5. Verdict
 
-Request changes. Fix in this order: finding 3 (any caller reads any policy), finding 1 with its docstrings (finding 2), finding 5 (state the credit for worked cases, the due-date boundary and the sum-insured split, and add the two invariants), then remove `group_policy` (finding 4). The section 5 lab workspace (`make lab SECTION=05`) starts from the code after these fixes, except the entitlement guard itself, which Section 5 registers.
+Request changes. Fix in this order: finding 3 (any caller reads any policy), finding 1 with its docstrings (finding 2), finding 5 (state the credit for worked cases, the due-date boundary and the sum-insured split, and add the two invariants), then remove `group_policy` (finding 4). The Section 5 lab workspace (`make lab SECTION=05`) starts from the code after these fixes, except the entitlement guard itself, which Section 5 registers.

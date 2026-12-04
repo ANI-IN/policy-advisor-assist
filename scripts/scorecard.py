@@ -1,4 +1,4 @@
-"""The Day 1 scorecard: ``make scorecard`` (design section 7).
+"""The Day 1 scorecard: ``make scorecard``.
 
 Reads every ``scorecard/rows/*.toml`` file, runs each row's command from the repository root,
 judges it with the row's ``pass_when`` rule, and prints the rows section by section, green or red.

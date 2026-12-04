@@ -1,4 +1,4 @@
-# Section 2 scorecard rows (design section 7). Both are red at the end of section 1 and turn
+# Section 2 scorecard rows. Both are red at the end of section 1 and turn
 # green in Section 2. A row whose tests are skipped is red: skipped means not built yet. In the
 # section 2 lab workspace the tests for search_clauses, the wording resource, .mcp.json and the
 # registered contract hook skip until you build them.

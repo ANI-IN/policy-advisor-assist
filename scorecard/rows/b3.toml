@@ -1,4 +1,4 @@
-# Section 3 scorecard rows (design section 7). Red in the section 1 lab, where evals/ does not
+# Section 3 scorecard rows. Red in the section 1 lab, where evals/ does not
 # exist, and in the section 3 lab, where the retrieval functions are still to be written;
 # Retrieval and Version filter turn green when the pipeline is built. Thresholds live in
 # evals/thresholds.toml, written from the build baseline and replaced at the dry-run.

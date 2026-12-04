@@ -24,8 +24,8 @@ Wordings and endorsements are stored as immutable, append-only versions with `ef
 
 - Every query that reads clauses takes an `as_of` date. "The latest version" is never the default.
 - `POST /audit/{decision_id}/replay` can say exactly which clause changed when a decision no longer reproduces.
-- The store grows with every version. For the synthetic corpus this is a few thousand rows.
+- The store grows with every version. The synthetic corpus has 379 clauses across seven wording versions, plus six endorsements.
 
 ## Evidence in the lab
 
-`make seed` stores a decision for policy P-2207 recorded on 1 September 2026. Posting `corpus/out/demo/endorsement_after_audit.json` then adds an endorsement effective 1 November 2026. Replaying the old decision on the versioned store matches; on the `mutable-store` demo (`make demo SECTION=01 NAME=mutable-store`), which updates rows in place, it does not. `make e2e` runs the versioned half of this check on the finished service and on every lab workspace from the end of section 1 on. The facilitator shows both halves in the section 1 debrief.
+`make seed` stores a decision for policy P-2207 recorded on 1 September 2026. Posting `corpus/out/demo/endorsement_after_audit.json` then adds an endorsement effective 1 November 2026. Replaying the old decision on the versioned store matches; on the `mutable-store` demo (`make demo SECTION=01 NAME=mutable-store`), which updates rows in place, it does not. `make e2e` runs the versioned half of this check on the finished service and on every lab workspace from the end of Section 1 on. The facilitator shows both halves in the Section 1 debrief.

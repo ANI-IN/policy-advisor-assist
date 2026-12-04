@@ -10,7 +10,7 @@ A coding agent opened a pull request that adds portability credit. Its checks ar
 |---|---|---|
 | The pull request under review: green checks, wrong rule | `make demo SECTION=04 NAME=add-portability-credit` | The pull request's own tests pass. The mutation run on the changed module then shows mutants that survive: changes to the credit rule that no test notices. |
 
-Run it from the repository root. mutmut needs Linux (the lab VM or WSL) or Docker. Without make: `python scripts/workspace.py demo 04 add-portability-credit`.
+Run it from the repository root. Its mutation step needs Linux (the lab VM or WSL) or Docker, because the lab's runner `mutation/runner.py` runs mutmut only on Linux. Without make: `uv run --frozen python scripts/workspace.py demo 04 add-portability-credit`.
 
 ## Your turn
 
@@ -54,7 +54,7 @@ Done when your findings are written in `review/my-review.md`.
 
 ### 2. Test adequacy and the mutation pipeline
 
-mutmut runs on Linux: your lab VM, WSL on a Windows laptop, or the Colab runner below. Elsewhere the make targets start a `python:3.12-slim` container with Docker. The mutation score is killed / (killed + survived + no tests).
+The lab's runner, `mutation/runner.py`, runs mutmut on Linux: your lab VM, WSL on a Windows laptop, or the Colab runner below. Elsewhere it starts a `python:3.12-slim` container with Docker. The mutation score is killed / (killed + survived + no tests).
 
 1. Run mutmut on the module the pull request changed, with its own tests:
 

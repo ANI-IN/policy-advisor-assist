@@ -18,11 +18,12 @@ from policy_advisor.api.auth import Caller, caller_from_header
 from policy_advisor.api.idempotency import ClaimResult, IdempotencyStore, KeyRecord
 from policy_advisor.api.problems import ProblemError, problem_response
 from policy_advisor.logging import request_id_var
-from policy_advisor.store.repository import canonical_json
+from policy_advisor.store.repository import AuditRepository, canonical_json
 
 logger = logging.getLogger("policy_advisor.request")
 
 _REQUEST_ID = re.compile(r"^[A-Za-z0-9._-]{1,64}$")
+_AUDIT_REPLAY = re.compile(r"^/audit/([^/]+)/replay$")
 
 
 class RequestContextMiddleware(BaseHTTPMiddleware):
@@ -184,12 +185,38 @@ def _answer_from_store(
             return problem_response(
                 request, denied.status, denied.type_slug, denied.title, denied.detail
             )
+    replay = _AUDIT_REPLAY.match(request.url.path)
+    if replay is not None and not _may_see_decision(request, caller, replay.group(1)):
+        return problem_response(
+            request,
+            404,
+            "decision-not-found",
+            "Decision not found",
+            f"decision {replay.group(1)} does not exist",
+        )
     return Response(
         content=stored.body,
         status_code=stored.status_code,
         media_type=stored.media_type,
         headers={"Idempotent-Replayed": "true"},
     )
+
+
+def _may_see_decision(request: Request, caller: Caller, decision_id: str) -> bool:
+    """Whether the policy guards still let the caller see an audit record. The replay route
+    names its policy only through the stored decision, so the guards look it up here; a
+    denial answers 404, as the route itself does."""
+    with request.app.state.db.session() as session:
+        record = AuditRepository(session).get(decision_id)
+    if record is None:
+        return False
+    try:
+        request.app.state.registry.check_policy_access(caller, record.decision.policy_id)
+    except ProblemError as denied:
+        if denied.status != 403:
+            raise
+        return False
+    return True
 
 
 def _policy_id(body: bytes) -> str | None:

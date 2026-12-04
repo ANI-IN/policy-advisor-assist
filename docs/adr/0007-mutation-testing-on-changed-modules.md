@@ -6,7 +6,7 @@
 
 ## Context
 
-Line coverage shows which lines ran, not whether any test would notice if they were wrong. Mutation testing (mutmut) changes the code in small ways and counts how many changes the tests catch. It answers the better question, and it is slow: every mutant runs the tests again. mutmut needs `fork()`, so the lab runs it on Linux (the lab VM, WSL 2 or a Linux container).
+Line coverage shows which lines ran, not whether any test would notice if they were wrong. Mutation testing (mutmut) changes the code in small ways and counts how many changes the tests catch. It answers the better question, and it is slow: every mutant runs the tests again. The lab's runner, `mutation/runner.py`, runs mutmut only on Linux (the lab VM, WSL 2 or Colab); anywhere else it starts a `python:3.12-slim` container with Docker.
 
 ## Options
 
@@ -27,4 +27,4 @@ On every pull request, CI runs `make mutate-changed`, which mutates only the mod
 
 ## Evidence in the lab
 
-Wall-clock time and mutation score for a full run on the rules package against a run on one changed module, measured on the lab VM at the dry-run.
+Wall-clock time and mutation score for a full run on the rules package against a run on one changed module, measured on the lab VM at the dry-run. In a Windows rehearsal with Docker, the changed-module run on the Section 4 pull request's `portability/credit.py` scored 78.8% (156 of 198 mutants killed) in 19.5 s of mutmut (`docs/local_setup_windows.md`, section 7.8).

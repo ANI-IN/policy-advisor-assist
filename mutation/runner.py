@@ -12,8 +12,8 @@ Docker and runs itself inside it. Standard library only, so it runs before any i
     python mutation/runner.py browse                      # mutmut browse on the last run
 
 Every run copies the repository into a work directory (``var/mutation/work`` on Linux, a
-Docker volume otherwise), writes ``mutation/mutmut.cfg`` there as ``setup.cfg`` with
-``only_mutate`` set to the modules in scope, runs ``mutmut run``, and writes
+folder per checkout in a Docker volume otherwise), writes ``mutation/mutmut.cfg`` there as
+``setup.cfg`` with ``only_mutate`` set to the modules in scope, runs ``mutmut run``, and writes
 ``var/mutation/<label>/report.json`` and ``report.md`` in the repository.
 """
 
@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import configparser
 import fnmatch
+import hashlib
 import importlib.util
 import json
 import os
@@ -311,6 +312,15 @@ def _on_linux(where: str) -> bool:
     return sys.platform.startswith("linux")
 
 
+def docker_work_dir(repo: Path = REPO) -> str:
+    """This checkout's work directory inside the shared Docker volume.
+
+    Every checkout (the repository, a workspace, an unpacked notebook bundle) gets its own
+    folder, so a run from one checkout never deletes the tree another run is using.
+    """
+    return "/work/" + hashlib.sha256(str(repo).encode("utf-8")).hexdigest()[:12]
+
+
 def _docker(inner_args: list[str], *, interactive: bool = False) -> int:
     if shutil.which("docker") is None:
         raise SystemExit("Not on Linux and Docker is not available: use the lab VM, WSL or Colab")
@@ -381,7 +391,7 @@ def run(args: argparse.Namespace) -> int:
                 "--repo",
                 "/repo",
                 "--work",
-                "/work",
+                docker_work_dir(),
                 "--out",
                 f"/repo/{out}",
                 *inner_args,
@@ -417,8 +427,9 @@ def browse(args: argparse.Namespace) -> int:
         if not mutmut.exists():
             mutmut = Path(sys.executable).parent / "mutmut"
         return subprocess.run([str(mutmut), "browse"], cwd=tree, check=False).returncode
+    work = docker_work_dir()
     return _docker(
-        ["bash", "-c", "cd /work/tree && /work/venv/bin/mutmut browse"], interactive=True
+        ["bash", "-c", f"cd {work}/tree && {work}/venv/bin/mutmut browse"], interactive=True
     )
 
 

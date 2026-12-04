@@ -1,7 +1,7 @@
 """Environment check for the lab: ``make precheck``.
 
 Each check runs the real tool instead of printing a version, because endpoint security
-policies can block a program that is installed but not allowed to run (design section 11).
+policies can block a program that is installed but not allowed to run.
 Checks run in order and print one line each. A check whose prerequisite failed is skipped, so
 the first failure is the one to fix. API keys are optional and reported as such.
 

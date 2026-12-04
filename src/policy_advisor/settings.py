@@ -1,10 +1,10 @@
-"""Typed settings from environment variables with the ``PA_`` prefix (CONTRACT.md section 3).
+"""Typed settings from environment variables with the ``PA_`` prefix.
 
 Nothing secret has a default. Provider keys are read from their usual variable names
 (``OPENAI_API_KEY``, ``ANTHROPIC_API_KEY``), from the environment or from ``.env``; they are
 held as ``SecretStr``, so they never appear in a repr, a log line or an error message.
 
-Answer model (decision 9: every demo that involves a model calls a live provider):
+Answer model (every demo that involves a model calls a live provider):
 
 ``PA_LLM_PROVIDER``
     ``auto`` (default): ``anthropic`` when ``ANTHROPIC_API_KEY`` is set, otherwise ``openai``

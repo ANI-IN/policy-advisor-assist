@@ -1,4 +1,4 @@
-"""How later sections plug into the service without editing core files (CONTRACT.md section 3).
+"""How later sections plug into the service without editing core files.
 
 At startup ``create_app`` imports each module in ``EXTENSIONS`` that exists and calls its
 ``register(app, registry)``. A module that does not exist yet is skipped, which is how a

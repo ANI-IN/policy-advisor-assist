@@ -153,7 +153,6 @@ Callers send `Authorization: Bearer <token>`. Tokens are synthetic and listed in
 ## 8. Non-goals
 
 - Consuming the sum insured across several claims in one term. Each claim is decided against the full sum insured.
-- Concurrent requests with the same idempotency key in flight at once. The second one may run before the first is stored.
 - Multi-year policy terms. Every term is one year.
 - Cumulative bonus, restoration of sum insured and deductibles.
 - Reading clause text to make a decision.

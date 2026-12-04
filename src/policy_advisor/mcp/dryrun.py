@@ -1,4 +1,4 @@
-"""Section 2 dry-run measurements against a live model (design section 10, section 2 gates).
+"""Section 2 dry-run measurements against a live model (section 2 gates).
 
 ``python -m policy_advisor.mcp.dryrun {plumbing,rule,ab,all} [--runs 5]``
 
