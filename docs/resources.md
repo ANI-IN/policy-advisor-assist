@@ -25,7 +25,7 @@ Where the sources above are silent (the term-start version rule, waiting periods
 | oasdiff | https://github.com/oasdiff/oasdiff | Breaking-change detection in `make contract-diff`: `openapi/v1.yaml` untouched, and `openapi/v2.yaml` against v1 (oasdiff in Docker, or a Python structural check without Docker) | Primary |
 | Hypothesis | https://hypothesis.readthedocs.io/ | Property tests INV-1 to INV-5 and shrinking to a minimal counterexample | Primary |
 
-### Claude Code and MCP (Section 2)
+### Claude Code and MCP (Section 2) and the opening context
 
 | Source | URL | Used for | Status |
 |---|---|---|---|
@@ -34,6 +34,7 @@ Where the sources above are silent (the term-start version rule, waiting periods
 | Claude Code MCP | https://code.claude.com/docs/en/mcp | Project-scoped servers in `.mcp.json`; `/mcp` and `claude mcp list` status, including approval of project servers | Primary |
 | MCP Python SDK | https://py.sdk.modelcontextprotocol.io/v1/ ; https://pypi.org/project/mcp/ | FastMCP server, stdio and streamable HTTP transports, client sessions; the SDK version is pinned because v2 replaces the v1 client layering | Primary |
 | MCP specification, stdio transport | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio | A stdio server must write nothing but protocol messages to stdout (the planted Section 2 failure) | Primary |
+| Andrej Karpathy, Software Is Changing (Again), keynote at Y Combinator AI Startup School, June 2025 | https://www.youtube.com/watch?v=LCEmiRjPEtQ | Opening context, slides 14 to 20: Software 1.0 (code), 2.0 (weights) and 3.0 (prompts), the map of GitHub and the Hugging Face model atlas | Primary (the talk itself, on the Y Combinator YouTube channel; title and channel checked on 5 December 2026) |
 
 ### Retrieval and evaluation (Section 3)
 
@@ -55,7 +56,7 @@ Where the sources above are silent (the term-start version rule, waiting periods
 |---|---|---|---|
 | OWASP Top 10:2025 | https://top10.owasp.org/2025/0x00_2025-Introduction/ ; https://www.theregister.com/2025/11/11/new_owasp_top_ten_broken/ | Web categories: Broken Access Control, Security Misconfiguration, Software Supply Chain Failures | Primary and secondary |
 | OWASP Top 10 for LLM Applications | https://genai.owasp.org/llm-top-10/ ; https://cloudsecurityalliance.org/articles/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters | LLM categories: Prompt Injection, Improper Output Handling, Excessive Agency, Sensitive Information Disclosure, Vector and Embedding Weaknesses, Supply Chain. The 2026 edition renumbers them, so slides use names, not IDs | Secondary for the renumbering; confirm on the build date |
-| Aadhaar format: 12 digits, Verhoeff check digit, first digit 2 to 9 | python-stdnum and Microsoft Purview documentation | The synthetic Aadhaar-format strings in claim notes and the PII scan | Secondary |
+| Aadhaar format: 12 digits, Verhoeff check digit, first digit 2 to 9 | https://github.com/arthurdejong/python-stdnum/blob/master/stdnum/in_/aadhaar.py | The synthetic Aadhaar-format strings in claim notes and the PII scan | Secondary |
 
 ## 2. Provisioning sources (checked during planning)
 
